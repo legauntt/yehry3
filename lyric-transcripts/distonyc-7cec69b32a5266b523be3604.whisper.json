@@ -1,0 +1,247 @@
+{
+  "version": 1,
+  "songId": "distonyc-7cec69b32a5266b523be3604",
+  "audioUrl": "https://github.com/legauntt/yehry3/releases/download/distonyc-v1/distonyc-7cec69b32a5266b523be3604-cd12d82f253f.mp3",
+  "audioSha256": "cd12d82f253f42711c7e9e6f25e5f2c26f9b2ac4b50d0f2468aa7df7fbe72847",
+  "inputSha256": "cd12d82f253f42711c7e9e6f25e5f2c26f9b2ac4b50d0f2468aa7df7fbe72847",
+  "input": "released-recording",
+  "model": "faster-whisper large-v3-turbo",
+  "review": "machine",
+  "duration": 266.92775,
+  "segments": [
+    {
+      "start": 15.72,
+      "end": 20.06,
+      "text": "New case shining on the kitchen floor",
+      "uncertain": true
+    },
+    {
+      "start": 20.06,
+      "end": 24.04,
+      "text": "Tiny silver screws and a cardboard door",
+      "uncertain": false
+    },
+    {
+      "start": 24.04,
+      "end": 28.06,
+      "text": "I lined up the parts like a picture in a book",
+      "uncertain": false
+    },
+    {
+      "start": 28.06,
+      "end": 32.06,
+      "text": "Then I hit the switch and the whole room shook",
+      "uncertain": false
+    },
+    {
+      "start": 32.06,
+      "end": 36.24,
+      "text": "Fans spun fast with a blue-white flame",
+      "uncertain": true
+    },
+    {
+      "start": 36.24,
+      "end": 40.26,
+      "text": "For one good second it knew my name",
+      "uncertain": false
+    },
+    {
+      "start": 40.26,
+      "end": 42.3,
+      "text": "Then the screen went black",
+      "uncertain": false
+    },
+    {
+      "start": 42.3,
+      "end": 46.42,
+      "text": "The speakers cried and a little red light",
+      "uncertain": false
+    },
+    {
+      "start": 46.42,
+      "end": 48.58,
+      "text": "Stayed alone",
+      "uncertain": true
+    },
+    {
+      "start": 49.86,
+      "end": 52.44,
+      "text": "Did I bend that kin?",
+      "uncertain": true
+    },
+    {
+      "start": 52.58,
+      "end": 54.58,
+      "text": "Did I miss that war?",
+      "uncertain": false
+    },
+    {
+      "start": 58.06,
+      "end": 62.8,
+      "text": "Did I build a rocket out of spare desire?",
+      "uncertain": false
+    },
+    {
+      "start": 66.82,
+      "end": 71.18,
+      "text": "Brute screen blues, come on, give me a side.",
+      "uncertain": true
+    },
+    {
+      "start": 72.14,
+      "end": 77.02,
+      "text": "I've got a brand new machine and a worried mind.",
+      "uncertain": false
+    },
+    {
+      "start": 79.0,
+      "end": 83.26,
+      "text": "Brute screen blues, don't leave me in the dark.",
+      "uncertain": false
+    },
+    {
+      "start": 84.52,
+      "end": 88.98,
+      "text": "I followed every arrow, now I'm chasing one spar",
+      "uncertain": false
+    },
+    {
+      "start": 92.66,
+      "end": 97.06,
+      "text": "I checked the memory, I checked the drive",
+      "uncertain": true
+    },
+    {
+      "start": 97.06,
+      "end": 100.96,
+      "text": "Talked to the motherboard like it might revive",
+      "uncertain": false
+    },
+    {
+      "start": 100.96,
+      "end": 105.3,
+      "text": "Pulled one stick, then I put it back",
+      "uncertain": false
+    },
+    {
+      "start": 105.3,
+      "end": 109.28,
+      "text": "Read three forums on a midnight track",
+      "uncertain": false
+    },
+    {
+      "start": 109.28,
+      "end": 113.08,
+      "text": "The manual says keep calm, begin again",
+      "uncertain": true
+    },
+    {
+      "start": 113.08,
+      "end": 117.38,
+      "text": "But it talks like a robot that has never been",
+      "uncertain": true
+    },
+    {
+      "start": 117.38,
+      "end": 121.32,
+      "text": "Kneeling on the carpet at quarter to two",
+      "uncertain": false
+    },
+    {
+      "start": 121.32,
+      "end": 125.84,
+      "text": "With thermal paste on a borrowed shield",
+      "uncertain": false
+    },
+    {
+      "start": 137.36,
+      "end": 141.06,
+      "text": "Every table has a secret little home",
+      "uncertain": false
+    },
+    {
+      "start": 141.06,
+      "end": 147.02,
+      "text": "Every beach says maybe I am not alone",
+      "uncertain": false
+    },
+    {
+      "start": 150.08,
+      "end": 154.5,
+      "text": "Food screen brews, come on, give me a sign",
+      "uncertain": false
+    },
+    {
+      "start": 157.4,
+      "end": 162.28,
+      "text": "I got a brand new machine and a worried mind",
+      "uncertain": false
+    },
+    {
+      "start": 162.28,
+      "end": 166.7,
+      "text": "Move, scream, lose, don't leave me in the dark",
+      "uncertain": true
+    },
+    {
+      "start": 170.06,
+      "end": 174.56,
+      "text": "I followed every arrow, now I'm chasing one spot",
+      "uncertain": false
+    },
+    {
+      "start": 175.84,
+      "end": 180.18,
+      "text": "Maybe the power plug was half asleep",
+      "uncertain": false
+    },
+    {
+      "start": 180.18,
+      "end": 184.48,
+      "text": "Maybe the graphics card sank too deep",
+      "uncertain": false
+    },
+    {
+      "start": 184.48,
+      "end": 188.42,
+      "text": "Maybe I made one small, expensive crime",
+      "uncertain": true
+    },
+    {
+      "start": 188.42,
+      "end": 192.6,
+      "text": "Or maybe it just needs a little time",
+      "uncertain": false
+    },
+    {
+      "start": 192.6,
+      "end": 196.6,
+      "text": "I breathe, I count, I shut it down slow",
+      "uncertain": false
+    },
+    {
+      "start": 196.6,
+      "end": 201.62,
+      "text": "Turn one, connect to where the tiny letters show",
+      "uncertain": false
+    },
+    {
+      "start": 239.82,
+      "end": 240.08,
+      "text": "We'll be right back.",
+      "uncertain": true
+    },
+    {
+      "start": 240.18,
+      "end": 252.66,
+      "text": "Scream says hello and the build is done Hello little machine, stay bright for me",
+      "uncertain": true
+    },
+    {
+      "start": 252.66,
+      "end": 257.54,
+      "text": "I made you with my hands, now put clear",
+      "uncertain": true
+    }
+  ]
+}
