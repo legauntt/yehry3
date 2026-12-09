@@ -2,6 +2,294 @@
   "version": 1,
   "songs": [
     {
+      "id": "distonyc-7cec69b32a5266b523be3604",
+      "title": "Boot Screen Blues",
+      "url": "https://github.com/legauntt/yehry3/releases/download/distonyc-v1/distonyc-7cec69b32a5266b523be3604-cd12d82f253f.mp3",
+      "duration": 266.9277551020408,
+      "collection": "distonyc",
+      "voiceModel": "v9",
+      "publishedAt": "2026-12-09T09:19:10.692Z",
+      "authoredBy": "Pancakeo",
+      "songPlan": {
+        "version": 1,
+        "title": "Boot Screen Blues",
+        "recipe": "new",
+        "style": "rock",
+        "keyscale": "E minor",
+        "arrangement": "Eleven Music original rock song at exactly 270 seconds: tight live drums, active melodic bass, overdriven electric guitars, and restrained analog synth texture in E minor. Begin with a nervous, clipped guitar figure; build from anxious verses into broad, memorable choruses, drop to bass and ticking percussion for the bridge, then release into a warm final chorus. Use one clear, steadily pitched Tony lead with natural connected phrasing and distinct melodic sustained notes; no vocal doubles, backing voices, growls, whispers, or effects. Keep the singer present through the ending; pace the final sustained “clean” to land about 8–12 seconds before the end, followed by one resolved final chord decay.",
+        "lyrics": "[Verse 1]\nNew case shining on the kitchen floor\nTiny silver screws and a cardboard door\nI lined up the parts like a picture in a book\nThen I hit the switch and the whole room shook\nFans spun fast with a blue-white flame\nFor one good second it knew my name\nThen the screen went black, the speakers cried\nAnd a little red light stayed alive\n\n[Pre-Chorus]\nDid I bend that pin, did I miss that wire?\nDid I build a rocket out of spare desire?\n\n[Chorus]\nBoot screen blues, come on, give me a sign\nI got a brand-new machine and a worried mind\nBoot screen blues, don’t leave me in the dark\nI followed every arrow, now I’m chasing one spark\n\n[Verse 2]\nI checked the memory, I checked the drive\nTalked to the motherboard like it might revive\nPulled one stick, then I put it back\nRead three forums on a midnight track\nThe manual says, “Keep calm, begin again”\nBut it talks like a robot that has never been\nKneeling on the carpet at quarter to two\nWith thermal paste on a borrowed shoe\n\n[Pre-Chorus]\nEvery cable has a secret little home\nEvery beep says maybe I am not alone\n\n[Chorus]\nBoot screen blues, come on, give me a sign\nI got a brand-new machine and a worried mind\nBoot screen blues, don’t leave me in the dark\nI followed every arrow, now I’m chasing one spark\n\n[Bridge]\nMaybe the power plug was half asleep\nMaybe the graphics card sank too deep\nMaybe I made one small, expensive crime\nOr maybe it just needs a little time\nI breathe, I count, I shut it down slow\nTurn one connector where the tiny letters show\n\n[Chorus]\nBoot screen blues, now the fans fall low\nA green light wakes where the red used to glow\nBoot screen blues, there you are at last\nA little spinning circle and the panic goes past\nBoot screen blues, I was ready to run\nBut the screen says hello and the build is done\n\n[Outro]\nHello, little machine, stay bright for me\nI made you with my hands—now boot clean\n[End]",
+        "duration": 270,
+        "bpm": 118,
+        "musicalSettings": {
+          "genre": "Anxious-to-triumphant computer-build rock",
+          "meter": "4/4",
+          "structure": "Verse 1 → pre-chorus → chorus → Verse 2 → pre-chorus → chorus → bridge → final chorus → resolved outro",
+          "performance": "Clear, steadily pitched lead with natural connected phrasing and a catchable chorus",
+          "energy": "Tense opening, rising troubleshooting momentum, brief bridge reset, then relieved final release",
+          "lyricWorkflow": "Original narrative lyrics that follow a PC build from boot failure to successful startup",
+          "instruments": [
+            "drum kit",
+            "electric bass",
+            "overdriven electric guitars",
+            "analog synthesizer"
+          ]
+        }
+      },
+      "lyrics": {
+        "text": "[Verse 1]\nNew case shining on the kitchen floor\nTiny silver screws and a cardboard door\nI lined up the parts like a picture in a book\nThen I hit the switch and the whole room shook\nFans spun fast with a blue-white flame\nFor one good second it knew my name\nThen the screen went black, the speakers cried\nAnd a little red light stayed alive\n\n[Pre-Chorus]\nDid I bend that pin, did I miss that wire?\nDid I build a rocket out of spare desire?\n\n[Chorus]\nBoot screen blues, come on, give me a sign\nI got a brand-new machine and a worried mind\nBoot screen blues, don’t leave me in the dark\nI followed every arrow, now I’m chasing one spark\n\n[Verse 2]\nI checked the memory, I checked the drive\nTalked to the motherboard like it might revive\nPulled one stick, then I put it back\nRead three forums on a midnight track\nThe manual says, “Keep calm, begin again”\nBut it talks like a robot that has never been\nKneeling on the carpet at quarter to two\nWith thermal paste on a borrowed shoe\n\n[Pre-Chorus]\nEvery cable has a secret little home\nEvery beep says maybe I am not alone\n\n[Chorus]\nBoot screen blues, come on, give me a sign\nI got a brand-new machine and a worried mind\nBoot screen blues, don’t leave me in the dark\nI followed every arrow, now I’m chasing one spark\n\n[Bridge]\nMaybe the power plug was half asleep\nMaybe the graphics card sank too deep\nMaybe I made one small, expensive crime\nOr maybe it just needs a little time\nI breathe, I count, I shut it down slow\nTurn one connector where the tiny letters show\n\n[Chorus]\nBoot screen blues, now the fans fall low\nA green light wakes where the red used to glow\nBoot screen blues, there you are at last\nA little spinning circle and the panic goes past\nBoot screen blues, I was ready to run\nBut the screen says hello and the build is done\n\n[Outro]\nHello, little machine, stay bright for me\nI made you with my hands—now boot clean",
+        "kind": "written",
+        "cues": [
+          {
+            "line": 1,
+            "start": 16.1,
+            "end": 19.86
+          },
+          {
+            "line": 2,
+            "start": 20.3,
+            "end": 23.94
+          },
+          {
+            "line": 3,
+            "start": 24.4,
+            "end": 27.9
+          },
+          {
+            "line": 4,
+            "start": 27.9,
+            "end": 31.94
+          },
+          {
+            "line": 5,
+            "start": 31.94,
+            "end": 35.96
+          },
+          {
+            "line": 6,
+            "start": 35.96,
+            "end": 40.2
+          },
+          {
+            "line": 7,
+            "start": 40.2,
+            "end": 44.16
+          },
+          {
+            "line": 8,
+            "start": 44.16,
+            "end": 48.66
+          },
+          {
+            "line": 11,
+            "start": 49.86,
+            "end": 54.58
+          },
+          {
+            "line": 12,
+            "start": 57.96,
+            "end": 62.46
+          },
+          {
+            "line": 15,
+            "start": 66.7,
+            "end": 71.02
+          },
+          {
+            "line": 16,
+            "start": 71.96,
+            "end": 76.84
+          },
+          {
+            "line": 17,
+            "start": 78.9,
+            "end": 83.28
+          },
+          {
+            "line": 18,
+            "start": 84.62,
+            "end": 88.8
+          },
+          {
+            "line": 21,
+            "start": 92.76,
+            "end": 96.92
+          },
+          {
+            "line": 22,
+            "start": 96.92,
+            "end": 100.7
+          },
+          {
+            "line": 23,
+            "start": 101.54,
+            "end": 105.04
+          },
+          {
+            "line": 24,
+            "start": 105.04,
+            "end": 109.28
+          },
+          {
+            "line": 25,
+            "start": 109.28,
+            "end": 113.24
+          },
+          {
+            "line": 26,
+            "start": 113.24,
+            "end": 117.3
+          },
+          {
+            "line": 27,
+            "start": 117.3,
+            "end": 121.34
+          },
+          {
+            "line": 28,
+            "start": 121.34,
+            "end": 125.48
+          },
+          {
+            "line": 31,
+            "start": 137.4,
+            "end": 140.9
+          },
+          {
+            "line": 32,
+            "start": 141.96,
+            "end": 150.82
+          },
+          {
+            "line": 36,
+            "start": 157.58,
+            "end": 161.94
+          },
+          {
+            "line": 37,
+            "start": 162.58,
+            "end": 166.46
+          },
+          {
+            "line": 38,
+            "start": 169.96,
+            "end": 174.24
+          },
+          {
+            "line": 41,
+            "start": 175.58,
+            "end": 179.74
+          },
+          {
+            "line": 42,
+            "start": 179.74,
+            "end": 184.36
+          },
+          {
+            "line": 43,
+            "start": 184.36,
+            "end": 188.34
+          },
+          {
+            "line": 44,
+            "start": 188.34,
+            "end": 192.72
+          },
+          {
+            "line": 45,
+            "start": 192.84,
+            "end": 196.42
+          },
+          {
+            "line": 46,
+            "start": 196.42,
+            "end": 201.58
+          },
+          {
+            "line": 49,
+            "start": 219.36,
+            "end": 222.9
+          },
+          {
+            "line": 50,
+            "start": 223.42,
+            "end": 227.22
+          },
+          {
+            "line": 51,
+            "start": 227.74,
+            "end": 231.2
+          },
+          {
+            "line": 52,
+            "start": 231.2,
+            "end": 235.48
+          },
+          {
+            "line": 53,
+            "start": 235.48,
+            "end": 239.26
+          },
+          {
+            "line": 54,
+            "start": 239.26,
+            "end": 243.42
+          },
+          {
+            "line": 57,
+            "start": 247.82,
+            "end": 252.44
+          },
+          {
+            "line": 58,
+            "start": 252.82,
+            "end": 257.24
+          }
+        ]
+      },
+      "collections": [
+        "distonyc"
+      ],
+      "qualityIssues": [
+        {
+          "code": "long_instrumental_break",
+          "seconds": 16.72
+        }
+      ],
+      "generationProfile": "v8",
+      "musicBackend": "eleven_music",
+      "pitchRepair": "clean",
+      "voiceEpoch": 300,
+      "guide": {
+        "sha256": "480865382e9717046c8df122befa5033d5f1fa29e1e100aec9f37a6a79810d0f",
+        "bytes": 6480710,
+        "duration": 270.02775,
+        "url": "https://github.com/legauntt/yehry3/releases/download/distonyc-v1/distonyc-7cec69b32a5266b523be3604-480865382e97.mp3"
+      },
+      "originalPrompt": {
+        "idea": "Tony builds a new PC, but worries he made a mistake building it, especially when it crashes on boot",
+        "direction": "Use the prompt as written.",
+        "keep": "Surprise me.",
+        "basisSongs": [],
+        "voiceModel": "v9",
+        "voiceEpoch": 300,
+        "musicBackend": "eleven_music",
+        "generation": {
+          "version": 1,
+          "candidates": 1,
+          "lyricWorkflow": "auto",
+          "performance": "natural",
+          "energy": "auto",
+          "variation": "balanced",
+          "reviewLyrics": false,
+          "vocalGainDb": 0,
+          "backingGainDb": 0,
+          "pitchRepair": "clean",
+          "duration": 270
+        },
+        "generationProfile": "v8"
+      }
+    },
+    {
       "id": "distonyc-0f802b90e2d5f219fccdde5d",
       "title": "Thanksgiving Road Home",
       "url": "https://github.com/legauntt/yehry3/releases/download/distonyc-v1/distonyc-0f802b90e2d5f219fccdde5d-cd6e29e10fe3.mp3",
