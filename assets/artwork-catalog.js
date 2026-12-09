@@ -3254,5 +3254,53 @@ export default {
         "createdAt": "2026-10-26T22:22:03.218Z"
       }
     ]
+  },
+  "distonyc-0f802b90e2d5f219fccdde5d": {
+    "src": "/assets/artwork/distonyc-0f802b90e2d5f219fccdde5d-incubating-32db52c726bc-89e0cc759d9be57e-q86.webp",
+    "alt": "Cover artwork for Thanksgiving Road Home.",
+    "theme": "generated",
+    "tier": 0,
+    "remixed": false,
+    "treatment": "incubating",
+    "model": "gpt-image-2",
+    "sourceHash": "c1c359c7c7bda270c8703bd9aa6d0cb44353893538d6f40e555b1649fcda5613",
+    "promptHash": "44b613f5f19d840a29d2c82928a733a597eb81045e6cb7c1180fb291f92dc503",
+    "createdAt": "2026-12-09T10:10:02.680Z",
+    "missingSources": [],
+    "previous": null,
+    "firstSeenAt": "2026-12-09T10:09:43.406Z",
+    "history": []
+  },
+  "distonyc-7cec69b32a5266b523be3604": {
+    "src": "/assets/artwork/distonyc-7cec69b32a5266b523be3604-incubating-3fd00e7c31e5-bfc7a8fd46c73034-q86.webp",
+    "alt": "Cover artwork for Boot Screen Blues.",
+    "theme": "generated",
+    "tier": 0,
+    "remixed": false,
+    "treatment": "incubating",
+    "model": "gpt-image-2",
+    "sourceHash": "40b85de76e4e0d288e683997eef820858d898348231c9a8af48957958bcb689b",
+    "promptHash": "0aac6a58e07ef230fbc428ea0a97acd70f9c91c505c1d6abbf48e8299e7e09d1",
+    "createdAt": "2026-12-09T10:10:03.925Z",
+    "missingSources": [],
+    "previous": null,
+    "firstSeenAt": "2026-12-09T10:09:43.406Z",
+    "history": []
+  },
+  "distonyc-de29053f0d4c856f5731bce9": {
+    "src": "/assets/artwork/distonyc-de29053f0d4c856f5731bce9-incubating-d7c7ee9be58d-ba7d3a3e9c11a7b5-q86.webp",
+    "alt": "Cover artwork for Today Is Tomorrow's Yesterday.",
+    "theme": "generated",
+    "tier": 0,
+    "remixed": false,
+    "treatment": "incubating",
+    "model": "gpt-image-2",
+    "sourceHash": "7c791b19a329175037d0c381357be9143c74e5e6b5333228ec41eac3095f0e93",
+    "promptHash": "7807f508e7db108e9d94730829110a1c9ad5f5d7c088644ceed4cdee24a0ec65",
+    "createdAt": "2026-12-09T10:10:07.130Z",
+    "missingSources": [],
+    "previous": null,
+    "firstSeenAt": "2026-12-09T10:09:43.406Z",
+    "history": []
   }
 };
