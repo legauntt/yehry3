@@ -3256,51 +3256,69 @@ export default {
     ]
   },
   "distonyc-0f802b90e2d5f219fccdde5d": {
-    "src": "/assets/artwork/distonyc-0f802b90e2d5f219fccdde5d-incubating-32db52c726bc-89e0cc759d9be57e-q86.webp",
+    "src": "/assets/artwork/distonyc-0f802b90e2d5f219fccdde5d-mature-c3b634e8c5e9-d8dcc5a94765fcbf-q86.webp",
     "alt": "Cover artwork for Thanksgiving Road Home.",
     "theme": "generated",
     "tier": 0,
     "remixed": false,
-    "treatment": "incubating",
+    "treatment": "mature",
     "model": "gpt-image-2",
     "sourceHash": "c1c359c7c7bda270c8703bd9aa6d0cb44353893538d6f40e555b1649fcda5613",
-    "promptHash": "44b613f5f19d840a29d2c82928a733a597eb81045e6cb7c1180fb291f92dc503",
-    "createdAt": "2026-12-09T10:10:02.680Z",
+    "promptHash": "79ba58cf0afbb86a0934a317c61da6e72b607aac4aee189e67fe1698ec00b61d",
+    "createdAt": "2026-12-10T10:13:28.027Z",
     "missingSources": [],
-    "previous": null,
+    "previous": "/assets/artwork/distonyc-0f802b90e2d5f219fccdde5d-incubating-32db52c726bc-89e0cc759d9be57e-q86.webp",
     "firstSeenAt": "2026-12-09T10:09:43.406Z",
-    "history": []
+    "history": [
+      {
+        "src": "/assets/artwork/distonyc-0f802b90e2d5f219fccdde5d-incubating-32db52c726bc-89e0cc759d9be57e-q86.webp",
+        "alt": "Cover artwork for Thanksgiving Road Home.",
+        "createdAt": "2026-12-09T10:10:02.680Z"
+      }
+    ]
   },
   "distonyc-7cec69b32a5266b523be3604": {
-    "src": "/assets/artwork/distonyc-7cec69b32a5266b523be3604-incubating-3fd00e7c31e5-bfc7a8fd46c73034-q86.webp",
+    "src": "/assets/artwork/distonyc-7cec69b32a5266b523be3604-mature-19786df185d7-0f4e5b38d5519937-q86.webp",
     "alt": "Cover artwork for Boot Screen Blues.",
     "theme": "generated",
     "tier": 0,
     "remixed": false,
-    "treatment": "incubating",
+    "treatment": "mature",
     "model": "gpt-image-2",
     "sourceHash": "40b85de76e4e0d288e683997eef820858d898348231c9a8af48957958bcb689b",
-    "promptHash": "0aac6a58e07ef230fbc428ea0a97acd70f9c91c505c1d6abbf48e8299e7e09d1",
-    "createdAt": "2026-12-09T10:10:03.925Z",
+    "promptHash": "4d9c5d9086ef2ed650353b0f34278cf16fb840374d2b3b01f2d07e2585873d27",
+    "createdAt": "2026-12-10T10:13:27.717Z",
     "missingSources": [],
-    "previous": null,
+    "previous": "/assets/artwork/distonyc-7cec69b32a5266b523be3604-incubating-3fd00e7c31e5-bfc7a8fd46c73034-q86.webp",
     "firstSeenAt": "2026-12-09T10:09:43.406Z",
-    "history": []
+    "history": [
+      {
+        "src": "/assets/artwork/distonyc-7cec69b32a5266b523be3604-incubating-3fd00e7c31e5-bfc7a8fd46c73034-q86.webp",
+        "alt": "Cover artwork for Boot Screen Blues.",
+        "createdAt": "2026-12-09T10:10:03.925Z"
+      }
+    ]
   },
   "distonyc-de29053f0d4c856f5731bce9": {
-    "src": "/assets/artwork/distonyc-de29053f0d4c856f5731bce9-incubating-d7c7ee9be58d-ba7d3a3e9c11a7b5-q86.webp",
+    "src": "/assets/artwork/distonyc-de29053f0d4c856f5731bce9-mature-0766af64357c-c0e2dbc32aca5222-q86.webp",
     "alt": "Cover artwork for Today Is Tomorrow's Yesterday.",
     "theme": "generated",
     "tier": 0,
     "remixed": false,
-    "treatment": "incubating",
+    "treatment": "mature",
     "model": "gpt-image-2",
     "sourceHash": "7c791b19a329175037d0c381357be9143c74e5e6b5333228ec41eac3095f0e93",
-    "promptHash": "7807f508e7db108e9d94730829110a1c9ad5f5d7c088644ceed4cdee24a0ec65",
-    "createdAt": "2026-12-09T10:10:07.130Z",
+    "promptHash": "14e99445fd18d40469a155e9f8b7bf1d943c38a2fe14aee01d997dfc317769d1",
+    "createdAt": "2026-12-10T10:13:33.669Z",
     "missingSources": [],
-    "previous": null,
+    "previous": "/assets/artwork/distonyc-de29053f0d4c856f5731bce9-incubating-d7c7ee9be58d-ba7d3a3e9c11a7b5-q86.webp",
     "firstSeenAt": "2026-12-09T10:09:43.406Z",
-    "history": []
+    "history": [
+      {
+        "src": "/assets/artwork/distonyc-de29053f0d4c856f5731bce9-incubating-d7c7ee9be58d-ba7d3a3e9c11a7b5-q86.webp",
+        "alt": "Cover artwork for Today Is Tomorrow's Yesterday.",
+        "createdAt": "2026-12-09T10:10:07.130Z"
+      }
+    ]
   }
 };
