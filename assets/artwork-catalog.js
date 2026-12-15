@@ -3336,5 +3336,21 @@ export default {
     "previous": null,
     "firstSeenAt": "2026-12-15T03:42:44.013Z",
     "history": []
+  },
+  "distonyc-ece24fd4aba7d29d766e4c36": {
+    "src": "/assets/artwork/distonyc-ece24fd4aba7d29d766e4c36-incubating-32498a029a6f-77ab14f470d445e4-q86.webp",
+    "alt": "Cover artwork for I Got Every Word.",
+    "theme": "generated",
+    "tier": 0,
+    "remixed": false,
+    "treatment": "incubating",
+    "model": "gpt-image-2",
+    "sourceHash": "23186c277425ba1c1e1ca8ed9a90a5e83d0cb174a7877f3d2b57511a38853b15",
+    "promptHash": "013ed8f377c0de41c638a6c4e97afb11e159dc166626998c2fd604a97a56cb37",
+    "createdAt": "2026-12-15T05:19:04.677Z",
+    "missingSources": [],
+    "previous": null,
+    "firstSeenAt": "2026-12-15T05:18:45.106Z",
+    "history": []
   }
 };
