@@ -2,6 +2,303 @@
   "version": 1,
   "songs": [
     {
+      "id": "distonyc-ece24fd4aba7d29d766e4c36",
+      "title": "I Got Every Word",
+      "url": "https://github.com/legauntt/yehry3/releases/download/distonyc-v1/distonyc-ece24fd4aba7d29d766e4c36-cf5449b2b09e.mp3",
+      "duration": 260.0489795918367,
+      "collection": "distonyc",
+      "voiceModel": "v9",
+      "publishedAt": "2026-12-15T05:18:28.899Z",
+      "authoredBy": "Pancakeo",
+      "songPlan": {
+        "version": 1,
+        "title": "I Got Every Word",
+        "recipe": "new",
+        "style": "rock",
+        "keyscale": "E major",
+        "arrangement": "Play bright, bass-forward funk rock in straight 4/4 at 120 BPM in E major. Open with a clipped clean electric guitar figure and a melodic electric bass pickup. Bring the vocal in during the four-bar intro. Keep the verse groove dry and nimble with a tight drum kit and short Wurlitzer answers. Give the setup and punch line in each verse room across two-bar phrases. Use one clear, steadily pitched melodic lead with natural conversational pickups and longer vowels on the chorus hook. Make the pre-choruses climb and widen the choruses with stronger bass movement, open guitar voicings and a full snare backbeat. In the bridge, thin the kit to rim clicks, let the Wurlitzer echo the little skip described in the lyric and rebuild on the bass pickup. Keep the lyric about singing around the table in the single lead performance. Run the intro, first verse, pre-chorus, chorus, second verse, second pre-chorus, chorus, bridge, final chorus and sung tag for 4, 16, 8, 16, 16, 8, 16, 16, 16 and 9 bars respectively. Hold the vowel in the final word 'seat' through the last vocal bar, releasing around 4:10. Resolve once to E major and let the chord decay through 4:20.",
+        "lyrics": "[Intro]\nFrom the hallway, I hear somebody yell,\n“Dad, come quick, you've gotta see this.”\n\n[Verse 1]\nMy kids and their friends have the kitchen chairs turned\nToward a phone propped up on a cereal box.\nMy daughter says, “He ate,” and I lift up the foil.\nThere's a whole stack of pizza in front of us all.\nMy son says, “We're cooked,” so I check on the oven.\nHis friend says, “Let him cook,” and I turn it back on.\nThree of them laugh and the fourth one says, “Dad,\nWe're watching a guy try to dance in Crocs.”\n\n[Pre-Chorus]\nI drag up a chair and they start it again.\nThe clip takes six seconds. The recap takes ten.\n\n[Chorus]\nI got every word. Where'd the sentence go?\nI can hear you fine from the hall.\nBy the time I find out who's supposed to be cooking,\nYou're halfway through a joke about the wall.\nCan you run that back from the part where he ate?\nI got every word. I just got here late.\n\n[Verse 2]\nI pull out my phone and start taking notes.\n“It's giving,” I type, then I wait for the rest.\nMy son looks over and says, “That's the whole thing.”\nI say, “What did it give?” and he buries his head.\nThen I tell his friend, “You sound like a broken record.”\nShe asks me which part of the record breaks.\nI show her the needle that skips on my old forty-five.\nShe plays that same half a second eight times.\n\n[Pre-Chorus]\nShe says, “Can I sample that?” I say, “Sure, go ahead.”\nMy daughter says, “Say less.” I stop mid-sentence.\n\n[Chorus]\nI got every word. Where'd the sentence go?\nI can hear you fine from the hall.\nBy the time I find out who's supposed to be cooking,\nYou're halfway through a joke about the wall.\nCan you run that back from the part where he ate?\nI got every word. I just got here late.\n\n[Bridge]\nThe pizza goes cold while she chops up the sound.\nMy son taps a beat with his ring on the table.\nThey ask me to say something into the phone.\nI lean in close and say, “Who's doing dishes?”\nShe plays it right back with the skip underneath.\nNow the whole table's singing the question with me.\n\n[Chorus]\nI got every word. Where'd the sentence go?\nNow my own voice is coming out of that phone.\nMy daughter says, “Dad, you ate,” and slides me a slice.\nI take a big bite and say, “Yeah, I know.”\nCan you run that back? Leave the volume right there.\nMy son scoots over and pulls up a chair.\n\n[Sung Tag]\nI've got sauce on my sleeve and the beat in my feet.\nGo on, play the next one. Save me a seat.\n[End]",
+        "duration": 260,
+        "bpm": 120,
+        "musicalSettings": {
+          "genre": "Bass-driven funk rock",
+          "meter": "4/4",
+          "structure": "Sung intro, verse, pre-chorus, chorus, verse, pre-chorus, chorus, bridge, final chorus, sung tag",
+          "performance": "One melodic lead with natural conversational timing, quick pickups and sustained chorus vowels",
+          "energy": "A nimble verse pocket opens into full choruses, dips to rim clicks in the bridge and builds to a warm final refrain.",
+          "lyricWorkflow": "Original comic storytelling built around overheard slang, a recurring hook and a final joke the whole family shares.",
+          "instruments": [
+            "Electric bass",
+            "Clean electric guitar",
+            "Wurlitzer electric piano",
+            "Drum kit"
+          ]
+        }
+      },
+      "lyrics": {
+        "text": "[Intro]\nFrom the hallway, I hear somebody yell,\n“Dad, come quick, you've gotta see this.”\n\n[Verse 1]\nMy kids and their friends have the kitchen chairs turned\nToward a phone propped up on a cereal box.\nMy daughter says, “He ate,” and I lift up the foil.\nThere's a whole stack of pizza in front of us all.\nMy son says, “We're cooked,” so I check on the oven.\nHis friend says, “Let him cook,” and I turn it back on.\nThree of them laugh and the fourth one says, “Dad,\nWe're watching a guy try to dance in Crocs.”\n\n[Pre-Chorus]\nI drag up a chair and they start it again.\nThe clip takes six seconds. The recap takes ten.\n\n[Chorus]\nI got every word. Where'd the sentence go?\nI can hear you fine from the hall.\nBy the time I find out who's supposed to be cooking,\nYou're halfway through a joke about the wall.\nCan you run that back from the part where he ate?\nI got every word. I just got here late.\n\n[Verse 2]\nI pull out my phone and start taking notes.\n“It's giving,” I type, then I wait for the rest.\nMy son looks over and says, “That's the whole thing.”\nI say, “What did it give?” and he buries his head.\nThen I tell his friend, “You sound like a broken record.”\nShe asks me which part of the record breaks.\nI show her the needle that skips on my old forty-five.\nShe plays that same half a second eight times.\n\n[Pre-Chorus]\nShe says, “Can I sample that?” I say, “Sure, go ahead.”\nMy daughter says, “Say less.” I stop mid-sentence.\n\n[Chorus]\nI got every word. Where'd the sentence go?\nI can hear you fine from the hall.\nBy the time I find out who's supposed to be cooking,\nYou're halfway through a joke about the wall.\nCan you run that back from the part where he ate?\nI got every word. I just got here late.\n\n[Bridge]\nThe pizza goes cold while she chops up the sound.\nMy son taps a beat with his ring on the table.\nThey ask me to say something into the phone.\nI lean in close and say, “Who's doing dishes?”\nShe plays it right back with the skip underneath.\nNow the whole table's singing the question with me.\n\n[Chorus]\nI got every word. Where'd the sentence go?\nNow my own voice is coming out of that phone.\nMy daughter says, “Dad, you ate,” and slides me a slice.\nI take a big bite and say, “Yeah, I know.”\nCan you run that back? Leave the volume right there.\nMy son scoots over and pulls up a chair.\n\n[Sung Tag]\nI've got sauce on my sleeve and the beat in my feet.\nGo on, play the next one. Save me a seat.",
+        "kind": "written",
+        "cues": [
+          {
+            "line": 5,
+            "start": 16.88,
+            "end": 19.72
+          },
+          {
+            "line": 6,
+            "start": 19.72,
+            "end": 23.56
+          },
+          {
+            "line": 7,
+            "start": 23.56,
+            "end": 35.74
+          },
+          {
+            "line": 8,
+            "start": 35.74,
+            "end": 39.5
+          },
+          {
+            "line": 9,
+            "start": 40.02,
+            "end": 43.76
+          },
+          {
+            "line": 10,
+            "start": 44.02,
+            "end": 47.52
+          },
+          {
+            "line": 11,
+            "start": 48.26,
+            "end": 51.7
+          },
+          {
+            "line": 12,
+            "start": 52.12,
+            "end": 55.94
+          },
+          {
+            "line": 15,
+            "start": 55.94,
+            "end": 59.38
+          },
+          {
+            "line": 16,
+            "start": 59.94,
+            "end": 63.48
+          },
+          {
+            "line": 21,
+            "start": 77.34,
+            "end": 83.66
+          },
+          {
+            "line": 22,
+            "start": 83.66,
+            "end": 87.52
+          },
+          {
+            "line": 23,
+            "start": 87.52,
+            "end": 91.5
+          },
+          {
+            "line": 24,
+            "start": 92.02,
+            "end": 95.44
+          },
+          {
+            "line": 27,
+            "start": 96.68,
+            "end": 100.74
+          },
+          {
+            "line": 28,
+            "start": 100.74,
+            "end": 104.46
+          },
+          {
+            "line": 29,
+            "start": 104.46,
+            "end": 108.54
+          },
+          {
+            "line": 30,
+            "start": 108.54,
+            "end": 112.5
+          },
+          {
+            "line": 31,
+            "start": 112.5,
+            "end": 122.64
+          },
+          {
+            "line": 32,
+            "start": 122.64,
+            "end": 127.66
+          },
+          {
+            "line": 33,
+            "start": 127.66,
+            "end": 132.72
+          },
+          {
+            "line": 34,
+            "start": 132.72,
+            "end": 137.32
+          },
+          {
+            "line": 41,
+            "start": 150.62,
+            "end": 154.4
+          },
+          {
+            "line": 42,
+            "start": 155.38,
+            "end": 158.54
+          },
+          {
+            "line": 43,
+            "start": 161.44,
+            "end": 165.76
+          },
+          {
+            "line": 44,
+            "start": 165.76,
+            "end": 169.54
+          },
+          {
+            "line": 45,
+            "start": 169.54,
+            "end": 173.5
+          },
+          {
+            "line": 46,
+            "start": 174.02,
+            "end": 177.44
+          },
+          {
+            "line": 49,
+            "start": 178.64,
+            "end": 182.5
+          },
+          {
+            "line": 50,
+            "start": 182.5,
+            "end": 186.54
+          },
+          {
+            "line": 51,
+            "start": 186.54,
+            "end": 194.52
+          },
+          {
+            "line": 52,
+            "start": 195.26,
+            "end": 198.7
+          },
+          {
+            "line": 53,
+            "start": 200.08,
+            "end": 203.14
+          },
+          {
+            "line": 54,
+            "start": 203.88,
+            "end": 207.4
+          },
+          {
+            "line": 57,
+            "start": 209.04,
+            "end": 220.58
+          },
+          {
+            "line": 58,
+            "start": 220.8,
+            "end": 223.42
+          },
+          {
+            "line": 59,
+            "start": 224.12,
+            "end": 227.36
+          },
+          {
+            "line": 60,
+            "start": 228.26,
+            "end": 231.44
+          },
+          {
+            "line": 61,
+            "start": 232.56,
+            "end": 236.5
+          },
+          {
+            "line": 62,
+            "start": 237.02,
+            "end": 239.32
+          },
+          {
+            "line": 65,
+            "start": 239.84,
+            "end": 243.38
+          },
+          {
+            "line": 66,
+            "start": 243.38,
+            "end": 246.34
+          }
+        ]
+      },
+      "collections": [
+        "distonyc"
+      ],
+      "qualityIssues": [
+        {
+          "code": "long_instrumental_break",
+          "seconds": 16.18
+        },
+        {
+          "code": "long_instrumental_outro",
+          "seconds": 13.41
+        }
+      ],
+      "generationProfile": "v8",
+      "musicBackend": "eleven_music",
+      "pitchRepair": "wild",
+      "voiceEpoch": 250,
+      "guide": {
+        "sha256": "08e11543f6d590df5f6b7a569ca66cbb5f7024f90653a60225d92ffa0be49968",
+        "bytes": 6241219,
+        "duration": 260.048958,
+        "url": "https://github.com/legauntt/yehry3/releases/download/distonyc-v1/distonyc-ece24fd4aba7d29d766e4c36-08e11543f6d5.mp3"
+      },
+      "originalPrompt": {
+        "idea": "Tony can't understand what his Gen Z kids are saying with their friends",
+        "direction": "Use the prompt as written.",
+        "keep": "Surprise me.",
+        "basisSongs": [],
+        "voiceModel": "v9",
+        "voiceEpoch": 250,
+        "musicBackend": "eleven_music",
+        "generation": {
+          "version": 1,
+          "candidates": 1,
+          "lyricWorkflow": "auto",
+          "performance": "natural",
+          "energy": "auto",
+          "variation": "balanced",
+          "reviewLyrics": false,
+          "vocalGainDb": 0,
+          "backingGainDb": 0,
+          "pitchRepair": "wild",
+          "duration": 260
+        },
+        "generationProfile": "v8"
+      }
+    },
+    {
       "id": "distonyc-fefccdc3de77b4b3131cf03b",
       "title": "Chat, Are We Cooked",
       "url": "https://github.com/legauntt/yehry3/releases/download/distonyc-v1/distonyc-fefccdc3de77b4b3131cf03b-696a17acf553.mp3",
