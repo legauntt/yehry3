@@ -2,6 +2,339 @@
   "version": 1,
   "songs": [
     {
+      "id": "distonyc-fefccdc3de77b4b3131cf03b",
+      "title": "Chat, Are We Cooked",
+      "url": "https://github.com/legauntt/yehry3/releases/download/distonyc-v1/distonyc-fefccdc3de77b4b3131cf03b-696a17acf553.mp3",
+      "duration": 275.069387755102,
+      "collection": "distonyc",
+      "voiceModel": "v9",
+      "publishedAt": "2026-12-15T03:42:43.075Z",
+      "authoredBy": "Pancakeo",
+      "songPlan": {
+        "version": 1,
+        "title": "Chat, Are We Cooked",
+        "recipe": "new",
+        "style": "rock",
+        "keyscale": "A major",
+        "arrangement": "Play bass-forward pop-funk rock in A major at 96 BPM in 4/4. Use electric bass, a tight drum kit, clean electric guitar with clipped upstrokes, and electric piano with warm chord stabs. Start the single, clear, steadily pitched lead in the first bar. Give the verses a conversational melody with syncopated entrances and natural pauses. Raise the pre-chorus melody over a climbing bass line, then open the chorus into longer notes on “cooked” and “good.” Use a one-beat band stop after the opening chorus question. Pull back to bass and electric piano at the start of the bridge, then bring the full pocket back for the porch scene. Use 4 bars for the intro, 16 for each verse, 8 for each pre-chorus, 12 for each of the first two choruses and the bridge, 14 for the final chorus, and 4 for the closing tag. Sustain the final syllable of “tonight” to about 4:25, ten seconds before the 4:35 end. Resolve on one A-major chord at the vocal release and let it decay.",
+        "lyrics": "[Intro]\nChat, be so for real\nWhy's the oven making that sound?\n\n[Verse 1]\nI dropped the cake reveal at seven on the dot\nLocked in, clean apron, thought I ate with that shot\nThen the smoke alarm went off in the middle of my flex\nAnd the cake slid out looking like a charcoal brick\nMaya sent a skull, then three dots, then a text\nSaid she's on the bus and she's two stops away\nI've got one blue candle and a bag of pancake mix\nAnd the group chat wants to know if the party's still on\n\n[Pre-Chorus 1]\nOkay, the frosting's fine, the smoke is giving lore\nSomebody crack a window, somebody get the door\nPut the good plates out, I can still finesse this\nChat, if you have notes, put 'em on the guest list\n\n[Chorus 1]\nChat, are we cooked? I'm low-key pressed\nI've got pancake batter on my Sunday best\nLet me cook, let me cook, just give me a sec\nIf the first one flops, I've got a whole stack left\nWe can catch an L and still eat good\nChat, are we cooked? I think we're good\n\n[Verse 2]\nJo pulled up with jam in a takeout cup\nDev flipped one so hard it got stuck to the hood\nThe next one came out shaped like Lake Michigan\nI said it's artisanal and we all just nodded\nMaya walked in while I scraped off the ceiling\nSaw the sad little candle and caught what I was feeling\nSaid, Dude, you remembered blueberry's my favorite\nThen she swiped the crispy edge right off the plate\n\n[Pre-Chorus 2]\nSo we stacked those little pancakes six stories high\nI put the candle in sideways and called it a vibe\nDev went to film it, Maya said, Hold up\nI wanna make my wish before it goes in the chat\n\n[Chorus 2]\nChat, are we cooked? I'm low-key blessed\nI've got blueberry jam on my Sunday best\nLet me cook, let me cook, take another bite\nThat burnt cake might be the funniest part of the night\nWe can catch an L and still eat good\nChat, are we cooked? I think we're good\n\n[Bridge]\nShe said this whole week's been an L, for real\nI almost stayed home eating cereal for a meal\nThen you sent that invite with my name spelled wrong\nAnd I knew I'd get roasted if I took too long\nShe blew out the candle, I handed her a fork\nAnd she took the whole stack with her out to the porch\n\n[Chorus]\nChat, are we cooked? Yeah, the pan's still hot\nEverybody grab a fork, take whatever you want\nLet me cook one more, keep a seat for me\nMaya gets the last blueberry, birthday decree\nWe can catch an L and still eat good\nThrow the windows wide, let the whole block look\nBy the time I sit down, she's saved me a bite\n\n[Closing Tag]\nShe puts down her phone and we split what she saved\nChat, we're good tonight\n[End]",
+        "duration": 275,
+        "bpm": 96,
+        "musicalSettings": {
+          "genre": "Bass-forward pop-funk rock",
+          "meter": "4/4",
+          "structure": "Sung intro, verse, pre-chorus, chorus, second verse, pre-chorus, chorus, bridge, expanded final chorus, closing tag",
+          "performance": "Natural solo singing with conversational syncopation in the verses and sustained melodic hooks in the choruses",
+          "energy": "A brisk opening pocket, buoyant choruses, a quieter birthday wish in the bridge, and a warm full-band finish",
+          "lyricWorkflow": "Original story lyrics that use Gen Z slang in jokes, reactions, and a group-chat hook whose meaning changes as the party comes together",
+          "instruments": [
+            "Electric bass",
+            "Drum kit",
+            "Clean electric guitar",
+            "Electric piano"
+          ]
+        }
+      },
+      "lyrics": {
+        "text": "[Intro]\nChat, be so for real\nWhy's the oven making that sound?\n\n[Verse 1]\nI dropped the cake reveal at seven on the dot\nLocked in, clean apron, thought I ate with that shot\nThen the smoke alarm went off in the middle of my flex\nAnd the cake slid out looking like a charcoal brick\nMaya sent a skull, then three dots, then a text\nSaid she's on the bus and she's two stops away\nI've got one blue candle and a bag of pancake mix\nAnd the group chat wants to know if the party's still on\n\n[Pre-Chorus 1]\nOkay, the frosting's fine, the smoke is giving lore\nSomebody crack a window, somebody get the door\nPut the good plates out, I can still finesse this\nChat, if you have notes, put 'em on the guest list\n\n[Chorus 1]\nChat, are we cooked? I'm low-key pressed\nI've got pancake batter on my Sunday best\nLet me cook, let me cook, just give me a sec\nIf the first one flops, I've got a whole stack left\nWe can catch an L and still eat good\nChat, are we cooked? I think we're good\n\n[Verse 2]\nJo pulled up with jam in a takeout cup\nDev flipped one so hard it got stuck to the hood\nThe next one came out shaped like Lake Michigan\nI said it's artisanal and we all just nodded\nMaya walked in while I scraped off the ceiling\nSaw the sad little candle and caught what I was feeling\nSaid, Dude, you remembered blueberry's my favorite\nThen she swiped the crispy edge right off the plate\n\n[Pre-Chorus 2]\nSo we stacked those little pancakes six stories high\nI put the candle in sideways and called it a vibe\nDev went to film it, Maya said, Hold up\nI wanna make my wish before it goes in the chat\n\n[Chorus 2]\nChat, are we cooked? I'm low-key blessed\nI've got blueberry jam on my Sunday best\nLet me cook, let me cook, take another bite\nThat burnt cake might be the funniest part of the night\nWe can catch an L and still eat good\nChat, are we cooked? I think we're good\n\n[Bridge]\nShe said this whole week's been an L, for real\nI almost stayed home eating cereal for a meal\nThen you sent that invite with my name spelled wrong\nAnd I knew I'd get roasted if I took too long\nShe blew out the candle, I handed her a fork\nAnd she took the whole stack with her out to the porch\n\n[Chorus]\nChat, are we cooked? Yeah, the pan's still hot\nEverybody grab a fork, take whatever you want\nLet me cook one more, keep a seat for me\nMaya gets the last blueberry, birthday decree\nWe can catch an L and still eat good\nThrow the windows wide, let the whole block look\nBy the time I sit down, she's saved me a bite\n\n[Closing Tag]\nShe puts down her phone and we split what she saved\nChat, we're good tonight",
+        "kind": "written",
+        "cues": [
+          {
+            "line": 5,
+            "start": 15.94,
+            "end": 18.84
+          },
+          {
+            "line": 6,
+            "start": 18.84,
+            "end": 23.44
+          },
+          {
+            "line": 7,
+            "start": 24.01,
+            "end": 28.8
+          },
+          {
+            "line": 8,
+            "start": 28.8,
+            "end": 35.64
+          },
+          {
+            "line": 9,
+            "start": 35.64,
+            "end": 38.94
+          },
+          {
+            "line": 10,
+            "start": 38.94,
+            "end": 43.46
+          },
+          {
+            "line": 11,
+            "start": 44.18,
+            "end": 48.8
+          },
+          {
+            "line": 12,
+            "start": 48.8,
+            "end": 53.62
+          },
+          {
+            "line": 16,
+            "start": 60.14,
+            "end": 65.8
+          },
+          {
+            "line": 17,
+            "start": 66.66,
+            "end": 70.98
+          },
+          {
+            "line": 18,
+            "start": 71.56,
+            "end": 75.68
+          },
+          {
+            "line": 21,
+            "start": 76.32,
+            "end": 81.04
+          },
+          {
+            "line": 22,
+            "start": 81.82,
+            "end": 86.28
+          },
+          {
+            "line": 23,
+            "start": 86.86,
+            "end": 91.04
+          },
+          {
+            "line": 24,
+            "start": 91.78,
+            "end": 96.3
+          },
+          {
+            "line": 25,
+            "start": 96.84,
+            "end": 100.03
+          },
+          {
+            "line": 26,
+            "start": 100.03,
+            "end": 102.83
+          },
+          {
+            "line": 29,
+            "start": 105.31,
+            "end": 110.33
+          },
+          {
+            "line": 30,
+            "start": 110.33,
+            "end": 113.59
+          },
+          {
+            "line": 31,
+            "start": 114.05,
+            "end": 117.83
+          },
+          {
+            "line": 32,
+            "start": 118.81,
+            "end": 124.11
+          },
+          {
+            "line": 33,
+            "start": 124.11,
+            "end": 129.23
+          },
+          {
+            "line": 34,
+            "start": 129.23,
+            "end": 132.77
+          },
+          {
+            "line": 35,
+            "start": 134.03,
+            "end": 137.73
+          },
+          {
+            "line": 36,
+            "start": 139.07,
+            "end": 142.57
+          },
+          {
+            "line": 39,
+            "start": 142.89,
+            "end": 147.67
+          },
+          {
+            "line": 40,
+            "start": 149.01,
+            "end": 153.69
+          },
+          {
+            "line": 41,
+            "start": 153.69,
+            "end": 158.53
+          },
+          {
+            "line": 42,
+            "start": 158.91,
+            "end": 163.61
+          },
+          {
+            "line": 45,
+            "start": 165.05,
+            "end": 168.49
+          },
+          {
+            "line": 46,
+            "start": 169.27,
+            "end": 173.83
+          },
+          {
+            "line": 47,
+            "start": 174.35,
+            "end": 178.49
+          },
+          {
+            "line": 48,
+            "start": 179.13,
+            "end": 184.01
+          },
+          {
+            "line": 49,
+            "start": 184.19,
+            "end": 187.33
+          },
+          {
+            "line": 50,
+            "start": 187.33,
+            "end": 190.13
+          },
+          {
+            "line": 53,
+            "start": 193.31,
+            "end": 198.55
+          },
+          {
+            "line": 54,
+            "start": 199.03,
+            "end": 203.57
+          },
+          {
+            "line": 55,
+            "start": 204.29,
+            "end": 208.55
+          },
+          {
+            "line": 56,
+            "start": 209.13,
+            "end": 213.67
+          },
+          {
+            "line": 57,
+            "start": 214.31,
+            "end": 218.75
+          },
+          {
+            "line": 58,
+            "start": 219.21,
+            "end": 223.15
+          },
+          {
+            "line": 61,
+            "start": 223.15,
+            "end": 228.59
+          },
+          {
+            "line": 62,
+            "start": 229.33,
+            "end": 233.61
+          },
+          {
+            "line": 63,
+            "start": 234.17,
+            "end": 238.49
+          },
+          {
+            "line": 64,
+            "start": 239.49,
+            "end": 243.15
+          },
+          {
+            "line": 65,
+            "start": 243.15,
+            "end": 248.57
+          },
+          {
+            "line": 66,
+            "start": 249.11,
+            "end": 253.45
+          },
+          {
+            "line": 67,
+            "start": 254.33,
+            "end": 257.55
+          },
+          {
+            "line": 70,
+            "start": 259.11,
+            "end": 261.91
+          },
+          {
+            "line": 71,
+            "start": 262.41,
+            "end": 264.33
+          }
+        ]
+      },
+      "collections": [
+        "distonyc"
+      ],
+      "qualityIssues": [
+        {
+          "code": "long_instrumental_break",
+          "seconds": 15.24
+        }
+      ],
+      "generationProfile": "v8",
+      "musicBackend": "eleven_music",
+      "pitchRepair": "wild",
+      "voiceEpoch": 250,
+      "guide": {
+        "sha256": "b4880a377122c6644f2840420aea33b25b58e7d159f53560343b98e8d593b837",
+        "bytes": 6601709,
+        "duration": 275.069375,
+        "url": "https://github.com/legauntt/yehry3/releases/download/distonyc-v1/distonyc-fefccdc3de77b4b3131cf03b-b4880a377122.mp3"
+      },
+      "originalPrompt": {
+        "idea": "Tony goes full Gen Z slang",
+        "direction": "Use the prompt as written.",
+        "keep": "Surprise me.",
+        "basisSongs": [],
+        "voiceModel": "v9",
+        "voiceEpoch": 250,
+        "musicBackend": "eleven_music",
+        "generation": {
+          "version": 1,
+          "candidates": 1,
+          "lyricWorkflow": "auto",
+          "performance": "natural",
+          "energy": "auto",
+          "variation": "balanced",
+          "reviewLyrics": false,
+          "vocalGainDb": 0,
+          "backingGainDb": 0,
+          "pitchRepair": "wild",
+          "duration": 275
+        },
+        "generationProfile": "v8"
+      }
+    },
+    {
       "id": "distonyc-7cec69b32a5266b523be3604",
       "title": "Boot Screen Blues",
       "url": "https://github.com/legauntt/yehry3/releases/download/distonyc-v1/distonyc-7cec69b32a5266b523be3604-cd12d82f253f.mp3",
