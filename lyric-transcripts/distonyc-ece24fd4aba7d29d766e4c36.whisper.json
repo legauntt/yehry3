@@ -1,0 +1,397 @@
+{
+  "version": 1,
+  "songId": "distonyc-ece24fd4aba7d29d766e4c36",
+  "audioUrl": "https://github.com/legauntt/yehry3/releases/download/distonyc-v1/distonyc-ece24fd4aba7d29d766e4c36-cf5449b2b09e.mp3",
+  "audioSha256": "cf5449b2b09e0a33ca60f5393cb628327c630c5973076ca390694571916990a6",
+  "inputSha256": "732dc7482ece55360915ae613a01ceaeda9cb9ae6fd20cc4cb5c35fe60048eb8",
+  "input": "converted-tony-vocals",
+  "model": "faster-whisper large-v3-turbo",
+  "review": "machine",
+  "duration": 260.049,
+  "segments": [
+    {
+      "start": 15.62,
+      "end": 23.84,
+      "text": "My kids and their friends have the kitchen chairs turned toward a phone propped up on a cereal box.",
+      "uncertain": true
+    },
+    {
+      "start": 24.04,
+      "end": 27.76,
+      "text": "My daughter says he ate and I lift up the foil.",
+      "uncertain": false
+    },
+    {
+      "start": 27.76,
+      "end": 31.66,
+      "text": "There's a whole stack of pizza in front of us all",
+      "uncertain": false
+    },
+    {
+      "start": 31.66,
+      "end": 35.82,
+      "text": "My son says he ate and I lift up the foil",
+      "uncertain": true
+    },
+    {
+      "start": 35.82,
+      "end": 39.68,
+      "text": "There's a whole stack of pizza in front of us all",
+      "uncertain": false
+    },
+    {
+      "start": 39.68,
+      "end": 43.8,
+      "text": "My son says we're cooked, so I check on the oven",
+      "uncertain": false
+    },
+    {
+      "start": 43.8,
+      "end": 47.7,
+      "text": "His friend says let him cook and I turn it back on",
+      "uncertain": false
+    },
+    {
+      "start": 47.7,
+      "end": 51.74,
+      "text": "Three of them laugh and the fourth one says dad",
+      "uncertain": true
+    },
+    {
+      "start": 51.74,
+      "end": 56.0,
+      "text": "We're watching a guy try to dance in crotch sash",
+      "uncertain": true
+    },
+    {
+      "start": 56.0,
+      "end": 59.54,
+      "text": "I drag up a chair and let's start it again",
+      "uncertain": false
+    },
+    {
+      "start": 59.54,
+      "end": 63.52,
+      "text": "The clip takes six seconds, the recap takes ten",
+      "uncertain": true
+    },
+    {
+      "start": 63.52,
+      "end": 67.58,
+      "text": "I drag up a chair and let's start it again",
+      "uncertain": false
+    },
+    {
+      "start": 67.58,
+      "end": 69.8,
+      "text": "Thin the kit to rim clicks",
+      "uncertain": false
+    },
+    {
+      "start": 69.8,
+      "end": 72.64,
+      "text": "Let the world enter echo the little skip",
+      "uncertain": true
+    },
+    {
+      "start": 72.64,
+      "end": 74.14,
+      "text": "Describing the bass pickup",
+      "uncertain": false
+    },
+    {
+      "start": 74.14,
+      "end": 77.82,
+      "text": "Keep the lyric about singing around the table",
+      "uncertain": false
+    },
+    {
+      "start": 77.82,
+      "end": 79.82,
+      "text": "In the single-lead performance",
+      "uncertain": false
+    },
+    {
+      "start": 79.82,
+      "end": 83.8,
+      "text": "By the time I find out who's supposed to be cooking",
+      "uncertain": false
+    },
+    {
+      "start": 83.8,
+      "end": 85.8,
+      "text": "You're halfway through a joke",
+      "uncertain": false
+    },
+    {
+      "start": 85.8,
+      "end": 94.68,
+      "text": "about the wall. Can you run that back from the part where he ate? I got every word I just got",
+      "uncertain": true
+    },
+    {
+      "start": 94.68,
+      "end": 104.14,
+      "text": "here late. I pull out my phone and start taking notes. It's giving, I type, then I wait for the",
+      "uncertain": true
+    },
+    {
+      "start": 104.14,
+      "end": 112.22,
+      "text": "rest. My son looks over and says that's the whole thing. I say, what did it give? And he buries his",
+      "uncertain": false
+    },
+    {
+      "start": 112.22,
+      "end": 114.14,
+      "text": "head. Then I frack",
+      "uncertain": true
+    },
+    {
+      "start": 114.14,
+      "end": 115.5,
+      "text": "Truman rap seat.",
+      "uncertain": true
+    },
+    {
+      "start": 116.02,
+      "end": 117.84,
+      "text": "Lucy walk with a give",
+      "uncertain": true
+    },
+    {
+      "start": 117.84,
+      "end": 119.62,
+      "text": "and he buries his head.",
+      "uncertain": false
+    },
+    {
+      "start": 119.82,
+      "end": 121.86,
+      "text": "Then I tell his friend you sound",
+      "uncertain": false
+    },
+    {
+      "start": 121.86,
+      "end": 123.58,
+      "text": "like a broken record.",
+      "uncertain": false
+    },
+    {
+      "start": 124.08,
+      "end": 125.94,
+      "text": "She asked me which part",
+      "uncertain": false
+    },
+    {
+      "start": 125.94,
+      "end": 127.8,
+      "text": "of the record breaks.",
+      "uncertain": false
+    },
+    {
+      "start": 128.06,
+      "end": 129.86,
+      "text": "I show her the needle",
+      "uncertain": false
+    },
+    {
+      "start": 129.86,
+      "end": 131.62,
+      "text": "that skips on my old",
+      "uncertain": false
+    },
+    {
+      "start": 131.62,
+      "end": 133.7,
+      "text": "45. She plays",
+      "uncertain": false
+    },
+    {
+      "start": 133.7,
+      "end": 135.6,
+      "text": "that same half a second",
+      "uncertain": false
+    },
+    {
+      "start": 135.6,
+      "end": 137.74,
+      "text": "eight times. I tie",
+      "uncertain": false
+    },
+    {
+      "start": 137.74,
+      "end": 139.8,
+      "text": "it, then the kit to rim clicks.",
+      "uncertain": false
+    },
+    {
+      "start": 140.0,
+      "end": 141.5,
+      "text": "Let the world, it's a record",
+      "uncertain": true
+    },
+    {
+      "start": 141.5,
+      "end": 146.36,
+      "text": "Oh, the little skip described in the lyric and rebuild on the bass pickup.",
+      "uncertain": true
+    },
+    {
+      "start": 150.56,
+      "end": 154.48,
+      "text": "I got every word where'd the sentence go?",
+      "uncertain": false
+    },
+    {
+      "start": 155.88,
+      "end": 158.62,
+      "text": "I can hear you fine from the hall.",
+      "uncertain": false
+    },
+    {
+      "start": 161.34,
+      "end": 165.84,
+      "text": "By the time I find out who's supposed to be cooking,",
+      "uncertain": false
+    },
+    {
+      "start": 166.32,
+      "end": 169.56,
+      "text": "you're halfway through a joke about the wall.",
+      "uncertain": false
+    },
+    {
+      "start": 169.56,
+      "end": 173.54,
+      "text": "Can you run that back from the part where he ate?",
+      "uncertain": false
+    },
+    {
+      "start": 173.84,
+      "end": 177.62,
+      "text": "I got every word I just got here late.",
+      "uncertain": false
+    },
+    {
+      "start": 178.68,
+      "end": 182.72,
+      "text": "The pizza goes cold while she chops up a sound.",
+      "uncertain": false
+    },
+    {
+      "start": 183.1,
+      "end": 186.58,
+      "text": "My son taps a beat with his ring on the table.",
+      "uncertain": false
+    },
+    {
+      "start": 187.06,
+      "end": 190.62,
+      "text": "They ask me to say something into the phone.",
+      "uncertain": false
+    },
+    {
+      "start": 191.06,
+      "end": 194.6,
+      "text": "They ask me to say something into the phone.",
+      "uncertain": false
+    },
+    {
+      "start": 195.04,
+      "end": 198.88,
+      "text": "I lean in close and say, who's doing dishes?",
+      "uncertain": false
+    },
+    {
+      "start": 199.62,
+      "end": 203.26,
+      "text": "She plays it right back with the skip underneath.",
+      "uncertain": true
+    },
+    {
+      "start": 203.78,
+      "end": 207.68,
+      "text": "Now the whole table singing the question with me.",
+      "uncertain": false
+    },
+    {
+      "start": 208.72,
+      "end": 211.8,
+      "text": "I quit every word, every word.",
+      "uncertain": false
+    },
+    {
+      "start": 212.48,
+      "end": 216.4,
+      "text": "Where the sentence go, oh me, me.",
+      "uncertain": true
+    },
+    {
+      "start": 217.7,
+      "end": 220.66,
+      "text": "That fume approach did the rims go.",
+      "uncertain": true
+    },
+    {
+      "start": 220.74,
+      "end": 223.58,
+      "text": "Now my own voice is coming out of that phone.",
+      "uncertain": false
+    },
+    {
+      "start": 224.06,
+      "end": 227.54,
+      "text": "My daughter says, dad, you waiting, slides me a slice.",
+      "uncertain": true
+    },
+    {
+      "start": 227.54,
+      "end": 231.54,
+      "text": "I take a big bite and say, yeah, I know",
+      "uncertain": false
+    },
+    {
+      "start": 232.52,
+      "end": 234.32,
+      "text": "Can you run that bat?",
+      "uncertain": true
+    },
+    {
+      "start": 234.66,
+      "end": 236.62,
+      "text": "Leave the volume right there",
+      "uncertain": false
+    },
+    {
+      "start": 236.62,
+      "end": 239.46,
+      "text": "My son scoots over and pulls up a chair",
+      "uncertain": false
+    },
+    {
+      "start": 239.46,
+      "end": 241.66,
+      "text": "I've got sauce on my sleeve",
+      "uncertain": false
+    },
+    {
+      "start": 241.66,
+      "end": 243.52,
+      "text": "And the beat in my feet",
+      "uncertain": false
+    },
+    {
+      "start": 243.52,
+      "end": 246.44,
+      "text": "Go on, play the next one, save me a C",
+      "uncertain": false
+    },
+    {
+      "start": 257.54,
+      "end": 257.94,
+      "text": "You",
+      "uncertain": true
+    }
+  ]
+}
