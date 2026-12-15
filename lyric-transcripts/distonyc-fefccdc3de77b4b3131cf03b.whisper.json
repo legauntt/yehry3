@@ -1,0 +1,301 @@
+{
+  "version": 1,
+  "songId": "distonyc-fefccdc3de77b4b3131cf03b",
+  "audioUrl": "https://github.com/legauntt/yehry3/releases/download/distonyc-v1/distonyc-fefccdc3de77b4b3131cf03b-696a17acf553.mp3",
+  "audioSha256": "696a17acf553da926d81436145a80b8e42b3a4061d2a21824a246833e7907228",
+  "inputSha256": "26e75a0ebed249889083d9f367bdb215fa80f7ad135a4acb5732b1cb129007c2",
+  "input": "converted-tony-vocals",
+  "model": "faster-whisper large-v3-turbo",
+  "review": "machine",
+  "duration": 275.069375,
+  "segments": [
+    {
+      "start": 14.66,
+      "end": 18.9,
+      "text": "I dropped the cake, reveal it's seven on the die",
+      "uncertain": true
+    },
+    {
+      "start": 18.9,
+      "end": 23.54,
+      "text": "Locked in, clean apron, thought I ate with that shot",
+      "uncertain": false
+    },
+    {
+      "start": 23.54,
+      "end": 28.96,
+      "text": "Then the smoke alarm went off in the middle of my flex",
+      "uncertain": false
+    },
+    {
+      "start": 28.96,
+      "end": 33.68,
+      "text": "And the cake's lit out looking like a charcoal brick",
+      "uncertain": true
+    },
+    {
+      "start": 35.0,
+      "end": 39.06,
+      "text": "Maya sent a skull, then three dots, then a text",
+      "uncertain": true
+    },
+    {
+      "start": 39.06,
+      "end": 43.62,
+      "text": "Said she's on the bus and she's two stops away",
+      "uncertain": false
+    },
+    {
+      "start": 43.62,
+      "end": 49.04,
+      "text": "I've got one blue candle and a bag of pancake mix",
+      "uncertain": false
+    },
+    {
+      "start": 49.04,
+      "end": 53.88,
+      "text": "And the group chat wants to know if the party's still on",
+      "uncertain": false
+    },
+    {
+      "start": 55.92,
+      "end": 65.42,
+      "text": "okay the frosting's fine the smoke is getting lower somebody crack a window somebody get the",
+      "uncertain": true
+    },
+    {
+      "start": 65.42,
+      "end": 75.4,
+      "text": "door but the good plates out i can still finesse this chat if you have notes put them on the guest",
+      "uncertain": true
+    },
+    {
+      "start": 75.4,
+      "end": 87.84,
+      "text": "list chat are we cooked i'm low-key pressed i've got pancake batter on my sunday best let me cook",
+      "uncertain": true
+    },
+    {
+      "start": 87.84,
+      "end": 98.06,
+      "text": "let me cook just give me a sec if the first one flops i've got a whole stack left we can catch an",
+      "uncertain": false
+    },
+    {
+      "start": 98.06,
+      "end": 100.02,
+      "text": "and still eat good.",
+      "uncertain": true
+    },
+    {
+      "start": 100.02,
+      "end": 101.4,
+      "text": "Chad, are we cooked?",
+      "uncertain": false
+    },
+    {
+      "start": 101.46,
+      "end": 102.92,
+      "text": "I think we're good.",
+      "uncertain": false
+    },
+    {
+      "start": 104.98,
+      "end": 109.02,
+      "text": "Joe pulled up with jam in a takeout cup.",
+      "uncertain": false
+    },
+    {
+      "start": 109.34,
+      "end": 113.68,
+      "text": "Then flipped one so hard it got stuck to the hood.",
+      "uncertain": false
+    },
+    {
+      "start": 113.98,
+      "end": 118.0,
+      "text": "The next one came out shaped like Lake Michigan.",
+      "uncertain": false
+    },
+    {
+      "start": 118.76,
+      "end": 123.64,
+      "text": "I said it's artisanal and we all just nodded.",
+      "uncertain": false
+    },
+    {
+      "start": 123.64,
+      "end": 128.12,
+      "text": "Maya walked in while I scraped off the ceiling",
+      "uncertain": false
+    },
+    {
+      "start": 128.12,
+      "end": 133.1,
+      "text": "Saw the sad little candle and caught what I was feeling",
+      "uncertain": false
+    },
+    {
+      "start": 133.92,
+      "end": 138.12,
+      "text": "Said, dude, you remembered blueberries, my favorite",
+      "uncertain": false
+    },
+    {
+      "start": 138.12,
+      "end": 142.68,
+      "text": "Then she swiped the crispy edge right off the plate",
+      "uncertain": false
+    },
+    {
+      "start": 142.68,
+      "end": 147.84,
+      "text": "So we stacked those little pancakes six stories high",
+      "uncertain": false
+    },
+    {
+      "start": 147.84,
+      "end": 153.72,
+      "text": "I put the candle in sideways and called it a vibe",
+      "uncertain": true
+    },
+    {
+      "start": 153.72,
+      "end": 158.58,
+      "text": "Dev went to film it, Maya said, hold up",
+      "uncertain": true
+    },
+    {
+      "start": 158.58,
+      "end": 164.5,
+      "text": "I wanna make my wish before it goes in the chai",
+      "uncertain": false
+    },
+    {
+      "start": 164.5,
+      "end": 168.8,
+      "text": "Chad, are we cooked? I'm low-key blessed",
+      "uncertain": false
+    },
+    {
+      "start": 168.8,
+      "end": 173.92,
+      "text": "I've got blueberry jam on my Sunday best",
+      "uncertain": false
+    },
+    {
+      "start": 173.92,
+      "end": 178.62,
+      "text": "Let me cook, let me cook, take another bite",
+      "uncertain": false
+    },
+    {
+      "start": 178.62,
+      "end": 183.98,
+      "text": "That bird cake might be the funniest part of the night",
+      "uncertain": true
+    },
+    {
+      "start": 183.98,
+      "end": 187.48,
+      "text": "We can catch an L and still eat good",
+      "uncertain": false
+    },
+    {
+      "start": 187.48,
+      "end": 190.42,
+      "text": "Chad, are we cooked? I think we're good",
+      "uncertain": false
+    },
+    {
+      "start": 193.14,
+      "end": 198.62,
+      "text": "She said this whole week's been an L for real",
+      "uncertain": false
+    },
+    {
+      "start": 198.62,
+      "end": 203.76,
+      "text": "I almost stayed home eating cereal for a meal",
+      "uncertain": false
+    },
+    {
+      "start": 203.76,
+      "end": 208.68,
+      "text": "Then you sent that invite with my name spelled wrong",
+      "uncertain": false
+    },
+    {
+      "start": 208.68,
+      "end": 213.82,
+      "text": "And I knew I'd get roasted if I took too long",
+      "uncertain": true
+    },
+    {
+      "start": 213.82,
+      "end": 218.86,
+      "text": "She blew out the candle, I handed her a fork",
+      "uncertain": false
+    },
+    {
+      "start": 218.86,
+      "end": 224.02,
+      "text": "And she took the whole stack with her out to the pole",
+      "uncertain": true
+    },
+    {
+      "start": 224.02,
+      "end": 228.72,
+      "text": "Chad, are we cooked? Yeah, the pan's still hot",
+      "uncertain": false
+    },
+    {
+      "start": 228.72,
+      "end": 233.74,
+      "text": "Everybody grab a fork, take whatever you want",
+      "uncertain": false
+    },
+    {
+      "start": 233.74,
+      "end": 238.66,
+      "text": "Let me cook one more, keep a seat for me",
+      "uncertain": true
+    },
+    {
+      "start": 238.66,
+      "end": 243.54,
+      "text": "Maya gets the last blueberry birthday decree",
+      "uncertain": false
+    },
+    {
+      "start": 243.54,
+      "end": 248.74,
+      "text": "We can catch it hell and still eat good",
+      "uncertain": true
+    },
+    {
+      "start": 248.74,
+      "end": 253.64,
+      "text": "Throw the windows wide, let the whole block look",
+      "uncertain": true
+    },
+    {
+      "start": 253.64,
+      "end": 257.62,
+      "text": "By the time I sit down, she saved me a bite",
+      "uncertain": true
+    },
+    {
+      "start": 258.82,
+      "end": 262.06,
+      "text": "She puts down her phone and never split what she saved",
+      "uncertain": false
+    },
+    {
+      "start": 262.06,
+      "end": 263.66,
+      "text": "Chat worker tonight",
+      "uncertain": false
+    }
+  ]
+}
