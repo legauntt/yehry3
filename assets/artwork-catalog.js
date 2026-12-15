@@ -3320,5 +3320,21 @@ export default {
         "createdAt": "2026-12-09T10:10:07.130Z"
       }
     ]
+  },
+  "distonyc-fefccdc3de77b4b3131cf03b": {
+    "src": "/assets/artwork/distonyc-fefccdc3de77b4b3131cf03b-incubating-cf2fc66dc3ff-a6e8923f44945969-q86.webp",
+    "alt": "Cover artwork for Chat, Are We Cooked.",
+    "theme": "generated",
+    "tier": 0,
+    "remixed": false,
+    "treatment": "incubating",
+    "model": "gpt-image-2",
+    "sourceHash": "32eb6d4259724339d734a8cd94326e534851e1399b3e4eedd915b34931d5f026",
+    "promptHash": "ef0ffcaa23d9cbfcad2f3d34bfa3d52818af963ab7517646d5b091889177887e",
+    "createdAt": "2026-12-15T03:43:06.229Z",
+    "missingSources": [],
+    "previous": null,
+    "firstSeenAt": "2026-12-15T03:42:44.013Z",
+    "history": []
   }
 };
