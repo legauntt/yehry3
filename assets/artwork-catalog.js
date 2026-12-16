@@ -3344,19 +3344,25 @@ export default {
     ]
   },
   "distonyc-ece24fd4aba7d29d766e4c36": {
-    "src": "/assets/artwork/distonyc-ece24fd4aba7d29d766e4c36-incubating-32498a029a6f-77ab14f470d445e4-q86.webp",
+    "src": "/assets/artwork/distonyc-ece24fd4aba7d29d766e4c36-mature-ee6782b123b6-a3102bb8e1694d9e-q86.webp",
     "alt": "Cover artwork for I Got Every Word.",
     "theme": "generated",
     "tier": 0,
     "remixed": false,
-    "treatment": "incubating",
+    "treatment": "mature",
     "model": "gpt-image-2",
     "sourceHash": "23186c277425ba1c1e1ca8ed9a90a5e83d0cb174a7877f3d2b57511a38853b15",
-    "promptHash": "013ed8f377c0de41c638a6c4e97afb11e159dc166626998c2fd604a97a56cb37",
-    "createdAt": "2026-12-15T05:19:04.677Z",
+    "promptHash": "b681800e80590a3ae5199119d949142ae849421dc3f5b9c2ddca9f20ca5ef99f",
+    "createdAt": "2026-12-16T05:22:34.465Z",
     "missingSources": [],
-    "previous": null,
+    "previous": "/assets/artwork/distonyc-ece24fd4aba7d29d766e4c36-incubating-32498a029a6f-77ab14f470d445e4-q86.webp",
     "firstSeenAt": "2026-12-15T05:18:45.106Z",
-    "history": []
+    "history": [
+      {
+        "src": "/assets/artwork/distonyc-ece24fd4aba7d29d766e4c36-incubating-32498a029a6f-77ab14f470d445e4-q86.webp",
+        "alt": "Cover artwork for I Got Every Word.",
+        "createdAt": "2026-12-15T05:19:04.677Z"
+      }
+    ]
   }
 };
