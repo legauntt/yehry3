@@ -3364,5 +3364,21 @@ export default {
         "createdAt": "2026-12-15T05:19:04.677Z"
       }
     ]
+  },
+  "distonyc-3fa587235c754fa72355457a": {
+    "src": "/assets/artwork/distonyc-3fa587235c754fa72355457a-incubating-9137a6794c5b-bafb7918ab7e3bad-q86.webp",
+    "alt": "Cover artwork for What's Behind the Black Ink.",
+    "theme": "generated",
+    "tier": 0,
+    "remixed": false,
+    "treatment": "incubating",
+    "model": "gpt-image-2",
+    "sourceHash": "adf43ee801c7f65a55a8b5102f7a144bace76e5833670f9788d283d446d50096",
+    "promptHash": "229f3455f1217442f837428ce50f1f6fc7c60dd4905d1ab9d623bd6ebb7a1b5a",
+    "createdAt": "2026-12-17T07:13:06.744Z",
+    "missingSources": [],
+    "previous": null,
+    "firstSeenAt": "2026-12-17T07:12:44.709Z",
+    "history": []
   }
 };
