@@ -2,6 +2,355 @@
   "version": 1,
   "songs": [
     {
+      "id": "distonyc-3fa587235c754fa72355457a",
+      "title": "What's Behind the Black Ink",
+      "url": "https://github.com/legauntt/yehry3/releases/download/distonyc-v1/distonyc-3fa587235c754fa72355457a-93d96582e49a.mp3",
+      "duration": 245.02857142857144,
+      "collection": "distonyc",
+      "voiceModel": "v9",
+      "publishedAt": "2026-12-17T07:09:48.802Z",
+      "authoredBy": "Scythe",
+      "songPlan": {
+        "version": 1,
+        "title": "What's Behind the Black Ink",
+        "recipe": "new",
+        "style": "rock",
+        "keyscale": "D minor",
+        "arrangement": "A 245-second investigative rock ballad with dark Americana and restrained blues-rock influences. Steady 4/4 at 84 BPM in D minor. Open with a descending piano figure, muted electric guitar and a warm, moving electric bass. Establish the lead melody within the opening six seconds. Use a single clear, steadily pitched lead with natural conversational phrasing, measured melodic tension and sustained chorus notes. Gradually introduce acoustic rhythm guitar, live drums and Hammond organ. Give the verses a sober documentary quality, making questions and distinctions between allegations and established evidence audible through careful phrasing. Expand each chorus with stronger drum accents, open guitar chords and a memorable ascending melody on the black ink question. Keep verses two and three connected through brief instrumental responses. Pull the accompaniment back during the bridge, then build toward a full-band final chorus with an emotionally determined melodic delivery. Preserve the supplied lyrics exactly in their original sequence. Pace the outro's two lines deliberately, sustaining the final word until approximately 235 seconds. Resolve on a final D minor chord and allow ten seconds of natural decay. Use the selected Tony V9 voice profile.",
+        "lyrics": "[Verse 1]\nTwo men laughing for the cameras\nAt a party years ago\nOne became the nation's president\nOne had secrets down below\nNow the pictures look much different\nAnd the questions multiply\nEvery page concealed from daylight\nLeaves another question why\n\n[Chorus]\nWhat's behind the black ink?\nWhat's beneath the seal?\nWhat could make a powerful man\nAfraid of what the files reveal?\nIs it fear of old connections?\nIs it fear of what they show?\nWhen you've spent your life controlling headlines\nThere are things you dread to know\n\n[Verse 2]\nThere's a photograph of friendship\nThere's a record of their ties\nThere's a lawsuit once withdrawn\nWith disturbing allegations inside\nA girl of thirteen stood at the center\nOf a claim against both men\nAn accusation never proven\nThat deserves remembering again\n\n[Verse 3]\nHis former lawyer met with Maxwell\nBehind the prison walls\nAnd the public had its questions\nAbout what was said at all\nWas she looking for protection?\nWas there something more at stake?\nEvery carefully chosen answer\nLeaves another silence in its wake\n\n[Chorus]\nWhat's behind the black ink?\nWhat's beneath the seal?\nWhat could make a powerful man\nAfraid of what the files reveal?\nIs it fear of old connections?\nIs it fear of losing face?\nWould the names inside those folders\nShake the foundations of his base?\n\n[Bridge]\nPerhaps the greatest fear is simple\nWhen you've built yourself a throne\nYou can't control another witness\nOr the things they've always known\nAnd the people who were children\nWhen the wealthy had their fun\nHave been waiting through the decades\nFor accountability to come\n\n[Chorus]\nBring the records into daylight\nLet the evidence unfold\nLet the powerful face the questions\nThey have never quite controlled\nLet the survivors keep their privacy\nLet the verified facts stand tall\nThere should never be a name so mighty\nThat the law can't reach at all\n\n[Outro]\nPresidents will come and go\nBut the ink remembers still\n[End]",
+        "duration": 245,
+        "bpm": 84,
+        "musicalSettings": {
+          "genre": "Investigative Americana rock ballad",
+          "meter": "4/4",
+          "structure": "Verse 1, chorus, verse 2, verse 3, chorus, bridge, final chorus, sung outro and resolved ending",
+          "performance": "Natural, measured melodic lead with conversational verses and sustained, expressive choruses.",
+          "energy": "Quiet investigative opening, gradually intensifying questions, reflective bridge and determined final chorus.",
+          "lyricWorkflow": "Preserve the complete submitted lyric sheet verbatim, including its questions and distinctions between allegations and verified evidence.",
+          "instruments": [
+            "Piano",
+            "Electric guitar",
+            "Acoustic guitar",
+            "Electric bass",
+            "Live drums",
+            "Hammond organ"
+          ]
+        }
+      },
+      "lyrics": {
+        "text": "[Verse 1]\nTwo men laughing for the cameras\nAt a party years ago\nOne became the nation's president\nOne had secrets down below\nNow the pictures look much different\nAnd the questions multiply\nEvery page concealed from daylight\nLeaves another question why\n\n[Chorus]\nWhat's behind the black ink?\nWhat's beneath the seal?\nWhat could make a powerful man\nAfraid of what the files reveal?\nIs it fear of old connections?\nIs it fear of what they show?\nWhen you've spent your life controlling headlines\nThere are things you dread to know\n\n[Verse 2]\nThere's a photograph of friendship\nThere's a record of their ties\nThere's a lawsuit once withdrawn\nWith disturbing allegations inside\nA girl of thirteen stood at the center\nOf a claim against both men\nAn accusation never proven\nThat deserves remembering again\n\n[Verse 3]\nHis former lawyer met with Maxwell\nBehind the prison walls\nAnd the public had its questions\nAbout what was said at all\nWas she looking for protection?\nWas there something more at stake?\nEvery carefully chosen answer\nLeaves another silence in its wake\n\n[Chorus]\nWhat's behind the black ink?\nWhat's beneath the seal?\nWhat could make a powerful man\nAfraid of what the files reveal?\nIs it fear of old connections?\nIs it fear of losing face?\nWould the names inside those folders\nShake the foundations of his base?\n\n[Bridge]\nPerhaps the greatest fear is simple\nWhen you've built yourself a throne\nYou can't control another witness\nOr the things they've always known\nAnd the people who were children\nWhen the wealthy had their fun\nHave been waiting through the decades\nFor accountability to come\n\n[Chorus]\nBring the records into daylight\nLet the evidence unfold\nLet the powerful face the questions\nThey have never quite controlled\nLet the survivors keep their privacy\nLet the verified facts stand tall\nThere should never be a name so mighty\nThat the law can't reach at all\n\n[Outro]\nPresidents will come and go\nBut the ink remembers still",
+        "kind": "written",
+        "cues": [
+          {
+            "line": 3,
+            "start": 8.44,
+            "end": 11.08
+          },
+          {
+            "line": 4,
+            "start": 12.08,
+            "end": 13.96
+          },
+          {
+            "line": 5,
+            "start": 16.05,
+            "end": 19.62
+          },
+          {
+            "line": 6,
+            "start": 20.72,
+            "end": 22.96
+          },
+          {
+            "line": 7,
+            "start": 22.96,
+            "end": 28.06
+          },
+          {
+            "line": 8,
+            "start": 29.04,
+            "end": 31.2
+          },
+          {
+            "line": 11,
+            "start": 33.82,
+            "end": 36.66
+          },
+          {
+            "line": 12,
+            "start": 37.62,
+            "end": 39.72
+          },
+          {
+            "line": 13,
+            "start": 41.84,
+            "end": 45.06
+          },
+          {
+            "line": 14,
+            "start": 45.06,
+            "end": 49.02
+          },
+          {
+            "line": 15,
+            "start": 50.68,
+            "end": 53.58
+          },
+          {
+            "line": 16,
+            "start": 53.58,
+            "end": 57.06
+          },
+          {
+            "line": 17,
+            "start": 57.06,
+            "end": 62.3
+          },
+          {
+            "line": 18,
+            "start": 62.3,
+            "end": 65.54
+          },
+          {
+            "line": 21,
+            "start": 65.54,
+            "end": 70.84
+          },
+          {
+            "line": 22,
+            "start": 70.84,
+            "end": 74.38
+          },
+          {
+            "line": 23,
+            "start": 74.38,
+            "end": 78.82
+          },
+          {
+            "line": 24,
+            "start": 80.46,
+            "end": 83.7
+          },
+          {
+            "line": 25,
+            "start": 84.62,
+            "end": 87.96
+          },
+          {
+            "line": 26,
+            "start": 88.98,
+            "end": 91.58
+          },
+          {
+            "line": 27,
+            "start": 93.66,
+            "end": 94.84
+          },
+          {
+            "line": 32,
+            "start": 96.4,
+            "end": 99.76
+          },
+          {
+            "line": 33,
+            "start": 100.88,
+            "end": 105.18
+          },
+          {
+            "line": 34,
+            "start": 105.18,
+            "end": 108.42
+          },
+          {
+            "line": 35,
+            "start": 108.42,
+            "end": 113.52
+          },
+          {
+            "line": 36,
+            "start": 114.68,
+            "end": 117.32
+          },
+          {
+            "line": 37,
+            "start": 118.76,
+            "end": 122.4
+          },
+          {
+            "line": 38,
+            "start": 123.2,
+            "end": 125.9
+          },
+          {
+            "line": 41,
+            "start": 128.24,
+            "end": 131.02
+          },
+          {
+            "line": 42,
+            "start": 132.14,
+            "end": 134
+          },
+          {
+            "line": 43,
+            "start": 134,
+            "end": 139.52
+          },
+          {
+            "line": 44,
+            "start": 139.52,
+            "end": 143.38
+          },
+          {
+            "line": 45,
+            "start": 144.9,
+            "end": 147.7
+          },
+          {
+            "line": 46,
+            "start": 149.34,
+            "end": 151.48
+          },
+          {
+            "line": 47,
+            "start": 153.58,
+            "end": 156.76
+          },
+          {
+            "line": 48,
+            "start": 156.76,
+            "end": 159.96
+          },
+          {
+            "line": 51,
+            "start": 159.96,
+            "end": 163.06
+          },
+          {
+            "line": 52,
+            "start": 163.92,
+            "end": 166.18
+          },
+          {
+            "line": 53,
+            "start": 167.94,
+            "end": 171.64
+          },
+          {
+            "line": 54,
+            "start": 172.42,
+            "end": 175.06
+          },
+          {
+            "line": 55,
+            "start": 176.86,
+            "end": 180.14
+          },
+          {
+            "line": 56,
+            "start": 181.08,
+            "end": 183.6
+          },
+          {
+            "line": 57,
+            "start": 184.54,
+            "end": 188.82
+          },
+          {
+            "line": 58,
+            "start": 188.82,
+            "end": 191.94
+          },
+          {
+            "line": 61,
+            "start": 191.94,
+            "end": 195.16
+          },
+          {
+            "line": 62,
+            "start": 195.16,
+            "end": 198.28
+          },
+          {
+            "line": 63,
+            "start": 200.24,
+            "end": 203.74
+          },
+          {
+            "line": 64,
+            "start": 203.74,
+            "end": 206.88
+          },
+          {
+            "line": 65,
+            "start": 208.76,
+            "end": 211.66
+          },
+          {
+            "line": 66,
+            "start": 211.66,
+            "end": 216.26
+          },
+          {
+            "line": 67,
+            "start": 216.26,
+            "end": 220.88
+          },
+          {
+            "line": 68,
+            "start": 222.08,
+            "end": 226.44
+          },
+          {
+            "line": 71,
+            "start": 226.44,
+            "end": 229.32
+          },
+          {
+            "line": 72,
+            "start": 230.6,
+            "end": 233.06
+          }
+        ]
+      },
+      "collections": [
+        "distonyc"
+      ],
+      "generationProfile": "v8",
+      "musicBackend": "eleven_music",
+      "pitchRepair": "wild",
+      "voiceEpoch": 250,
+      "guide": {
+        "sha256": "0aa57b399c65d4e6e9e0fa017868617f53b95baaa1ae8eeb2ee3d3bb2a1af59d",
+        "bytes": 5880729,
+        "duration": 245.028542,
+        "url": "https://github.com/legauntt/yehry3/releases/download/distonyc-v1/distonyc-3fa587235c754fa72355457a-0aa57b399c65.mp3"
+      },
+      "originalPrompt": {
+        "idea": "The most likely explanation for why Donald Trump has vetoed the Epstein Files Disclosure bill, as a descriptive song.",
+        "direction": "Use the prompt as written.",
+        "keep": "Surprise me.",
+        "basisSongs": [],
+        "voiceModel": "v9",
+        "voiceEpoch": 250,
+        "musicBackend": "eleven_music",
+        "generation": {
+          "version": 1,
+          "candidates": 1,
+          "lyricWorkflow": "auto",
+          "performance": "natural",
+          "energy": "auto",
+          "variation": "balanced",
+          "reviewLyrics": false,
+          "vocalGainDb": 0,
+          "backingGainDb": 0,
+          "pitchRepair": "wild",
+          "duration": 245
+        },
+        "generationProfile": "v8"
+      }
+    },
+    {
       "id": "distonyc-ece24fd4aba7d29d766e4c36",
       "title": "I Got Every Word",
       "url": "https://github.com/legauntt/yehry3/releases/download/distonyc-v1/distonyc-ece24fd4aba7d29d766e4c36-cf5449b2b09e.mp3",
