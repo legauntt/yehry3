@@ -2,6 +2,294 @@
   "version": 1,
   "songs": [
     {
+      "id": "distonyc-38f006d74f82a858284b7599",
+      "title": "One More Run",
+      "url": "https://github.com/legauntt/yehry3/releases/download/distonyc-v1/distonyc-38f006d74f82a858284b7599-d33c0c0171a6.mp3",
+      "duration": 195.00408163265305,
+      "collection": "distonyc",
+      "voiceModel": "v9",
+      "publishedAt": "2026-12-19T08:55:24.150Z",
+      "authoredBy": "Pancakeo",
+      "songPlan": {
+        "version": 1,
+        "title": "One More Run",
+        "recipe": "new",
+        "style": "rock",
+        "keyscale": "E minor",
+        "arrangement": "Driving progressive blues-rock with a hypnotic 4/4 groove at 116 BPM. A prominent melodic electric bass represents the repetitive farming cycle, supported by syncopated drums, crunchy electric guitar, Hammond organ and occasional atmospheric analog synthesizer. Introduce small rhythmic and harmonic rewards throughout the repeating groove, creating a musical parallel to intermittent reinforcement. Begin singing within six seconds. Use one clear, steadily pitched male lead with natural melodic phrasing, connected syllables and sustained chorus notes, allowing room for the selected Tony V9 voice's character. The verses convey weary determination, the choruses erupt into hopeful obsession, and the bridge briefly strips the arrangement down before rebuilding into the final chorus. Give the closing lines increasingly spacious phrasing. Sustain the final word 'run' until approximately 3:05, resolve on E minor, and let the final chord decay naturally through 3:15.",
+        "lyrics": "[Verse 1]\nAnother portal opens wide\nAnother morning disappears\nThe Council falls at Travincal\nI've been doing this for years\nA flash of gold beside the stairs\nMy heart forgets a beat\nAnother useless amulet\nAnother small defeat\n\n[Chorus]\nOne more run, one more chance\nLet the numbers make me dance\nJah never came and Ber never fell\nBut there's always something down in Hell\nSomething waiting underneath the sun\nClose my eyes, it's one more run\n\n[Verse 2]\nThe Countess keeps her little stones\nThe cows have nothing new\nI found a broken ethereal axe\nAnd seven runes of Thul\nThen something good appears at last\nEnough to pull me in\nA little taste of victory\nAnd the cycle starts again\n\n[Chorus]\nOne more run, one more chance\nLet the numbers make me dance\nJah never came and Ber never fell\nBut there's always something down in Hell\nSomething waiting underneath the sun\nClose my eyes, it's one more run\n\n[Bridge]\nI cannot tell you when it happens\nI cannot tell you why\nA thousand empty expectations\nThen a color catches my eye\nEvery failure buys a ticket\nEvery treasure feeds the flame\nThe odds have never learned my face\nBut I remember every name\n\n[Chorus]\nOne more run, one more chance\nLet the numbers make me dance\nNo Enigma waiting in my chest\nStill I swear the next one's best\nThe daylight finds me sitting here\nAnother season, another year\n\n[Outro]\nI save and quit, the screen goes black\nI know tomorrow I'll be back\nThe runes are somewhere in the great unknown\nAnd Hell will never leave me alone\nOne more run\n[End]",
+        "duration": 195,
+        "bpm": 116,
+        "musicalSettings": {
+          "genre": "Progressive blues-rock",
+          "meter": "4/4",
+          "structure": "Verse 1, chorus, verse 2, chorus, bridge, final chorus, sung outro",
+          "performance": "Natural melodic delivery with sustained hooks and expressive rhythmic phrasing",
+          "energy": "Hypnotic momentum, bursts of excitement, mounting frustration and a resigned finale",
+          "lyricWorkflow": "Original Diablo II narrative exploring rare loot, repetitive farming and intermittent reinforcement",
+          "instruments": [
+            "Electric bass",
+            "Electric guitar",
+            "Drum kit",
+            "Hammond organ",
+            "Analog synthesizer"
+          ]
+        }
+      },
+      "lyrics": {
+        "text": "[Verse 1]\nAnother portal opens wide\nAnother morning disappears\nThe Council falls at Travincal\nI've been doing this for years\nA flash of gold beside the stairs\nMy heart forgets a beat\nAnother useless amulet\nAnother small defeat\n\n[Chorus]\nOne more run, one more chance\nLet the numbers make me dance\nJah never came and Ber never fell\nBut there's always something down in Hell\nSomething waiting underneath the sun\nClose my eyes, it's one more run\n\n[Verse 2]\nThe Countess keeps her little stones\nThe cows have nothing new\nI found a broken ethereal axe\nAnd seven runes of Thul\nThen something good appears at last\nEnough to pull me in\nA little taste of victory\nAnd the cycle starts again\n\n[Chorus]\nOne more run, one more chance\nLet the numbers make me dance\nJah never came and Ber never fell\nBut there's always something down in Hell\nSomething waiting underneath the sun\nClose my eyes, it's one more run\n\n[Bridge]\nI cannot tell you when it happens\nI cannot tell you why\nA thousand empty expectations\nThen a color catches my eye\nEvery failure buys a ticket\nEvery treasure feeds the flame\nThe odds have never learned my face\nBut I remember every name\n\n[Chorus]\nOne more run, one more chance\nLet the numbers make me dance\nNo Enigma waiting in my chest\nStill I swear the next one's best\nThe daylight finds me sitting here\nAnother season, another year\n\n[Outro]\nI save and quit, the screen goes black\nI know tomorrow I'll be back\nThe runes are somewhere in the great unknown\nAnd Hell will never leave me alone\nOne more run",
+        "kind": "written",
+        "cues": [
+          {
+            "line": 1,
+            "start": 11.9,
+            "end": 14.02
+          },
+          {
+            "line": 2,
+            "start": 14.02,
+            "end": 15.3
+          },
+          {
+            "line": 3,
+            "start": 15.3,
+            "end": 17.88
+          },
+          {
+            "line": 4,
+            "start": 17.88,
+            "end": 20
+          },
+          {
+            "line": 5,
+            "start": 20,
+            "end": 22.28
+          },
+          {
+            "line": 6,
+            "start": 22.28,
+            "end": 23.6
+          },
+          {
+            "line": 7,
+            "start": 23.6,
+            "end": 26.22
+          },
+          {
+            "line": 11,
+            "start": 28.06,
+            "end": 31.28
+          },
+          {
+            "line": 12,
+            "start": 32.86,
+            "end": 35.44
+          },
+          {
+            "line": 13,
+            "start": 36.88,
+            "end": 39.32
+          },
+          {
+            "line": 14,
+            "start": 41.16,
+            "end": 43.68
+          },
+          {
+            "line": 16,
+            "start": 47.32,
+            "end": 52.12
+          },
+          {
+            "line": 19,
+            "start": 57.1,
+            "end": 59.34
+          },
+          {
+            "line": 20,
+            "start": 59.84,
+            "end": 61
+          },
+          {
+            "line": 21,
+            "start": 61.84,
+            "end": 63.68
+          },
+          {
+            "line": 22,
+            "start": 63.68,
+            "end": 65.26
+          },
+          {
+            "line": 23,
+            "start": 66.04,
+            "end": 68.6
+          },
+          {
+            "line": 29,
+            "start": 87.24,
+            "end": 89.16
+          },
+          {
+            "line": 30,
+            "start": 89.16,
+            "end": 94.08
+          },
+          {
+            "line": 31,
+            "start": 94.68,
+            "end": 97.28
+          },
+          {
+            "line": 32,
+            "start": 97.28,
+            "end": 100.5
+          },
+          {
+            "line": 33,
+            "start": 101.12,
+            "end": 103.88
+          },
+          {
+            "line": 34,
+            "start": 103.88,
+            "end": 108.16
+          },
+          {
+            "line": 37,
+            "start": 108.16,
+            "end": 111.98
+          },
+          {
+            "line": 38,
+            "start": 114.04,
+            "end": 116.18
+          },
+          {
+            "line": 39,
+            "start": 117.81,
+            "end": 122.18
+          },
+          {
+            "line": 40,
+            "start": 122.18,
+            "end": 125
+          },
+          {
+            "line": 41,
+            "start": 125.97,
+            "end": 127.98
+          },
+          {
+            "line": 42,
+            "start": 128.66,
+            "end": 130.6
+          },
+          {
+            "line": 43,
+            "start": 130.6,
+            "end": 134.64
+          },
+          {
+            "line": 44,
+            "start": 134.84,
+            "end": 137.62
+          },
+          {
+            "line": 47,
+            "start": 139.98,
+            "end": 143.08
+          },
+          {
+            "line": 48,
+            "start": 144.58,
+            "end": 147.46
+          },
+          {
+            "line": 49,
+            "start": 148.78,
+            "end": 151.28
+          },
+          {
+            "line": 50,
+            "start": 152.84,
+            "end": 155.54
+          },
+          {
+            "line": 51,
+            "start": 156.6,
+            "end": 159.02
+          },
+          {
+            "line": 52,
+            "start": 159.34,
+            "end": 161.86
+          },
+          {
+            "line": 55,
+            "start": 162.84,
+            "end": 165.8
+          },
+          {
+            "line": 56,
+            "start": 166.96,
+            "end": 170.1
+          },
+          {
+            "line": 57,
+            "start": 171.12,
+            "end": 173.8
+          },
+          {
+            "line": 58,
+            "start": 175.28,
+            "end": 178.06
+          },
+          {
+            "line": 59,
+            "start": 180,
+            "end": 183.66
+          }
+        ]
+      },
+      "collections": [
+        "distonyc"
+      ],
+      "generationProfile": "v8",
+      "musicBackend": "eleven_music",
+      "pitchRepair": "wild",
+      "voiceEpoch": 250,
+      "guide": {
+        "sha256": "5b8d344edb48ef6855f1a76267c0d1c651a8067ab5563ba879be49d18677ea37",
+        "bytes": 4680142,
+        "duration": 195.004083,
+        "url": "https://github.com/legauntt/yehry3/releases/download/distonyc-v1/distonyc-38f006d74f82a858284b7599-5b8d344edb48.mp3"
+      },
+      "originalPrompt": {
+        "idea": "The never ending grind in Diablo 2, the Jah and Ber that never dropped, the intermittent reinforcement",
+        "direction": "Use the prompt as written.",
+        "keep": "Surprise me.",
+        "basisSongs": [],
+        "voiceModel": "v9",
+        "voiceEpoch": 250,
+        "musicBackend": "eleven_music",
+        "generation": {
+          "version": 1,
+          "candidates": 1,
+          "lyricWorkflow": "auto",
+          "performance": "natural",
+          "energy": "auto",
+          "variation": "balanced",
+          "reviewLyrics": false,
+          "vocalGainDb": 0,
+          "backingGainDb": 0,
+          "pitchRepair": "wild",
+          "duration": 195
+        },
+        "generationProfile": "v8"
+      }
+    },
+    {
       "id": "distonyc-3fa587235c754fa72355457a",
       "title": "What's Behind the Black Ink",
       "url": "https://github.com/legauntt/yehry3/releases/download/distonyc-v1/distonyc-3fa587235c754fa72355457a-93d96582e49a.mp3",
