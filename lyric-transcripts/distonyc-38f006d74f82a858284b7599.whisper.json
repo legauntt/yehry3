@@ -1,0 +1,289 @@
+{
+  "version": 1,
+  "songId": "distonyc-38f006d74f82a858284b7599",
+  "audioUrl": "https://github.com/legauntt/yehry3/releases/download/distonyc-v1/distonyc-38f006d74f82a858284b7599-d33c0c0171a6.mp3",
+  "audioSha256": "d33c0c0171a63a4bbab238fcbb603c40bb179a1595c87c952d3ca235033e2ddb",
+  "inputSha256": "5c9e77b90de2d49992adae903440c94ca6645987173a2495acff1e6ca3a6c866",
+  "input": "converted-tony-vocals",
+  "model": "faster-whisper large-v3-turbo",
+  "review": "machine",
+  "duration": 195.0040625,
+  "segments": [
+    {
+      "start": 12.04,
+      "end": 15.68,
+      "text": "Another portal opens wide, another morning disappears",
+      "uncertain": true
+    },
+    {
+      "start": 15.68,
+      "end": 19.92,
+      "text": "The council falls, a trap and Kyle have been doing this for years",
+      "uncertain": true
+    },
+    {
+      "start": 19.92,
+      "end": 23.9,
+      "text": "A flash of gold beside the stairs, my heart forgets to be",
+      "uncertain": false
+    },
+    {
+      "start": 23.9,
+      "end": 28.22,
+      "text": "Another useless amulet, another small effete",
+      "uncertain": true
+    },
+    {
+      "start": 28.22,
+      "end": 31.66,
+      "text": "One more run, one more chance",
+      "uncertain": false
+    },
+    {
+      "start": 32.36,
+      "end": 36.02,
+      "text": "Let the numbers make me dance",
+      "uncertain": false
+    },
+    {
+      "start": 36.02,
+      "end": 39.56,
+      "text": "You never came and burn, never fell",
+      "uncertain": true
+    },
+    {
+      "start": 40.62,
+      "end": 43.82,
+      "text": "But there's always something down in hell",
+      "uncertain": false
+    },
+    {
+      "start": 44.9,
+      "end": 47.84,
+      "text": "Something waiting under me for some",
+      "uncertain": false
+    },
+    {
+      "start": 49.42,
+      "end": 52.48,
+      "text": "Close my eyes, it's one more run",
+      "uncertain": false
+    },
+    {
+      "start": 57.04,
+      "end": 59.64,
+      "text": "The countess keeps her little stones",
+      "uncertain": false
+    },
+    {
+      "start": 59.64,
+      "end": 61.16,
+      "text": "The cows have nothing new",
+      "uncertain": true
+    },
+    {
+      "start": 61.16,
+      "end": 63.82,
+      "text": "I found a broken ethereal axe",
+      "uncertain": false
+    },
+    {
+      "start": 63.82,
+      "end": 65.44,
+      "text": "And seven runes of fool",
+      "uncertain": true
+    },
+    {
+      "start": 65.44,
+      "end": 69.08,
+      "text": "And something good appears at last",
+      "uncertain": false
+    },
+    {
+      "start": 69.08,
+      "end": 72.78,
+      "text": "Enough to pull me in",
+      "uncertain": false
+    },
+    {
+      "start": 73.68,
+      "end": 75.92,
+      "text": "A little taste of victory",
+      "uncertain": false
+    },
+    {
+      "start": 75.92,
+      "end": 77.82,
+      "text": "And the cycle starts again",
+      "uncertain": false
+    },
+    {
+      "start": 86.08,
+      "end": 89.7,
+      "text": "One more run, one more chance",
+      "uncertain": true
+    },
+    {
+      "start": 89.7,
+      "end": 94.02,
+      "text": "Let the numbers make me dance",
+      "uncertain": false
+    },
+    {
+      "start": 94.02,
+      "end": 97.44,
+      "text": "You never came and burn, never fell",
+      "uncertain": true
+    },
+    {
+      "start": 97.44,
+      "end": 100.66,
+      "text": "But there's always something down in hell",
+      "uncertain": false
+    },
+    {
+      "start": 100.66,
+      "end": 103.78,
+      "text": "Something waiting underneath the sun",
+      "uncertain": false
+    },
+    {
+      "start": 105.22,
+      "end": 108.42,
+      "text": "Close my eyes, it's one more run",
+      "uncertain": true
+    },
+    {
+      "start": 108.42,
+      "end": 112.32,
+      "text": "I cannot tell you when it happens",
+      "uncertain": false
+    },
+    {
+      "start": 112.94,
+      "end": 116.56,
+      "text": "I cannot tell you why",
+      "uncertain": false
+    },
+    {
+      "start": 116.56,
+      "end": 120.4,
+      "text": "A thousand empty expectations",
+      "uncertain": false
+    },
+    {
+      "start": 120.4,
+      "end": 124.9,
+      "text": "Then a color catches my eye",
+      "uncertain": false
+    },
+    {
+      "start": 124.9,
+      "end": 128.08,
+      "text": "Every failure buys a ticket",
+      "uncertain": false
+    },
+    {
+      "start": 128.08,
+      "end": 130.72,
+      "text": "Every treasure feeds the flame",
+      "uncertain": false
+    },
+    {
+      "start": 130.72,
+      "end": 134.72,
+      "text": "The odds have never learned my face",
+      "uncertain": false
+    },
+    {
+      "start": 134.72,
+      "end": 137.44,
+      "text": "But I remember every name",
+      "uncertain": true
+    },
+    {
+      "start": 139.86,
+      "end": 143.64,
+      "text": "One more run, one more chance",
+      "uncertain": false
+    },
+    {
+      "start": 143.64,
+      "end": 147.84,
+      "text": "Let the numbers make me dance",
+      "uncertain": false
+    },
+    {
+      "start": 147.84,
+      "end": 151.86,
+      "text": "No enigma waiting in my chest",
+      "uncertain": false
+    },
+    {
+      "start": 151.86,
+      "end": 156.12,
+      "text": "Still I swear the next one's best",
+      "uncertain": false
+    },
+    {
+      "start": 156.12,
+      "end": 159.1,
+      "text": "The daylight finds me sitting here",
+      "uncertain": false
+    },
+    {
+      "start": 159.1,
+      "end": 161.9,
+      "text": "Another season, another year",
+      "uncertain": false
+    },
+    {
+      "start": 161.9,
+      "end": 164.18,
+      "text": "I'll save and quit",
+      "uncertain": false
+    },
+    {
+      "start": 164.18,
+      "end": 166.14,
+      "text": "The screen goes black",
+      "uncertain": true
+    },
+    {
+      "start": 166.14,
+      "end": 170.54,
+      "text": "I know tomorrow I'll be back",
+      "uncertain": false
+    },
+    {
+      "start": 170.54,
+      "end": 172.74,
+      "text": "The rooms are somewhere",
+      "uncertain": false
+    },
+    {
+      "start": 172.74,
+      "end": 174.14,
+      "text": "In the great unknown",
+      "uncertain": true
+    },
+    {
+      "start": 174.14,
+      "end": 178.24,
+      "text": "And hell will never leave me alone",
+      "uncertain": false
+    },
+    {
+      "start": 180.36,
+      "end": 183.18,
+      "text": "One more eye",
+      "uncertain": true
+    },
+    {
+      "start": 193.58,
+      "end": 194.98,
+      "text": "You",
+      "uncertain": true
+    }
+  ]
+}
