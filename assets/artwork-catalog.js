@@ -3386,5 +3386,21 @@ export default {
         "createdAt": "2026-12-17T07:13:06.744Z"
       }
     ]
+  },
+  "distonyc-38f006d74f82a858284b7599": {
+    "src": "/assets/artwork/distonyc-38f006d74f82a858284b7599-incubating-211a1f2b4fb0-a00e4ab7b76f2c49-q86.webp",
+    "alt": "Cover artwork for One More Run.",
+    "theme": "generated",
+    "tier": 0,
+    "remixed": false,
+    "treatment": "incubating",
+    "model": "gpt-image-2",
+    "sourceHash": "9e1b4edadee8c84f545bd14b72c5a41baef4e15ec191a65420688d17fb92396d",
+    "promptHash": "f93f2d3fbf8b458fa1edb577cc0b447af77683b9fc9c178f070451c4dbb87c21",
+    "createdAt": "2026-12-19T08:58:03.675Z",
+    "missingSources": [],
+    "previous": null,
+    "firstSeenAt": "2026-12-19T08:57:43.396Z",
+    "history": []
   }
 };
