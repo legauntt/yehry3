@@ -76,6 +76,28 @@ export function compactSources(packet) {
   return { sources, texts };
 }
 
+// Keep the creative direction stable across the two lifecycle renders.
+// Use the planned genre before the generic recipe ("rock" covers many genres).
+export function sleeveDirection(song) {
+  const plan = song.songPlan || {};
+  const genre = [plan.genre, plan.genres, plan.musicalSettings?.genre, song.genre, song.tags,
+    String(plan.arrangement || "").split(/[.!?]/)[0], plan.style, song.style].flat().filter(Boolean).join(" ");
+  const types = [
+    [/\b(comedy|comedic|satire|satirical|parody|funk)\b/i, "Playful screenprint. Exaggerate a single visual joke, with a yellow field, vermilion, turquoise and ink-black halftone shadows."],
+    [/\b(opera|operatic|aria|orchestral|classical)\b/i, "Theatrical gouache. Use monumental stage shapes, a single shaft of light, lapis blue and scarlet."],
+    [/\b(electronic|edm|house|techno|synth\w*|electro\w*|eurodance|trance)\b/i, "Surreal studio photography. Use hard geometric shadows and translucent objects lit by electric cyan and fuchsia."],
+    [/\b(blues|soul|jazz|swing)\b/i, "Distressed two-ink woodcut on warm ivory stock. Use deep indigo and rust with bold carved negative space."],
+    [/\b(experimental|avant-garde|industrial|noise|glitch)\b/i, "Surreal hand-cut photomontage. Use torn paper, shocking scale changes and one acid green accent on monochrome."],
+  ];
+  const fallback = [
+    "Graphic linocut in oxblood and off-white. Carve out a single high-contrast silhouette.",
+    "Paper theatre miniature with layered cutouts, tactile shadows and a crisp sky-blue ground.",
+    "Bold editorial illustration in jade and tangerine. Use a single off-center close-up and generous negative space.",
+  ];
+  return types.find(([match]) => match.test(genre))?.[1] ||
+    fallback[parseInt(digest(song.id || song.title || "record").slice(0, 4), 16) % fallback.length];
+}
+
 export function makePrompt(packet, treatment, direction = "") {
   if (!treatments[treatment]) throw new Error("Unknown treatment");
   return `Use case: illustration-story
@@ -83,6 +105,7 @@ Asset type: original square album cover for a listening dashboard.
 Primary request: Interpret this particular song using ALL available source material below: its complete published lyrics, original request (including preserved lyrics and reference descriptions), and every choice in its song plan.
 Translate its genre, instrumentation, tempo, phrasing, dramatic structure, emotional arc and contradictory or comic turns into visual decisions. Do not reduce it to a title pun. For instrumentals or missing fields use the available evidence; do not pretend missing lyrics or plans exist.
 Treatment: ${treatment}. ${treatments[treatment].direction}
+Art direction: ${sleeveDirection(packet.song)} Keep the song's defining gesture readable at 64 pixels. Preserve that gesture when adding detail. Explicit visual instructions for this song take priority over this suggested palette or medium.
 Subject: Draw an actual picture: a scene, subject or visual metaphor supported by the lyrics and original prompt. Let the musical genre and arrangement inform its mood and visual style. The cover must communicate through depicted subjects, not through written words.
 Tony's appearance: Whenever Tony C is depicted, have him wearing a Gatsby cap (flat/newsboy cap) or a baseball cap. Choose whichever suits the song and scene; a portrait of Tony is optional.
 Composition: coherent original artwork, rich physical or painted texture, deliberate framing, readable as a small cover. No clip-art mascots, emoji, UI, arbitrary music-note decorations, watermarks or promotional badges. No text, letters, typography, title cards, lyric sheets, word clouds, or generic font renderings. A song title or lyric is source material to illustrate, never text to print. Keep essential subjects within the central 80 percent for square and card crops.

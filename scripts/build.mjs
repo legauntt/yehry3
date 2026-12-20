@@ -8,6 +8,7 @@ import { codeVersion } from "./code-version.mjs";
 import { lyricPronunciations } from "./lyric-pronunciations.mjs";
 import { performanceTranscripts } from "./performance-transcripts.mjs";
 import artwork from "../assets/artwork-catalog.js";
+import videos from "../assets/song-videos.js";
 import { buildArtworkPreviews } from "./artwork-previews.mjs";
 const root = path.resolve(import.meta.dirname, "..");
 const output = path.join(root, "dist");
@@ -68,7 +69,8 @@ for (const file of publicEntries) {
     filter: source => !process.env.YEHRY3_ARCHIVE_URL || !releaseVideos.has(source),
   });
 }
-await buildArtworkPreviews(root, output, artwork);
+const posters = Object.values(videos).flatMap(video => video.poster ? [video.poster] : []);
+await buildArtworkPreviews(root, output, [...Object.values(artwork), ...posters]);
 const fullCatalog = JSON.parse(await readFile(path.join(root, "catalog.json"), "utf8"));
 // Only the deploy sets this, so local builds and tests never depend on the network.
 let catalog = fullCatalog;

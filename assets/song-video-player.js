@@ -94,7 +94,9 @@ export function mountSongVideos(root, scope) {
     if (sound && autoplay) player.pause();
     status.textContent = "Loading video…";
     const duration = video.duration || 15;
-    dialog.querySelector("[data-video-description]").textContent = video.hasAudio
+    dialog.querySelector("[data-video-description]").textContent = video.treatment === "kitchen"
+      ? "12-second animated clip · Original recording"
+      : video.hasAudio
       ? `${Math.floor(duration / 60)}:${String(Math.floor(duration % 60)).padStart(2, "0")} music video · Sing along`
       : video.audio
       ? `${video.duration || 15}-second video with chorus audio · Press Play to watch with sound`

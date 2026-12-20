@@ -2,6 +2,7 @@ import { videoLaunchIcon } from "./video-launch-icons.js";
 import artwork from "./artwork-catalog.js";
 import previews from "./artwork-previews.js";
 import videos from "./song-videos.js";
+import { watchButton } from "./watch.js";
 
 export function coverSizes(view, src) {
   const { width = 1024, height = 1024 } = previews[src] || {};
@@ -13,8 +14,8 @@ export function coverSizes(view, src) {
 
 // Dashboard covers are saved images. A new song gets a quiet sleeve until its
 // artwork is ready; listener votes never redraw an image in the browser.
-export function songArtworkMarkup(song, escape, view = "grid") {
-  const art = artwork[song.id];
+export function songArtworkMarkup(song, escape, view = "grid", watching = false) {
+  const art = (watching && videos[song.id]?.poster) || artwork[song.id];
   const clip = song.url ? ` data-clip-id="${escape(song.id)}" data-clip-url="${escape(song.url)}" data-clip-title="${escape(song.title || "Untitled")}" data-clip-duration="${Number(song.duration) || 0}"` : "";
   const pending = '<div class="track-art track-art-pending"' + clip + ' role="img" aria-label="' + escape(`Cover pending for ${song.title || "this song"}`) + '"><span aria-hidden="true">' + escape(song.title || "Untitled") + '</span></div>';
   const preview = art && previews[art.src];
@@ -22,6 +23,7 @@ export function songArtworkMarkup(song, escape, view = "grid") {
   const cover = art ? `<button type="button" class="track-art-frame" data-cover-open="${escape(song.id)}" aria-label="Enlarge cover for ${escape(song.title || "this song")}" aria-haspopup="dialog" title="View full-size cover"><img class="track-art" src="${escape(art.src)}"${responsive} alt="${escape(art.alt)}" width="${preview?.width || 1024}" height="${preview?.height || 1024}" loading="lazy" decoding="async" data-cover-treatment="${escape(art.treatment || "existing")}"></button>` : pending;
   const video = videos[song.id];
   if (!video) return cover;
+  if (watching) return `<div class="track-video-art" data-video-art="${escape(song.id)}">${cover}${watchButton(song, escape)}</div>`;
   const watch = video.fullLength ? "Watch full music video" : `Watch ${video.duration || 15}-second video`;
   const doomer = video.treatment === "doomer";
   // Logo source: https://www.arbys.com/brands/arbys/logo.svg

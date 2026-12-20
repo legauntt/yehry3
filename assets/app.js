@@ -33,6 +33,7 @@ import { decorateSongLinks, mountSongLinkTooltips } from "./song-link-icons.js";
 import { songArtworkMarkup } from "./cover-art.js";
 import { mountCoverViewer } from "./cover-viewer.js";
 import { mountSongVideos } from "./song-video-player.js";
+import { matchesWatch, watchControls, watchMode, updateWatch } from "./watch.js";
 import { watchCatalog } from "./realtime.js";
 import { announceAttention, mountBadgeSounds, mountRecordSounds, songPreviewButton } from "./badge-sound.js";
 import { $, main, escape, date, badge, collections, message, busy, safeUrl, songPublishedAt, songMeta, songLinks } from "./app-ui.js";
@@ -52,6 +53,7 @@ async function library() {
       <div class="sleeve" aria-label="Tony C record sleeve"><div class="sleeve-top"><span>YEHRY3 RECORDS</span><span>VOL. 01</span></div><div class="record"><div class="record-label"><span>TONY C</span><small>& THE POSSIBILITIES</small><i></i><span class="label-bottom">PLAY IT LOUD</span></div></div><img class="band-cutout" src="/assets/band-vinyl-v1.webp" width="1000" height="493" alt="Six band members emerge from the vinyl in a cut-paper photo collage." fetchpriority="high"><img class="sleeve-shoes" src="/assets/record-shoes.svg" width="420" height="270" alt="A pair of worn lace-up shoes on the record cover."><div class="sleeve-bottom"><span>FAMILIAR VOICE.<br>UNFAMILIAR TERRITORY.</span><span class="stamp">Give it<br>a spin.</span></div></div>
     </section>
     <section class="collection" aria-labelledby="collection-title">
+      ${watchControls}
       <div class="section-heading"><h2 id="collection-title">Pick your next obsession.</h2><div class="catalog-status"><p class="small" id="track-count">Loading songs…</p><p class="small auto-refresh-note"><span aria-hidden="true">↻</span> Refreshes every 30s</p></div></div>
       <div class="catalog-tools" role="group" aria-label="Collection controls">
       <details class="catalog-filters"><summary><span>Search &amp; filters</span><span id="filter-count" hidden></span></summary>
@@ -96,7 +98,7 @@ async function library() {
     { id: "search", param: "q", defaultValue: "" },
   ];
   const pageSize = 24;
-  let catalogPage = 1, editingSearch = false;
+  let catalogPage = 1, editingSearch = false, watching = "all";
   function pageUrl(replace = true) {
     const url = new URL(location.href);
     if (catalogPage > 1) url.searchParams.set("page", catalogPage);
@@ -105,6 +107,7 @@ async function library() {
   }
   function restoreFilters(resetSearch = true) {
     const params = new URLSearchParams(location.search);
+    watching = watchMode(params.get("watch"));
     const requested = Number(params.get("page") || 1);
     catalogPage = Number.isSafeInteger(requested) && requested > 0 ? requested : 1;
     for (const { id, param, defaultValue } of filters) {
@@ -120,6 +123,8 @@ async function library() {
   }
   function shareFilters(replace = false) {
     const url = new URL(location.href);
+    if (watching === "all") url.searchParams.delete("watch");
+    else url.searchParams.set("watch", watching);
     catalogPage = 1;
     url.searchParams.delete("page");
     for (const { id, param, defaultValue } of filters) {
@@ -132,6 +137,15 @@ async function library() {
     render();
   }
   restoreFilters();
+  for (const button of main.querySelectorAll("[data-watch], [data-cut]")) {
+    button.addEventListener("click", () => {
+      if (button.getAttribute("aria-pressed") === "true") return;
+      watching = watchMode(button.dataset.watch || button.dataset.cut);
+      editingSearch = false;
+      dismissSharedSpotlight();
+      shareFilters();
+    });
+  }
   let songs = [],
     pending = [],
     visible = [],
@@ -200,7 +214,7 @@ async function library() {
   mountRecordSounds($(".record", main), () => songs);
   let initialCatalogPending = true;
   let cardsReady = false, partialTotal = null, startupPlayback = false;
-  const defaultFilters = () => !$("#search").value && $("#collection-filter").value === "all"
+  const defaultFilters = () => watching === "all" && !$("#search").value && $("#collection-filter").value === "all"
     && $("#feedback-filter").value === "all" && $("#author-filter").value === "all" && $("#sort").value === "hybrid" && !favorites.onlySaved;
   // The static fallback still lists archived songs; the last IDs the API reported keep them hidden until it answers.
   const archivedKey = "yehry3:archived-songs";
@@ -304,7 +318,7 @@ async function library() {
       ...eligible.filter((song) => song.status !== "failed"),
     ];
     const container = $("#pending-tracks");
-    container.hidden = !rows.length;
+    container.hidden = watching !== "all" || !rows.length;
     syncRows(container, rows.map((song) => {
       const percent = Math.max(0, Math.min(100, Number(song.progress?.percent) || 0));
       const title = song.title || song.idea || "Untitled request";
@@ -413,6 +427,7 @@ async function library() {
   }
   function render({ preserveViewport = false } = {}) {
     if (scope.left) return;
+    updateWatch(main, watching);
     const restoreViewport = preserveViewport ? viewportAnchor() : () => {};
     const activeFilters = [];
     if ($("#search").value) activeFilters.push(`Search: “${$("#search").value}”`);
@@ -459,6 +474,7 @@ async function library() {
     }[$("#feedback-filter").value] || (() => true);
     visible = songs.filter(
       (song) =>
+        matchesWatch(song.id, watching) &&
         song.title.toLowerCase().includes(query) &&
         (collection === "all" || collections(song).includes(collection)) && feedbackMatches(song) && ($("#author-filter").value !== "me" || authoredByMe(song, author)) && favorites.includes(song),
     );
@@ -504,8 +520,9 @@ async function library() {
     }
     const offset = (catalogPage - 1) * pageSize;
     const pageSongs = visible.slice(offset, offset + pageSize);
+    const item = watching === "all" ? "song" : watching === "films" ? "film" : "clip";
     $("#track-count").textContent =
-      `${matchingTotal} ${matchingTotal === 1 ? "song" : "songs"}${pageSongs.length ? ` · Showing ${offset + 1}–${offset + pageSongs.length}` : ""}${partialTotal !== null ? " · Loading the rest…" : ""}`;
+      `${matchingTotal} ${item}${matchingTotal === 1 ? "" : "s"}${pageSongs.length ? ` · Showing ${offset + 1}–${offset + pageSongs.length}` : ""}${partialTotal !== null ? " · Loading the rest…" : ""}`;
     document.querySelectorAll("[data-catalog-pagination]").forEach((nav) => {
       nav.hidden = pageCount <= 1;
       $("[data-catalog-page='-1']", nav).disabled = catalogPage <= 1;
@@ -519,7 +536,7 @@ async function library() {
             (
               song,
               index,
-            ) => `<article class="track${song.adminPinned ? " pinned" : ""}" data-id="${escape(song.id)}">${songArtworkMarkup(song, escape, $("#tracks").dataset.view)}
+            ) => `<article class="track${song.adminPinned ? " pinned" : ""}" data-id="${escape(song.id)}">${songArtworkMarkup(song, escape, $("#tracks").dataset.view, watching !== "all")}
         <span class="track-number">${String(offset + index + 1).padStart(2, "0")}</span><button class="play-song" data-play="${escape(song.id)}" aria-label="Play ${escape(recordingTitle(song, recordings.get(song.id)))}" aria-pressed="false"><span class="play-icon" aria-hidden="true">▶</span><span class="pause-icon" aria-hidden="true">❚❚</span></button><div class="track-info"><div class="track-heading"><div class="track-title"><h3 title="${escape(song.title)}">${escape(song.title)}</h3>${sidesBadge(song)}${songPreviewButton(song, escape)}</div>${remixBadge(song)}${recordingLabel(recordings.get(song.id), escape)}</div>${songMeta(song, recentReleases.get(song.id))}${qualityNotice(song.qualityIssues, song.reviewState, song.validationFailures, song.repairedAt)}<div class="song-menu"><button type="button" class="song-more" aria-label="More about ${escape(song.title)}" aria-expanded="false" aria-controls="song-menu-${escape(song.id)}" title="Song details and actions"><span aria-hidden="true">⋯</span></button><div class="song-menu-panel" id="song-menu-${escape(song.id)}" role="group" aria-label="Details and actions for ${escape(song.title)}"><p class="song-menu-title">${escape(recordingTitle(song, recordings.get(song.id)))}</p>${songLinks(song)}<p class="small track-listening" title="${escape(song.lastPlayedAt ? `Last listened ${date(song.lastPlayedAt)}` : "Listening history starts September 2026")}">${escape(listeningLabel(song))}</p><div class="song-actions" role="group" aria-label="Song actions">${archiveButton(song)}${pinButton(song)}${admin && signedIn("admin") ? `<button type="button" class="song-action" data-audio-edit="${escape(song.id)}">Edit audio</button>` : ""}<button type="button" class="song-action" data-feedback="downvote" data-song="${escape(song.id)}" ${song.feedback?.downvoted || !online ? "disabled" : ""}>${song.feedback?.downvoted ? "Downvoted" : "Downvote"}${Number(song.downvotes) ? ` · ${song.downvotes}` : ""}</button><button type="button" class="song-action" data-feedback="milquetoast" data-song="${escape(song.id)}" ${song.feedback?.milquetoast || !online ? "disabled" : ""}>${song.feedback?.milquetoast ? "Sent to agent" : "Milquetoast"}${Number(song.milquetoasts) ? ` · ${song.milquetoasts}` : ""}</button></div></div></div></div><span class="vote-hint" role="group"><button class="vote ${Number(song.votes) > 0 ? "has-votes" : ""}" data-vote="${escape(song.id)}" aria-label="Vote for ${escape(recordingTitle(song, recordings.get(song.id)))}"><span aria-hidden="true">${Number(song.votes) > 0 ? "♥" : "♡"}</span> <span>${online ? song.votes || 0 : "—"}</span></button><span class="vote-tooltip" role="tooltip" id="vote-tip-${escape(song.id)}"></span></span></article>`,
           )
           .join("")
@@ -634,6 +651,7 @@ async function library() {
     highlighted = id;
     if (favorites.onlySaved) $("#saved-only")?.click();
     if (!visible.some((song) => song.id === id)) {
+      if (!matchesWatch(id, watching)) watching = "all";
       $("#search").value = "";
       $("#collection-filter").value = "all";
       $("#feedback-filter").value = "all";

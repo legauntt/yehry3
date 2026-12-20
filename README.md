@@ -409,6 +409,30 @@ without a shared badge. Check `tests/browser/shared-song.spec.js` for delayed re
 background tabs, unavailable storage, reordering, mobile layout and playback continuity.
 - Running jobs use “Cancellation requested” until the PC acknowledges it. The native Windows worker plans once, resumes the existing Troofs renderer, verifies the mix, and publishes to this site. See [Windows worker operations](pc-worker/README.md).
 
+## Watch and film artwork
+
+Use `/?watch=films` or `/?watch=clips` to browse the current videos for songs
+in the available catalog. Listen returns to the full collection. Both views
+use the same filters, player and version history. Set `fullLength` on full
+films in `assets/song-videos.js`. An optional `poster` with `src` and `alt`
+can accompany a film without changing the saved sleeve or its history.
+The build generates the same thumbnail sizes for posters and covers.
+
+The kitchen animation uses the original recording of *I Got Every Word*.
+Rebuild it with `node scripts/render-kitchen.mjs "path/to/master.wav" out.mp4`
+using the 4m20s master and FFmpeg with libx264. The renderer takes 12 seconds
+from 39.5 seconds into the song and refuses to overwrite an existing file.
+Use `node scripts/render-kitchen.mjs --sheet poses.png` to inspect key poses.
+Keep the source audio and voice experiments outside the site.
+
+New artwork prompts take a visual direction from the song's genre. The direction
+is consistent across incubation and maturity. An explicit art brief takes
+precedence. Existing covers, pin protections and generation limits are unchanged.
+
+After building, run `npx playwright test --config playwright.watch.config.js`
+for the Watch, artwork and video checks. Set `YEHRY3_TEST_BROWSER=chrome`
+to exercise H.264 playback with installed Chrome.
+
 ## Validate
 
 Scrolling a lyric sheet up or down pauses auto-scrolling while playback and line

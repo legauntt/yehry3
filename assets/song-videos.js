@@ -1,5 +1,10 @@
 // Visual companions. Duration, framing and optional audio describe the published video.
 export default {
+  "distonyc-ece24fd4aba7d29d766e4c36": {
+    src: "/assets/song-videos/i-got-every-word-kitchen.mp4", duration: 12,
+    framing: "landscape", hasAudio: true, treatment: "kitchen",
+    poster: { src: "/assets/artwork/i-got-every-word-press.webp", alt: "A father in a flat cap cups an enormous ear toward a spinning pizza record." },
+  },
   "distonyc-fad542ea50cb9e529f9864df": {"src":"https://github.com/legauntt/yehry3/releases/download/song-videos-v1/thirteen-robes-neon-noir-20261012.mp4","previewSrc":"https://github.com/legauntt/yehry3/releases/download/song-videos-v1/thirteen-robes-neon-noir-preview-20261012.mp4","framing":"landscape","duration":465.08408163265307,"hasAudio":true,"fullLength":true,"treatment":"thirteen-robes-neon-noir"},
   "distonyc-d88c69ac5b02b644324e42ad": {"src":"https://github.com/legauntt/yehry3/releases/download/song-videos-v1/yeah-after-midnight-lounge-20261006.mp4","previewSrc":"https://github.com/legauntt/yehry3/releases/download/song-videos-v1/yeah-after-midnight-lounge-preview-20261006.mp4","framing":"landscape","duration":230.03428571428572,"hasAudio":true,"fullLength":true,"treatment":"midnight-jazz-film"},
   "distonyc-0dc2bea1e37dea334832f473": {"src":"https://github.com/legauntt/yehry3/releases/download/song-videos-v1/golden-answer-midnight-remedy-20261006.mp4","previewSrc":"https://github.com/legauntt/yehry3/releases/download/song-videos-v1/golden-answer-midnight-remedy-preview-20261006.mp4","framing":"landscape","duration":280.08489795918365,"hasAudio":true,"fullLength":true,"treatment":"midnight-synth-film"},

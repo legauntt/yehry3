@@ -1,4 +1,5 @@
 import artwork from "./artwork-catalog.js";
+import videos from "./song-videos.js";
 import { artworkVersions } from "./artwork-versions.js";
 
 // The whole saved cover is a native button, including keyboard activation.
@@ -49,24 +50,27 @@ export function mountCoverViewer(root, scope) {
   scope.on(root, "click", event => {
     const button = event.target.closest("[data-cover-open]");
     if (!button || dialog.open) return;
-    const art = artwork[button.dataset.coverOpen];
+    const poster = videos[button.dataset.coverOpen]?.poster;
+    const art = artwork[button.dataset.coverOpen] || poster;
     if (!art) return;
     opener = button;
     songId = button.dataset.coverOpen;
     title.textContent = button.closest(".track").querySelector("h3")?.textContent || "Song cover";
     choices = artworkVersions(art);
+    const current = choices.length - 1;
+    if (poster && poster.src !== art.src) choices.push({ ...poster, label: "Film" });
     versions.replaceChildren(...choices.map((choice, index) => {
       const button = document.createElement("button");
       button.type = "button";
       button.dataset.coverVersion = index;
       button.textContent = choice.label;
-      button.classList.toggle("is-current-version", index === choices.length - 1);
-      button.setAttribute("aria-label", `Version ${choice.label}${index === choices.length - 1 ? " (current)" : ""}`);
+      button.classList.toggle("is-current-version", index === current);
+      button.setAttribute("aria-label", `Version ${choice.label}${index === current ? " (current)" : ""}`);
       if (choice.createdAt) button.title = new Date(choice.createdAt).toLocaleString();
       return button;
     }));
     versions.hidden = choices.length < 2;
-    selectVersion(choices.length - 1);
+    selectVersion(poster && button.querySelector("img")?.getAttribute("src") === poster.src ? choices.length - 1 : current);
     dialog.showModal();
     document.documentElement.classList.add("cover-viewer-open");
     close.focus({ preventScroll: true });
