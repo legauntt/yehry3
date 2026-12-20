@@ -3388,19 +3388,25 @@ export default {
     ]
   },
   "distonyc-38f006d74f82a858284b7599": {
-    "src": "/assets/artwork/distonyc-38f006d74f82a858284b7599-incubating-211a1f2b4fb0-a00e4ab7b76f2c49-q86.webp",
+    "src": "/assets/artwork/distonyc-38f006d74f82a858284b7599-mature-42abb5c9d256-357358f86d7fb796-q86.webp",
     "alt": "Cover artwork for One More Run.",
     "theme": "generated",
     "tier": 0,
     "remixed": false,
-    "treatment": "incubating",
+    "treatment": "mature",
     "model": "gpt-image-2",
     "sourceHash": "9e1b4edadee8c84f545bd14b72c5a41baef4e15ec191a65420688d17fb92396d",
-    "promptHash": "f93f2d3fbf8b458fa1edb577cc0b447af77683b9fc9c178f070451c4dbb87c21",
-    "createdAt": "2026-12-19T08:58:03.675Z",
+    "promptHash": "cfb6a6feb7ffb6b5491a4e6e1c06f09a07dbc463a6cf5f40fa743e2859eacca5",
+    "createdAt": "2026-12-20T08:58:32.774Z",
     "missingSources": [],
-    "previous": null,
+    "previous": "/assets/artwork/distonyc-38f006d74f82a858284b7599-incubating-211a1f2b4fb0-a00e4ab7b76f2c49-q86.webp",
     "firstSeenAt": "2026-12-19T08:57:43.396Z",
-    "history": []
+    "history": [
+      {
+        "src": "/assets/artwork/distonyc-38f006d74f82a858284b7599-incubating-211a1f2b4fb0-a00e4ab7b76f2c49-q86.webp",
+        "alt": "Cover artwork for One More Run.",
+        "createdAt": "2026-12-19T08:58:03.675Z"
+      }
+    ]
   }
 };
