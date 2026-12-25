@@ -1,0 +1,277 @@
+{
+  "version": 1,
+  "songId": "distonyc-a0e078b7a0dbc5876f8aa0b9",
+  "audioUrl": "https://github.com/legauntt/yehry3/releases/download/distonyc-v1/distonyc-a0e078b7a0dbc5876f8aa0b9-35b0225eda05.mp3",
+  "audioSha256": "35b0225eda05717fba577a4a8cf2ef2a4585cb44a45a4edfa66daf0cbf6abcec",
+  "inputSha256": "3be6b018ce7105645b2d0b7d012042f3b74228c89ddf9e002ebbd2c2337e5093",
+  "input": "converted-tony-vocals",
+  "model": "faster-whisper large-v3-turbo",
+  "review": "machine",
+  "duration": 200.071875,
+  "segments": [
+    {
+      "start": 19.56,
+      "end": 22.06,
+      "text": "One way is to miss the 610",
+      "uncertain": false
+    },
+    {
+      "start": 22.06,
+      "end": 24.04,
+      "text": "By the length of a cigarette",
+      "uncertain": true
+    },
+    {
+      "start": 24.04,
+      "end": 27.12,
+      "text": "Watch your own face in the window",
+      "uncertain": false
+    },
+    {
+      "start": 27.12,
+      "end": 29.46,
+      "text": "Of the last carpool in West",
+      "uncertain": false
+    },
+    {
+      "start": 29.46,
+      "end": 32.12,
+      "text": "One way is to swear you know a shortcut",
+      "uncertain": false
+    },
+    {
+      "start": 32.12,
+      "end": 34.54,
+      "text": "Take a left where the river bends",
+      "uncertain": false
+    },
+    {
+      "start": 34.54,
+      "end": 37.2,
+      "text": "And come out by the same gas station",
+      "uncertain": false
+    },
+    {
+      "start": 37.2,
+      "end": 39.66,
+      "text": "With a different story to tell your friends",
+      "uncertain": false
+    },
+    {
+      "start": 44.88,
+      "end": 48.46,
+      "text": "The 80 bars ways of not coming",
+      "uncertain": false
+    },
+    {
+      "start": 48.46,
+      "end": 51.22,
+      "text": "I've got a few down cold",
+      "uncertain": false
+    },
+    {
+      "start": 52.42,
+      "end": 54.6,
+      "text": "There's a bus I could blame",
+      "uncertain": false
+    },
+    {
+      "start": 54.6,
+      "end": 57.16,
+      "text": "There's a cough I could fake",
+      "uncertain": false
+    },
+    {
+      "start": 57.16,
+      "end": 60.12,
+      "text": "There's a key I can swear that I lost",
+      "uncertain": false
+    },
+    {
+      "start": 62.54,
+      "end": 65.04,
+      "text": "One way is to make it to the building",
+      "uncertain": false
+    },
+    {
+      "start": 65.04,
+      "end": 67.42,
+      "text": "Read the names by the downstairs bell",
+      "uncertain": false
+    },
+    {
+      "start": 67.42,
+      "end": 70.06,
+      "text": "Let somebody through with their groceries",
+      "uncertain": false
+    },
+    {
+      "start": 70.06,
+      "end": 72.26,
+      "text": "And tell them you live here as well",
+      "uncertain": false
+    },
+    {
+      "start": 72.26,
+      "end": 75.22,
+      "text": "One way is to stand in the stairwell",
+      "uncertain": false
+    },
+    {
+      "start": 75.22,
+      "end": 77.32,
+      "text": "Till you hear them cutting the cake",
+      "uncertain": false
+    },
+    {
+      "start": 77.32,
+      "end": 80.0,
+      "text": "Then head back down with the present",
+      "uncertain": false
+    },
+    {
+      "start": 80.0,
+      "end": 82.24,
+      "text": "And eat the chocolate on the way",
+      "uncertain": false
+    },
+    {
+      "start": 102.28,
+      "end": 102.4,
+      "text": "We'll be right back.",
+      "uncertain": true
+    },
+    {
+      "start": 120.7,
+      "end": 123.28,
+      "text": "I've sent you a map with a red line",
+      "uncertain": false
+    },
+    {
+      "start": 123.28,
+      "end": 125.46,
+      "text": "I've sent you a picture of rain",
+      "uncertain": false
+    },
+    {
+      "start": 125.46,
+      "end": 128.34,
+      "text": "I've said don't wait, then wait five minutes",
+      "uncertain": false
+    },
+    {
+      "start": 128.34,
+      "end": 130.42,
+      "text": "Then made you ask me again",
+      "uncertain": false
+    },
+    {
+      "start": 130.42,
+      "end": 133.0,
+      "text": "There's a chair beside your sister",
+      "uncertain": false
+    },
+    {
+      "start": 133.0,
+      "end": 135.34,
+      "text": "That you've been satin' since half past eight",
+      "uncertain": false
+    },
+    {
+      "start": 135.34,
+      "end": 138.2,
+      "text": "I can hear her ask you for it",
+      "uncertain": false
+    },
+    {
+      "start": 138.2,
+      "end": 140.44,
+      "text": "I can hear you tell it away",
+      "uncertain": false
+    },
+    {
+      "start": 142.68,
+      "end": 145.6,
+      "text": "I typed the part about the weather",
+      "uncertain": false
+    },
+    {
+      "start": 147.68,
+      "end": 150.62,
+      "text": "I erase the bit about the train",
+      "uncertain": false
+    },
+    {
+      "start": 152.7,
+      "end": 155.84,
+      "text": "I leave your name at the top of the message",
+      "uncertain": true
+    },
+    {
+      "start": 156.96,
+      "end": 160.74,
+      "text": "It looks strange there all by itself",
+      "uncertain": false
+    },
+    {
+      "start": 162.18,
+      "end": 164.98,
+      "text": "Then I write, I'm staying home tonight",
+      "uncertain": false
+    },
+    {
+      "start": 164.98,
+      "end": 167.0,
+      "text": "You can give away my chair",
+      "uncertain": false
+    },
+    {
+      "start": 167.0,
+      "end": 169.74,
+      "text": "I press send before I can add a reason",
+      "uncertain": false
+    },
+    {
+      "start": 169.74,
+      "end": 172.1,
+      "text": "I leave the phone right there",
+      "uncertain": false
+    },
+    {
+      "start": 172.88,
+      "end": 176.0,
+      "text": "I fold the shirt along the sleeves",
+      "uncertain": false
+    },
+    {
+      "start": 176.0,
+      "end": 178.48,
+      "text": "I put it in the drawer",
+      "uncertain": false
+    },
+    {
+      "start": 178.48,
+      "end": 181.46,
+      "text": "Twelve of verse, eight of chorus",
+      "uncertain": false
+    },
+    {
+      "start": 181.46,
+      "end": 183.02,
+      "text": "Twelve of verse",
+      "uncertain": false
+    },
+    {
+      "start": 183.02,
+      "end": 185.84,
+      "text": "If you hear a car out on the street",
+      "uncertain": false
+    },
+    {
+      "start": 185.84,
+      "end": 188.56,
+      "text": "You can leave the chain across the door",
+      "uncertain": false
+    }
+  ]
+}
