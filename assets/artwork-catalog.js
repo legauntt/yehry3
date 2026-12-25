@@ -3424,5 +3424,21 @@ export default {
     "previous": null,
     "firstSeenAt": "2026-12-25T03:36:45.084Z",
     "history": []
+  },
+  "distonyc-a0e078b7a0dbc5876f8aa0b9": {
+    "src": "/assets/artwork/distonyc-a0e078b7a0dbc5876f8aa0b9-incubating-c8e9c247fa1b-2182a65adada3d6c-q86.webp",
+    "alt": "Cover artwork for Various Ways of Not Coming.",
+    "theme": "generated",
+    "tier": 0,
+    "remixed": false,
+    "treatment": "incubating",
+    "model": "gpt-image-2",
+    "sourceHash": "1ab8945212b18e42a9c2b0579f07f2214f1efa9b94149ca4fc21125e117c1d16",
+    "promptHash": "b903e0a96c58f9e44688d33e3a1d2ca89dcd684f04095ef711d89a5bed96f5b5",
+    "createdAt": "2026-12-25T21:40:02.534Z",
+    "missingSources": [],
+    "previous": null,
+    "firstSeenAt": "2026-12-25T21:39:44.328Z",
+    "history": []
   }
 };
