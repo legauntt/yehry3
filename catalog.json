@@ -2,6 +2,314 @@
   "version": 1,
   "songs": [
     {
+      "id": "distonyc-a0e078b7a0dbc5876f8aa0b9",
+      "title": "Various Ways of Not Coming",
+      "url": "https://github.com/legauntt/yehry3/releases/download/distonyc-v1/distonyc-a0e078b7a0dbc5876f8aa0b9-35b0225eda05.mp3",
+      "duration": 200.07183673469387,
+      "collection": "distonyc",
+      "voiceModel": "v9",
+      "publishedAt": "2026-12-25T21:37:55.278Z",
+      "authoredBy": "Pancakeo",
+      "songPlan": {
+        "version": 1,
+        "title": "Various Ways of Not Coming",
+        "recipe": "new",
+        "style": "rock",
+        "keyscale": "D major",
+        "arrangement": "A bass-led soul-rock song in D major at 96 BPM in 4/4. Use melodic electric bass, dry pocket drums, muted electric guitar and warm electric piano. The bass answers the ends of sung lines and pushes lightly into the chorus. Bring in one clear, steadily pitched lead in the first bar. Sing the verses in a conversational pocket with natural pickups and longer notes at the ends of couplets. Open the melody and sustain the vowels in the title line of each chorus. Thin the bridge to bass, rim clicks and electric piano so the exchange about the chair lands clearly. Bring the full band back for the final verse, then give the coda four spacious sung lines. The 80-bar form runs 4 bars of sung intro, 12 of verse, 8 of chorus, 12 of verse, 8 of chorus, 12 of bridge, 12 of final verse, 8 of coda and 4 for the chord decay. Sustain the last syllable of 'door' to about 190 seconds, then resolve once to D major and let the chord decay to 200 seconds.",
+        "lyrics": "[Intro]\nI ironed the shirt you like.\nIt's still warm on the chair.\n\n[Verse 1]\nOne way is to miss the six-ten\nBy the length of a cigarette.\nWatch your own face in the window\nOf the last car pulling west.\nOne way is to swear you know a shortcut,\nTake a left where the river bends,\nAnd come out by the same gas station\nWith a different story to tell your friends.\n\n[Chorus]\nVarious ways of not coming,\nI've got a few down cold.\nThere's a bus I could blame,\nThere's a cough I could fake,\nThere's a key I could swear that I lost.\n\n[Verse 2]\nOne way is to make it to the building,\nRead the names by the downstairs bell.\nLet somebody through with their groceries\nAnd tell them you live here as well.\nOne way is to stand in the stairwell\nTill you hear them cutting the cake,\nThen head back down with the present\nAnd eat the chocolate on the way.\n\n[Chorus]\nVarious ways of not coming,\nI've got a few down cold.\nThere's a bus I could blame,\nThere's a cough I could fake,\nThere's a key I could swear that I lost.\n\n[Bridge]\nI've sent you a map with a red line.\nI've sent you a picture of rain.\nI've said don't wait, then wait five minutes,\nThen made you ask me again.\nThere's a chair beside your sister\nThat you've been saving since half past eight.\nI can hear her ask you for it.\nI can hear you tell her to wait.\n\n[Verse]\nI type the part about the weather.\nI erase the bit about the train.\nI leave your name at the top of the message.\nIt looks strange there all by itself.\nThen I write, I'm staying home tonight.\nYou can give away my chair.\nI press send before I can add a reason.\nI leave the phone right there.\n\n[Coda]\nI fold the shirt along the sleeves.\nI put it in the drawer.\nIf you hear a car out on the street,\nYou can leave the chain across the door.\n[End]",
+        "duration": 200,
+        "bpm": 96,
+        "musicalSettings": {
+          "genre": "Bass-led soul-rock",
+          "meter": "4/4",
+          "structure": "Sung intro, verse, chorus, verse, chorus, bridge, final verse, sung coda, final chord decay",
+          "performance": "One clear, natural melodic lead with conversational verses, sustained chorus vowels and an unhurried final line.",
+          "energy": "A lively bass pocket opens into the choruses, pares back for the bridge and gathers for the final verse before settling into the coda.",
+          "lyricWorkflow": "Original English lyrics use dry comedy to move from missed trains and invented excuses to a direct message and a quiet ending.",
+          "instruments": [
+            "Electric bass",
+            "Drum kit",
+            "Muted electric guitar",
+            "Electric piano"
+          ]
+        }
+      },
+      "lyrics": {
+        "text": "[Intro]\nI ironed the shirt you like.\nIt's still warm on the chair.\n\n[Verse 1]\nOne way is to miss the six-ten\nBy the length of a cigarette.\nWatch your own face in the window\nOf the last car pulling west.\nOne way is to swear you know a shortcut,\nTake a left where the river bends,\nAnd come out by the same gas station\nWith a different story to tell your friends.\n\n[Chorus]\nVarious ways of not coming,\nI've got a few down cold.\nThere's a bus I could blame,\nThere's a cough I could fake,\nThere's a key I could swear that I lost.\n\n[Verse 2]\nOne way is to make it to the building,\nRead the names by the downstairs bell.\nLet somebody through with their groceries\nAnd tell them you live here as well.\nOne way is to stand in the stairwell\nTill you hear them cutting the cake,\nThen head back down with the present\nAnd eat the chocolate on the way.\n\n[Chorus]\nVarious ways of not coming,\nI've got a few down cold.\nThere's a bus I could blame,\nThere's a cough I could fake,\nThere's a key I could swear that I lost.\n\n[Bridge]\nI've sent you a map with a red line.\nI've sent you a picture of rain.\nI've said don't wait, then wait five minutes,\nThen made you ask me again.\nThere's a chair beside your sister\nThat you've been saving since half past eight.\nI can hear her ask you for it.\nI can hear you tell her to wait.\n\n[Verse]\nI type the part about the weather.\nI erase the bit about the train.\nI leave your name at the top of the message.\nIt looks strange there all by itself.\nThen I write, I'm staying home tonight.\nYou can give away my chair.\nI press send before I can add a reason.\nI leave the phone right there.\n\n[Coda]\nI fold the shirt along the sleeves.\nI put it in the drawer.\nIf you hear a car out on the street,\nYou can leave the chain across the door.",
+        "kind": "written",
+        "cues": [
+          {
+            "line": 5,
+            "start": 20.44,
+            "end": 22.02
+          },
+          {
+            "line": 6,
+            "start": 22.4,
+            "end": 23.68
+          },
+          {
+            "line": 7,
+            "start": 24.58,
+            "end": 27.04
+          },
+          {
+            "line": 8,
+            "start": 27.04,
+            "end": 29.14
+          },
+          {
+            "line": 9,
+            "start": 29.68,
+            "end": 31.94
+          },
+          {
+            "line": 10,
+            "start": 32.52,
+            "end": 34.3
+          },
+          {
+            "line": 11,
+            "start": 34.3,
+            "end": 36.88
+          },
+          {
+            "line": 12,
+            "start": 36.88,
+            "end": 39.7
+          },
+          {
+            "line": 15,
+            "start": 45.46,
+            "end": 48.3
+          },
+          {
+            "line": 16,
+            "start": 49.2,
+            "end": 50.84
+          },
+          {
+            "line": 17,
+            "start": 52.48,
+            "end": 54.24
+          },
+          {
+            "line": 18,
+            "start": 55.24,
+            "end": 56.88
+          },
+          {
+            "line": 19,
+            "start": 57.8,
+            "end": 59.76
+          },
+          {
+            "line": 22,
+            "start": 62.64,
+            "end": 64.84
+          },
+          {
+            "line": 23,
+            "start": 64.84,
+            "end": 67.2
+          },
+          {
+            "line": 24,
+            "start": 67.9,
+            "end": 69.84
+          },
+          {
+            "line": 25,
+            "start": 70.36,
+            "end": 72.04
+          },
+          {
+            "line": 26,
+            "start": 72.88,
+            "end": 75.08
+          },
+          {
+            "line": 27,
+            "start": 75.5,
+            "end": 77.1
+          },
+          {
+            "line": 28,
+            "start": 78.04,
+            "end": 79.92
+          },
+          {
+            "line": 29,
+            "start": 79.92,
+            "end": 82.12
+          },
+          {
+            "line": 33,
+            "start": 97.18,
+            "end": 101.3
+          },
+          {
+            "line": 34,
+            "start": 103.06,
+            "end": 104.74
+          },
+          {
+            "line": 35,
+            "start": 105.78,
+            "end": 106.92
+          },
+          {
+            "line": 36,
+            "start": 107.14,
+            "end": 109.26
+          },
+          {
+            "line": 39,
+            "start": 109.26,
+            "end": 123.16
+          },
+          {
+            "line": 40,
+            "start": 123.16,
+            "end": 125.2
+          },
+          {
+            "line": 41,
+            "start": 125.2,
+            "end": 128.2
+          },
+          {
+            "line": 42,
+            "start": 128.2,
+            "end": 130.3
+          },
+          {
+            "line": 43,
+            "start": 130.3,
+            "end": 132.84
+          },
+          {
+            "line": 44,
+            "start": 132.84,
+            "end": 135.3
+          },
+          {
+            "line": 45,
+            "start": 136.18,
+            "end": 138.14
+          },
+          {
+            "line": 46,
+            "start": 138.6,
+            "end": 140.28
+          },
+          {
+            "line": 49,
+            "start": 142.78,
+            "end": 145.72
+          },
+          {
+            "line": 50,
+            "start": 147.76,
+            "end": 153.54
+          },
+          {
+            "line": 51,
+            "start": 153.54,
+            "end": 155.68
+          },
+          {
+            "line": 52,
+            "start": 157,
+            "end": 160.74
+          },
+          {
+            "line": 53,
+            "start": 162.18,
+            "end": 164.84
+          },
+          {
+            "line": 54,
+            "start": 164.84,
+            "end": 166.88
+          },
+          {
+            "line": 55,
+            "start": 167.36,
+            "end": 169.68
+          },
+          {
+            "line": 56,
+            "start": 169.68,
+            "end": 172.12
+          },
+          {
+            "line": 59,
+            "start": 172.92,
+            "end": 175.82
+          },
+          {
+            "line": 60,
+            "start": 175.82,
+            "end": 180.66
+          },
+          {
+            "line": 61,
+            "start": 180.66,
+            "end": 185.78
+          },
+          {
+            "line": 62,
+            "start": 185.78,
+            "end": 192.14
+          }
+        ]
+      },
+      "collections": [
+        "distonyc"
+      ],
+      "qualityIssues": [
+        {
+          "code": "long_instrumental_break",
+          "seconds": 19.96
+        }
+      ],
+      "generationProfile": "v8",
+      "musicBackend": "eleven_music",
+      "pitchRepair": "clean",
+      "voiceEpoch": 300,
+      "guide": {
+        "sha256": "a0965b7113e4a83dd176c07e8bcd78056a318d69abc13b1a6fe3053e1e75bae8",
+        "bytes": 4801768,
+        "duration": 200.071833,
+        "url": "https://github.com/legauntt/yehry3/releases/download/distonyc-v1/distonyc-a0e078b7a0dbc5876f8aa0b9-a0965b7113e4.mp3"
+      },
+      "originalPrompt": {
+        "idea": "Various ways of not coming, that's it",
+        "direction": "Use the prompt as written.",
+        "keep": "Surprise me.",
+        "basisSongs": [],
+        "voiceModel": "v9",
+        "voiceEpoch": 300,
+        "musicBackend": "eleven_music",
+        "generation": {
+          "version": 1,
+          "candidates": 1,
+          "lyricWorkflow": "auto",
+          "performance": "natural",
+          "energy": "auto",
+          "variation": "balanced",
+          "reviewLyrics": false,
+          "vocalGainDb": 0,
+          "backingGainDb": 0,
+          "pitchRepair": "clean",
+          "duration": 200
+        },
+        "generationProfile": "v8"
+      }
+    },
+    {
       "id": "distonyc-806a3f1fd5a69757299da67a",
       "title": "Keep a Chair by the Fire",
       "url": "https://github.com/legauntt/yehry3/releases/download/distonyc-v1/distonyc-806a3f1fd5a69757299da67a-9b10e11e7fe9.mp3",
