@@ -2,6 +2,215 @@
   "version": 1,
   "songs": [
     {
+      "id": "distonyc-806a3f1fd5a69757299da67a",
+      "title": "Keep a Chair by the Fire",
+      "url": "https://github.com/legauntt/yehry3/releases/download/distonyc-v1/distonyc-806a3f1fd5a69757299da67a-9b10e11e7fe9.mp3",
+      "duration": 130.03755102040816,
+      "collection": "distonyc",
+      "voiceModel": "v9",
+      "publishedAt": "2026-12-25T03:33:44.725Z",
+      "authoredBy": "Pancakeo",
+      "songPlan": {
+        "version": 1,
+        "title": "Keep a Chair by the Fire",
+        "recipe": "new",
+        "style": "rock",
+        "keyscale": "G major",
+        "arrangement": "Piano-led holiday soul-rock in 4/4 with syncopated electric bass, clean electric guitar, drums and light sleigh bells. Bring in the lead by 0:04. Use one clear, steadily pitched melodic lead with natural phrasing. Let the verses sit close to speech while staying sung, then rise and open up on the Christmas greeting. Bring the bells and full backbeat in with the first chorus. Pull back to piano and bass for the bridge, with a brief ensemble stop before the final chorus. Place the final line around 1:54 and sustain the last syllable of “fire” so it releases at 2:00, ten seconds before the end. Resolve to one final band chord and let it decay through 2:10.",
+        "lyrics": "[Verse 1]\nThe last bus let you off at nine\nWith a paper bag of clementines\nYou shook the sleet out in the hall\nSaid, I nearly didn't come at all\nI took your coat and made some room\nBeside the chair that still had your name\n\n[Chorus]\nWe wish you a Merry Christmas (and a happy new year)\nCome put your cold hands round a cup\nTell me how you made it here\nWe've got another chair by the fire\nAnd another hour to spare\n\n[Verse 2]\nWe burned the first batch, ate them anyway\nYou read the jokes off the cracker slips\nThen told me what you'd meant to say\nWhen you left that summer in a hurry\nI said, I should've called you back\nYou slid the good plate over to me\n\n[Bridge]\nSomebody started counting down next door\nYou said, Can I come back next week?\nI said, Come Tuesday, if you're free\nYou put your number back in my phone\n\n[Chorus]\nWe wish you a Merry Christmas (and a happy new year)\nTake the rest of the clementines\nI'll see you Tuesday, right back here\nI'll keep your chair beside the fire\n[End]",
+        "duration": 130,
+        "bpm": 108,
+        "musicalSettings": {
+          "genre": "Holiday soul-rock",
+          "meter": "4/4",
+          "structure": "Verse 1 → chorus → verse 2 → bridge → final chorus → resolving chord",
+          "performance": "A single melodic lead with natural, conversational verses and sustained chorus phrases.",
+          "energy": "A warm piano opening builds to a bass-driven backbeat, softens for the bridge, then returns with a full-band final chorus.",
+          "lyricWorkflow": "Original Christmas lyrics use the requested greeting as a refrain. An unexpected visit ends with a concrete plan to see each other again.",
+          "instruments": [
+            "Piano",
+            "Electric bass",
+            "Clean electric guitar",
+            "Drum kit",
+            "Sleigh bells"
+          ]
+        }
+      },
+      "lyrics": {
+        "text": "[Verse 1]\nThe last bus let you off at nine\nWith a paper bag of clementines\nYou shook the sleet out in the hall\nSaid, I nearly didn't come at all\nI took your coat and made some room\nBeside the chair that still had your name\n\n[Chorus]\nWe wish you a Merry Christmas (and a happy new year)\nCome put your cold hands round a cup\nTell me how you made it here\nWe've got another chair by the fire\nAnd another hour to spare\n\n[Verse 2]\nWe burned the first batch, ate them anyway\nYou read the jokes off the cracker slips\nThen told me what you'd meant to say\nWhen you left that summer in a hurry\nI said, I should've called you back\nYou slid the good plate over to me\n\n[Bridge]\nSomebody started counting down next door\nYou said, Can I come back next week?\nI said, Come Tuesday, if you're free\nYou put your number back in my phone\n\n[Chorus]\nWe wish you a Merry Christmas (and a happy new year)\nTake the rest of the clementines\nI'll see you Tuesday, right back here\nI'll keep your chair beside the fire",
+        "kind": "written",
+        "cues": [
+          {
+            "line": 1,
+            "start": 12.64,
+            "end": 14.98
+          },
+          {
+            "line": 2,
+            "start": 14.98,
+            "end": 17.16
+          },
+          {
+            "line": 3,
+            "start": 17.16,
+            "end": 19.4
+          },
+          {
+            "line": 4,
+            "start": 19.4,
+            "end": 21.66
+          },
+          {
+            "line": 5,
+            "start": 21.66,
+            "end": 26.06
+          },
+          {
+            "line": 6,
+            "start": 26.06,
+            "end": 29.04
+          },
+          {
+            "line": 9,
+            "start": 29.04,
+            "end": 36.68
+          },
+          {
+            "line": 10,
+            "start": 36.68,
+            "end": 39.56
+          },
+          {
+            "line": 11,
+            "start": 39.56,
+            "end": 43.4
+          },
+          {
+            "line": 12,
+            "start": 43.4,
+            "end": 46.72
+          },
+          {
+            "line": 13,
+            "start": 46.72,
+            "end": 51.12
+          },
+          {
+            "line": 16,
+            "start": 55.32,
+            "end": 59.4
+          },
+          {
+            "line": 17,
+            "start": 60.92,
+            "end": 63.88
+          },
+          {
+            "line": 18,
+            "start": 64.64,
+            "end": 66.92
+          },
+          {
+            "line": 19,
+            "start": 69.04,
+            "end": 72.54
+          },
+          {
+            "line": 20,
+            "start": 72.54,
+            "end": 75.62
+          },
+          {
+            "line": 21,
+            "start": 75.62,
+            "end": 80.02
+          },
+          {
+            "line": 24,
+            "start": 82.48,
+            "end": 86.74
+          },
+          {
+            "line": 25,
+            "start": 86.74,
+            "end": 91.06
+          },
+          {
+            "line": 26,
+            "start": 91.06,
+            "end": 95.6
+          },
+          {
+            "line": 27,
+            "start": 95.6,
+            "end": 100.06
+          },
+          {
+            "line": 30,
+            "start": 100.06,
+            "end": 105.58
+          },
+          {
+            "line": 31,
+            "start": 106.06,
+            "end": 108.78
+          },
+          {
+            "line": 32,
+            "start": 110,
+            "end": 113.36
+          },
+          {
+            "line": 33,
+            "start": 114.46,
+            "end": 117.88
+          }
+        ]
+      },
+      "collections": [
+        "distonyc"
+      ],
+      "qualityIssues": [
+        {
+          "code": "long_instrumental_break",
+          "seconds": 13.12
+        }
+      ],
+      "generationProfile": "v8",
+      "musicBackend": "eleven_music",
+      "pitchRepair": "clean",
+      "voiceEpoch": 300,
+      "guide": {
+        "sha256": "c3b7bdf58574f124097bbc128dd4cedb60ab05ac47b7522b3c9e90280fdeec43",
+        "bytes": 3120945,
+        "duration": 130.037542,
+        "url": "https://github.com/legauntt/yehry3/releases/download/distonyc-v1/distonyc-806a3f1fd5a69757299da67a-c3b7bdf58574.mp3"
+      },
+      "originalPrompt": {
+        "idea": "We wish you a Merry Christmas (and a happy new year)",
+        "direction": "Use the prompt as written.",
+        "keep": "Surprise me.",
+        "basisSongs": [],
+        "voiceModel": "v9",
+        "voiceEpoch": 300,
+        "musicBackend": "eleven_music",
+        "generation": {
+          "version": 1,
+          "candidates": 1,
+          "lyricWorkflow": "auto",
+          "performance": "natural",
+          "energy": "auto",
+          "variation": "balanced",
+          "reviewLyrics": false,
+          "vocalGainDb": 0,
+          "backingGainDb": 0,
+          "pitchRepair": "clean",
+          "duration": 130
+        },
+        "generationProfile": "v8"
+      }
+    },
+    {
       "id": "distonyc-38f006d74f82a858284b7599",
       "title": "One More Run",
       "url": "https://github.com/legauntt/yehry3/releases/download/distonyc-v1/distonyc-38f006d74f82a858284b7599-d33c0c0171a6.mp3",
