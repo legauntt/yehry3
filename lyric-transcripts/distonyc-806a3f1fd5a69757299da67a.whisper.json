@@ -1,0 +1,139 @@
+{
+  "version": 1,
+  "songId": "distonyc-806a3f1fd5a69757299da67a",
+  "audioUrl": "https://github.com/legauntt/yehry3/releases/download/distonyc-v1/distonyc-806a3f1fd5a69757299da67a-9b10e11e7fe9.mp3",
+  "audioSha256": "9b10e11e7fe97f8bf73e96c17d5f6c30cefc857e351f51b3ef276e36662d3f37",
+  "inputSha256": "95c81eb3bc4cf0cb91ffd2504134ba2162d9934bae7f9e7d46624dc0ad4e1121",
+  "input": "converted-tony-vocals",
+  "model": "faster-whisper large-v3-turbo",
+  "review": "machine",
+  "duration": 130.0375625,
+  "segments": [
+    {
+      "start": 12.66,
+      "end": 17.32,
+      "text": "The last bus let you off at nine with a paper bag of clementines",
+      "uncertain": false
+    },
+    {
+      "start": 17.32,
+      "end": 21.72,
+      "text": "You shook the sleet out in the hall, said I nearly didn't come at all",
+      "uncertain": true
+    },
+    {
+      "start": 21.72,
+      "end": 23.92,
+      "text": "I nearly didn't come at all",
+      "uncertain": false
+    },
+    {
+      "start": 23.92,
+      "end": 28.94,
+      "text": "I took your coat and made some room beside the chair that still had your name",
+      "uncertain": true
+    },
+    {
+      "start": 31.24,
+      "end": 36.78,
+      "text": "We wish you a merry Christmas and a happy new year",
+      "uncertain": false
+    },
+    {
+      "start": 36.78,
+      "end": 40.18,
+      "text": "Come put your cold hands round a cup",
+      "uncertain": true
+    },
+    {
+      "start": 40.18,
+      "end": 43.46,
+      "text": "Tell me how you made it here",
+      "uncertain": false
+    },
+    {
+      "start": 43.46,
+      "end": 46.96,
+      "text": "We've got another chair by the fire",
+      "uncertain": true
+    },
+    {
+      "start": 46.96,
+      "end": 51.14,
+      "text": "And another hour to spend",
+      "uncertain": false
+    },
+    {
+      "start": 55.12,
+      "end": 57.68,
+      "text": "We burned the first batch",
+      "uncertain": false
+    },
+    {
+      "start": 57.68,
+      "end": 59.4,
+      "text": "Ate them anyway",
+      "uncertain": false
+    },
+    {
+      "start": 60.66,
+      "end": 64.16,
+      "text": "You read the jokes off the cracker slips",
+      "uncertain": true
+    },
+    {
+      "start": 64.16,
+      "end": 67.0,
+      "text": "Then told me what you meant to say",
+      "uncertain": true
+    },
+    {
+      "start": 68.86,
+      "end": 73.48,
+      "text": "When you left that summer in a hurry I said",
+      "uncertain": false
+    },
+    {
+      "start": 73.48,
+      "end": 75.74,
+      "text": "I should have called you back",
+      "uncertain": false
+    },
+    {
+      "start": 75.74,
+      "end": 80.18,
+      "text": "You slid the good plate over to me",
+      "uncertain": false
+    },
+    {
+      "start": 83.02,
+      "end": 86.88,
+      "text": "Somebody started counting down next door",
+      "uncertain": false
+    },
+    {
+      "start": 86.88,
+      "end": 95.6,
+      "text": "you said can i come back next week i said come tuesday if you're free",
+      "uncertain": true
+    },
+    {
+      "start": 95.6,
+      "end": 105.72,
+      "text": "you put your number back in my phone we wish you a merry christmas and a happy new year",
+      "uncertain": false
+    },
+    {
+      "start": 105.72,
+      "end": 113.62,
+      "text": "take the rest of the clement's eyes i'll see you tuesday right back here",
+      "uncertain": false
+    },
+    {
+      "start": 113.62,
+      "end": 118.22,
+      "text": "I'll keep you chill beside the sun",
+      "uncertain": false
+    }
+  ]
+}
