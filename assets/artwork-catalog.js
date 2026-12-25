@@ -3408,5 +3408,21 @@ export default {
         "createdAt": "2026-12-19T08:58:03.675Z"
       }
     ]
+  },
+  "distonyc-806a3f1fd5a69757299da67a": {
+    "src": "/assets/artwork/distonyc-806a3f1fd5a69757299da67a-incubating-f4527716de31-08d3a1b215069b47-q86.webp",
+    "alt": "Cover artwork for Keep a Chair by the Fire.",
+    "theme": "generated",
+    "tier": 0,
+    "remixed": false,
+    "treatment": "incubating",
+    "model": "gpt-image-2",
+    "sourceHash": "ec732370b9036c28171525578ad8cfd16847626d22f72bacd7fb9563d9684193",
+    "promptHash": "36115a7dec0125ff9bf5c82cc9145efa4d2dde92d1f6c36b4b393d22021bd77c",
+    "createdAt": "2026-12-25T03:37:04.968Z",
+    "missingSources": [],
+    "previous": null,
+    "firstSeenAt": "2026-12-25T03:36:45.084Z",
+    "history": []
   }
 };
