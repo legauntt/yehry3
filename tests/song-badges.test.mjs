@@ -18,9 +18,8 @@ test('explicit V9 epochs follow the voice badge through requests and recordings'
     assert.doesNotMatch(voiceModelBadge(item), /epoch|<img>/);
   for (const item of [{ voiceModel: 'v9' }, { voiceModel: 'v9', voiceEpoch: '<img>' }, 'v9']) {
     const html = voiceModelBadge(item);
-    assert.match(html, /voice-model-badge v9 v9-epoch-300"/);
-    assert.match(html, /title="Tony’s voice: V9 · epoch 300"/);
-    assert.match(html, />V9<span class="voice-epoch-number" aria-hidden="true">300<\/span>/);
+    assert.match(html, /title="Tony’s voice: V9"/);
+    assert.doesNotMatch(html, /epoch|>300<|<img>/);
   }
 });
 

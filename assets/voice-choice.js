@@ -1,3 +1,12 @@
+// A V9 request with no pinned epoch follows the worker's current release.
+// The API accepts whole-number historical checkpoints only.
+export function v9Selection(choice, range) {
+  if (range) return { voiceEpochRange: range };
+  if (choice === 9.1) return {};
+  if (!Number.isInteger(choice) || choice < 10 || choice > 300 || choice % 10) throw new Error('Choose a V9 checkpoint.');
+  return { voiceEpoch: choice };
+}
+
 // Which Tony voice a request form starts on. A pick made in the voice menu is remembered per browser,
 // like Tony's pitch; someone who never touches the menu keeps following the site's default.
 const rememberKey = 'yehry3:voice-model-v1';

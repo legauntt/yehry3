@@ -16,10 +16,10 @@ export function voiceModelBadge(item) {
   const variant = /^(?:v[789]|vdb)$/.test(version) ? " " + version : "";
   const epoch = item?.voiceEpoch ?? item?.originalPrompt?.voiceEpoch ?? item?.details?.voiceEpoch;
   const range = item?.voiceEpochRange ?? item?.originalPrompt?.voiceEpochRange ?? item?.details?.voiceEpochRange;
-  const displayEpoch = Number.isInteger(epoch) && epoch >= 10 && epoch <= 300 && epoch % 10 === 0 ? epoch : 300;
-  const suffix = version === 'v9' && range ? ` · epochs ${range.start} → ${range.end}` : version === 'v9' ? ` · epoch ${displayEpoch}` : '';
+  const displayEpoch = Number.isInteger(epoch) && epoch >= 10 && epoch <= 300 && epoch % 10 === 0 ? epoch : null;
+  const suffix = version === 'v9' && range ? ` · epochs ${range.start} → ${range.end}` : version === 'v9' && displayEpoch ? ` · epoch ${displayEpoch}` : '';
   const title = version === "vdb" ? "Tony’s voice: Demonophonic Blues experiment" : `Tony’s voice: ${version.toUpperCase()}${suffix}`;
-  const checkpoint = version === 'v9' && range ? `${range.start}→${range.end}` : version === 'v9' ? String(displayEpoch) : '';
+  const checkpoint = version === 'v9' && range ? `${range.start}→${range.end}` : version === 'v9' && displayEpoch ? String(displayEpoch) : '';
   const colorEpoch = version === 'v9' && range && Number.isInteger(range.start) && Number.isInteger(range.end)
     ? (range.start + range.end) / 2
     : version === 'v9' ? displayEpoch : null;

@@ -12,9 +12,9 @@ test('V9 epoch is defaulted, retained, scoped to V9 and confirmed publicly', asy
   const voice = page.getByLabel('Tony voice model', { exact: true });
   await voice.selectOption('v9');
   const epoch = page.getByLabel('V9 training epoch');
-  await expect(epoch).toHaveValue('300');
-  await expect(epoch.locator('option')).toHaveCount(7);
-  await expect(epoch.locator('option')).toHaveText(['10 · Earliest saved checkpoint', '50 · Early training', '100 · Earlier checkpoint', '150 · Mid-training', '200 · Later checkpoint', '250 · Near-final checkpoint', '300 · Final checkpoint · default']);
+  await expect(epoch).toHaveValue('9.1');
+  await expect(epoch.locator('option')).toHaveCount(8);
+  await expect(epoch.locator('option')).toHaveText(['V9.1 · Expressive', '10 · Earliest saved checkpoint', '50 · Early training', '100 · Earlier checkpoint', '150 · Mid-training', '200 · Later checkpoint', '250 · Near-final checkpoint', '300 · Final V9 checkpoint']);
   await expect(page.locator('#voice-epoch-help')).toContainText('An epoch is one pass through the training recordings.');
   await epoch.selectOption('10');
   await page.reload();
@@ -30,7 +30,7 @@ test('V9 epoch is defaulted, retained, scoped to V9 and confirmed publicly', asy
   await expect(epoch.locator('option:checked')).toHaveText('110 · Saved checkpoint');
   await epoch.selectOption('10');
   await page.reload();
-  await expect(epoch.locator('option')).toHaveCount(7);
+  await expect(epoch.locator('option')).toHaveCount(8);
   await voice.selectOption('v7');
   await expect(epoch).toBeHidden();
   await expect(epoch).toBeDisabled();

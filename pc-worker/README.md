@@ -1,5 +1,24 @@
 # Distonyc on Windows
 
+## Tony 9.1 and planned laughter
+
+For a new original or reinterpretation, V9 with no numbered checkpoint uses the
+installed 9.1 release. A specific epoch, an epoch range or a previously saved
+plan keeps its original voice. A new plan records the worker's revision before
+audio production begins. The public API still calls the family `v9`.
+
+The private release sits beside the V9 runtime under `runtime-9.1`. Its
+`release.json` pins the RVC files and both approved performances by SHA-256.
+Keep the profile, index and WAVs on the worker. Restore the same release if a
+saved 9.1 plan needs to resume. Never replace the original V9 epoch files.
+
+New V9 planning offers one optional Easy or Low laugh across the whole song.
+The planner leaves an instrumental answer in the selected section. The mixer
+checks the guide and converted stems, keeps the complete reaction away from
+the ending, and skips it if the rest is too short. The private job's
+`tony-reaction.json` records placement or the reason for a skip. The same
+pre-master mix feeds WAV and MP3. No laugh instruction goes into sung lyrics.
+
 ## Sparse vocals and review publication
 
 The hash-checked arrangement adapter lets recordings with at least 5% detected

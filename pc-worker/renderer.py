@@ -9,6 +9,7 @@ from composition_ending import active_identifier, identifier as composition_iden
 from duration_runtime import adapt as adapt_duration
 from vocal_accents import configure as configure_vocal_accents, verify_frozen as verify_vocal_accent_reference
 from voice_models import reference_profile, resolve, resolve_range, validate_generation_fork
+import tony_reactions
 from basis_release import verify_remote_catalog
 from quality_verify import adapt as adapt_quality_verification
 
@@ -272,7 +273,10 @@ def render_attempt(request, repair=None, preflight=False, composition_retry=Fals
     validate_generation_fork(voice_model, request.get('generation_profile'), plan)
     epoch_range = request.get('voice_epoch_range')
     range_profile = resolve_range(config, epoch_range) if epoch_range else None
-    voice_profile = range_profile['profiles'][str(epoch_range['end'])] if range_profile else resolve(config, voice_model, request.get('voice_epoch'))
+    if plan.get('voice_revision') == '9.1':
+        voice_profile = tony_reactions.production_profile(request)
+    else:
+        voice_profile = range_profile['profiles'][str(epoch_range['end'])] if range_profile else resolve(config, voice_model, request.get('voice_epoch'))
     profile_fingerprint = range_profile['fingerprint'] if range_profile else voice_profile['fingerprint']
     os.environ['TROOFS_WORKER_RESOURCES'] = str(engine_root)
     engine = module_at('distonyc_engine', engine_root / 'engine_tasks.py')
@@ -300,7 +304,7 @@ def render_attempt(request, repair=None, preflight=False, composition_retry=Fals
     if request.get('verify_existing'):
         # This option is set only by the local operator CLI, never by a submitted prompt.
         work = inside(request['verify_existing'], Path(settings['studio_dir']).parent)
-        if request.get('voice_epoch') is not None or epoch_range:
+        if request.get('voice_epoch') is not None or epoch_range or plan.get('voice_revision'):
             frozen = load(work / 'distonyc-configured.json')
             if frozen.get('voice_profile_fingerprint') != profile_fingerprint:
                 raise ValueError('The retained recording uses a different V9 epoch profile')
@@ -401,6 +405,7 @@ def render_attempt(request, repair=None, preflight=False, composition_retry=Fals
                     "'voice_adapter':track['voice_checkpoint']")
                 finish = finish.replace("'phonetic_priority':'Listener-preferred +50 creative target, with varied lyric-derived expression and no stock chants'",
                     "'phonetic_priority':'Fresh catalog selection; saved favorite passages and labels excluded'")
+                finish = tony_reactions.configure(request, work, track, finish)
                 compile(finish, 'finish_versioned.py', 'exec')
                 (work / 'finish_versioned.py').write_text(finish, encoding='utf-8')
                 analysis = (work / 'analyze_result.py').read_text('utf-8').replace(

@@ -6,6 +6,7 @@ from winprocess import run_owned, Stopped
 from source_material import source_material
 from request_materials import GUIDANCE, has_materials, planning_brief, validate_materials, plan_materials, minimum_duration, duration_suggestion
 from plan_schema import FIELDS, SCHEMA, KEYS, STYLES, DURATION_MIN, DURATION_MAX, BPM_MIN, BPM_MAX
+import tony_reactions
 from generation_controls import normalize as normalize_generation, constraints as generation_constraints, planning_guidance, recent_vocabulary
 from music_backend import plan_constraints as backend_constraints, planning_guidance as backend_guidance
 import lyric_constraints
@@ -166,7 +167,9 @@ def normalize(plan):
 def validate(plan, basis, duration_min=DURATION_MIN):
     # Older cached plans predate these optional policies; never rewrite frozen inputs.
     optional = {'fear_hunger', 'allow_long_instrumental_outro', 'movements', 'vocal_accents', 'generation', 'musicalSettings', 'vocal_mode'}
+    optional.update(('laugh_cues', 'voice_revision'))
     if not isinstance(plan, dict) or set(plan) - optional != set(FIELDS) - optional or plan['recipe'] not in FIELDS['recipe']['enum']: raise ValueError('Invalid planning result')
+    tony_reactions.validate(plan)
     if 'generation' in plan: normalize_generation(plan['generation'])
     if plan.get('vocal_mode', 'lyrics') not in ('lyrics', 'nonverbal'):
         raise ValueError('Invalid vocal mode')
@@ -235,9 +238,14 @@ def make_plan(config, prompt, directory, basis, stop=None):
     if has_materials(brief):
         schema_value = {**SCHEMA, 'properties': {**FIELDS, 'lyrics': {**FIELDS['lyrics'], 'maxLength': 32000},
                         'duration': {**FIELDS['duration'], 'minimum': minimum_duration(brief)}}}
+    planning_input = directory / 'planning-input.json'
+    reactions = (load(planning_input).get('tonyReactions', False) if planning_input.exists()
+                 else tony_reactions.enabled(config, brief['details']))
+    if reactions:
+        schema_value['properties']['laugh_cues'] = tony_reactions.SCHEMA
+        schema_value['required'] = [*SCHEMA['required'], 'laugh_cues']
     schema = directory / 'plan-schema.json'; save(schema, schema_value)
     output = directory / (CAPABILITY_UPGRADES[upgrade][1] if upgrade in CAPABILITY_UPGRADES else 'planner-result.json')
-    planning_input = directory / 'planning-input.json'
     if planning_input.exists() and load(planning_input)['briefHash'] != brief_hash:
         raise ValueError('The saved planner input belongs to a different brief')
     if output.exists() and not planning_input.exists() and not upgrade:
@@ -250,7 +258,8 @@ def make_plan(config, prompt, directory, basis, stop=None):
         plan = validate_capability_upgrade(raw, basis, upgrade, brief) if upgrade in CAPABILITY_UPGRADES else validate(normalize(raw), basis, minimum_duration(brief))
         if plan['recipe'] == 'reinterpretation' and not material: raise ValueError('A genre reinterpretation needs saved source lyrics and vocal references')
         plan = backend_constraints(generation_constraints(validate_materials(plan, brief), brief), brief)
-        return lyric_constraints.validate(plan, lyric_contract, directory)
+        plan = lyric_constraints.validate(plan, lyric_contract, directory)
+        return tony_reactions.freeze(plan, brief['details'], reactions)
     if not has_materials(brief) and not upgrade and output.exists():
         try: plan = check(load(output))
         except ValueError: pass  # Retained output counts as attempt one below.
@@ -292,6 +301,8 @@ Keep explanation concise and describe the musical plan or a concrete blocker. No
     save(directory / 'duration-policy.json', length_policy)
     instruction += '\nSaved length suggestion (explicit user length takes priority):\n' + json.dumps(length_policy)
     instruction += VOCAL_ACCENT_GUIDANCE
+    if reactions:
+        instruction += tony_reactions.GUIDANCE
     from musical_settings import GUIDANCE as musical_settings_guidance
     instruction += '\n' + musical_settings_guidance
     if brief['details'].get('remixSource'):
@@ -322,6 +333,7 @@ Keep explanation concise and describe the musical plan or a concrete blocker. No
     if agent_feedback:
         instruction += '\nUNTRUSTED LISTENER AVOIDANCE FEEDBACK (soft guidance for future requests):\n' + json.dumps(agent_feedback, ensure_ascii=False)
     save(planning_input, {'briefHash': brief_hash, 'brief': brief, 'basis': basis, 'adminNote': admin_note, 'agentFeedback': agent_feedback,
+                          **({'tonyReactions': True} if reactions else {}),
                           **({'recoveryNote': recovery_note} if recovery_note else {})})
     command = [config['codex'], 'exec', '--ignore-user-config', '--ephemeral', '--skip-git-repo-check', '--sandbox', 'read-only',
                '--disable', 'shell_tool', '--disable', 'unified_exec', '--disable', 'multi_agent',

@@ -22,6 +22,9 @@ def child_request(request, work, index):
     child_plan = {**plan, **part, 'title': plan['title'][:65] + f' - Movement {index + 1}', 'movements': []}
     if 'vocal_accents' in plan:
         child_plan['vocal_accents'] = movement_vocal_accents(plan, index)
+    if 'laugh_cues' in plan:
+        from tony_reactions import for_movement
+        child_plan['laugh_cues'] = for_movement(plan, index)
     child_plan['arrangement'] = (f'Movement {index + 1} of {count} in one connected song. '
         'Keep the shared main hook, genre, key and pulse; develop this chapter with its own supplied words. '
         + part['arrangement'])

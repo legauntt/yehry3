@@ -1,6 +1,18 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { startingVoice, usesGeneration, startingEpoch, rememberedEpoch, rememberEpoch } from "../assets/voice-choice.js";
+import { startingVoice, usesGeneration, startingEpoch, v9Selection, rememberedEpoch, rememberEpoch } from "../assets/voice-choice.js";
+
+test("V9.1 follows the worker release without submitting a fractional epoch", () => {
+  const options = { epochs: [9.1, 10, 110, 250, 300], defaultEpoch: 9.1 };
+  assert.equal(startingEpoch(options), 9.1);
+  assert.equal(startingEpoch({ ...options, saved: '300', remembered: 9.1 }), 300);
+  assert.equal(startingEpoch({ ...options, remembered: 9.1 }), 9.1);
+  assert.deepEqual(v9Selection(9.1), {});
+  assert.deepEqual(v9Selection(300), { voiceEpoch: 300 });
+  const range = { start: 300, end: 10 };
+  assert.deepEqual(v9Selection(9.1, range), { voiceEpochRange: range });
+  assert.throws(() => v9Selection(9));
+});
 
 test("V9 epochs prefer a saved request, then the last offered browser pick", () => {
   const epochs = [10, 110, 150, 300];
