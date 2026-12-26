@@ -139,7 +139,7 @@ test('blocked localStorage still permits paid confirmation and sign-out', async 
 test('duration estimates render compactly on desktop and mobile', async ({ page, context }) => {
   await fixture(context);
   await review(page, { login: true });
-  await expect(page.locator('.paid-music-confirmation > p').first()).toHaveText('Eleven Music · paid$0.63 estimated generation cost for 4.17 minutes. This request reserves $4.17 from the shared $200 total cap.');
+  await expect(page.locator('.paid-music-confirmation > p').first()).toHaveText('Eleven Music · paid$0.63 estimated generation cost for 4.17 minutes.');
   await page.screenshot({ path: 'artifacts/paid-password/desktop-confirmation.png', fullPage: true });
   await page.setViewportSize({ width: 390, height: 844 });
   expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);

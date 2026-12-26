@@ -557,7 +557,9 @@ export async function requests() {
         await load();
         message(error.message, true);
       } else {
-        const target = $(".field-error[role=alert]", event.target) || $(".field-error", event.target);
+        // The lyric workshop has its own alert inside a collapsed panel.
+        const target = $(":scope > .field-error[role=alert]", event.target) ||
+          $(".field-error[role=alert]", event.target) || $(".field-error", event.target);
         if (target)
           target.textContent = error.retryAt
             ? `${error.message} Try again ${date(error.retryAt)}.`
