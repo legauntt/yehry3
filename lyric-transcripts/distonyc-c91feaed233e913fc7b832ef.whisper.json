@@ -1,0 +1,349 @@
+{
+  "version": 1,
+  "songId": "distonyc-c91feaed233e913fc7b832ef",
+  "audioUrl": "https://github.com/legauntt/yehry3/releases/download/distonyc-v1/distonyc-c91feaed233e913fc7b832ef-40a6cb472522.mp3",
+  "audioSha256": "40a6cb4725222120229752bd15af93dcda3efbadbb54d561e5a048318904dbc3",
+  "inputSha256": "557f6f404f06692dd664cf82d77dda66e42e90c045871750bbc92fbe4a1d895b",
+  "input": "converted-tony-vocals",
+  "model": "faster-whisper large-v3-turbo",
+  "review": "machine",
+  "duration": 215.04,
+  "segments": [
+    {
+      "start": 25.2,
+      "end": 29.46,
+      "text": "Tony C tried baseball every World Series since the war, got to 1986 and had to start at 44.",
+      "uncertain": true
+    },
+    {
+      "start": 29.46,
+      "end": 31.8,
+      "text": "Tried picturing his dentist with that little paper bit",
+      "uncertain": true
+    },
+    {
+      "start": 31.8,
+      "end": 33.08,
+      "text": "Then the dentist said, you're doing great",
+      "uncertain": false
+    },
+    {
+      "start": 33.08,
+      "end": 33.88,
+      "text": "And Tony blew his load",
+      "uncertain": true
+    },
+    {
+      "start": 33.88,
+      "end": 35.78,
+      "text": "He sewed a frozen bag of peas against his inner thigh",
+      "uncertain": false
+    },
+    {
+      "start": 35.78,
+      "end": 38.06,
+      "text": "Got to 1986 and had to start at 44",
+      "uncertain": false
+    },
+    {
+      "start": 38.06,
+      "end": 40.36,
+      "text": "Tried picturing his dentist with that little paper bit",
+      "uncertain": false
+    },
+    {
+      "start": 40.36,
+      "end": 41.64,
+      "text": "Then the dentist said, you're doing great",
+      "uncertain": false
+    },
+    {
+      "start": 41.64,
+      "end": 42.46,
+      "text": "And Tony blew his load",
+      "uncertain": false
+    },
+    {
+      "start": 42.46,
+      "end": 44.44,
+      "text": "He put a frozen bag of peas against his inner thigh",
+      "uncertain": false
+    },
+    {
+      "start": 44.44,
+      "end": 45.64,
+      "text": "The back split down the seam",
+      "uncertain": false
+    },
+    {
+      "start": 45.64,
+      "end": 46.76,
+      "text": "He set this roll, by the way",
+      "uncertain": false
+    },
+    {
+      "start": 46.76,
+      "end": 48.88,
+      "text": "I bet to get the last one from behind the fireplace",
+      "uncertain": false
+    },
+    {
+      "start": 48.88,
+      "end": 51.12,
+      "text": "And there's Tony's sieges and all over the place",
+      "uncertain": false
+    },
+    {
+      "start": 52.1,
+      "end": 55.74,
+      "text": "I hear you stay, sieges, they're these",
+      "uncertain": true
+    },
+    {
+      "start": 61.22,
+      "end": 66.74,
+      "text": "Bound 20 to 308 Bridge around to round tune in the Pritz",
+      "uncertain": true
+    },
+    {
+      "start": 66.74,
+      "end": 70.06,
+      "text": "Let a wet breathe, three fey Send the bridge to outdoor lines from around",
+      "uncertain": true
+    },
+    {
+      "start": 70.06,
+      "end": 73.12,
+      "text": "Three old letters, wide, a rare spacing out of the zine effect, she's using an elise",
+      "uncertain": true
+    },
+    {
+      "start": 73.12,
+      "end": 77.6,
+      "text": "It could view the pipe, breezy, fever, paper, minor, breed, a lot of Asia, Lenin, Bella, DZ, Xanobel, Tony",
+      "uncertain": true
+    },
+    {
+      "start": 77.6,
+      "end": 81.6,
+      "text": "Bound 30 to Rio the vent",
+      "uncertain": false
+    },
+    {
+      "start": 85.36,
+      "end": 87.58,
+      "text": "The label's sitting out that said to picture son of rice",
+      "uncertain": false
+    },
+    {
+      "start": 87.58,
+      "end": 90.56,
+      "text": "He squeezed the parking lot behind the Blugger 404 on the electric bass figure",
+      "uncertain": true
+    },
+    {
+      "start": 90.56,
+      "end": 93.52,
+      "text": "Under the whole music line, then snapped back into the folk groove",
+      "uncertain": true
+    },
+    {
+      "start": 93.52,
+      "end": 96.08,
+      "text": "Pace verse 1 around 0, slip to picture simply 6",
+      "uncertain": true
+    },
+    {
+      "start": 96.08,
+      "end": 98.14,
+      "text": "Chorus walking lot behind the 22 to 213",
+      "uncertain": false
+    },
+    {
+      "start": 98.14,
+      "end": 100.4,
+      "text": "Chorus 2 around 2, to the little walking 9",
+      "uncertain": false
+    },
+    {
+      "start": 100.4,
+      "end": 103.0,
+      "text": "And the bridge around 239 to 308",
+      "uncertain": false
+    },
+    {
+      "start": 103.0,
+      "end": 106.86,
+      "text": "Gim, Ritz, Son, Nath, Tony, Aiden, Townie, Nine, Phoebe, Ninety, Zoo, Nate, B-Nime",
+      "uncertain": true
+    },
+    {
+      "start": 106.86,
+      "end": 111.18,
+      "text": "They teamed up around Trick, Pilate, Nine, Detail, Wee, 39 to 308",
+      "uncertain": true
+    },
+    {
+      "start": 111.18,
+      "end": 115.46,
+      "text": "Thin the bridge to electric piano, bass and light rim clicks",
+      "uncertain": false
+    },
+    {
+      "start": 115.46,
+      "end": 119.38,
+      "text": "Letting the quoted lines land with easy, affectionate phrasing",
+      "uncertain": false
+    },
+    {
+      "start": 119.38,
+      "end": 121.8,
+      "text": "Sing the three outro lines from around 308",
+      "uncertain": false
+    },
+    {
+      "start": 121.8,
+      "end": 124.42,
+      "text": "With wider spacing and a gently descending melody",
+      "uncertain": false
+    },
+    {
+      "start": 124.92,
+      "end": 128.28,
+      "text": "Milno-late to toony-wa, letter toony-mine-lelly to stretch delaying cream",
+      "uncertain": true
+    },
+    {
+      "start": 128.28,
+      "end": 130.18,
+      "text": "The label set to use about a single brainer",
+      "uncertain": false
+    },
+    {
+      "start": 130.18,
+      "end": 132.46,
+      "text": "Ricey squeezed the whole damn tube and called the number for advice",
+      "uncertain": true
+    },
+    {
+      "start": 132.46,
+      "end": 134.72,
+      "text": "The whole musical smooth jazz with a little walking bass",
+      "uncertain": false
+    },
+    {
+      "start": 134.72,
+      "end": 136.88,
+      "text": "And there's Tommy C. shooting rubs all over the place",
+      "uncertain": false
+    },
+    {
+      "start": 138.76,
+      "end": 141.12,
+      "text": "Vioelectric piano, bass and light rim clicks",
+      "uncertain": true
+    },
+    {
+      "start": 141.12,
+      "end": 145.62,
+      "text": "Letting the quoted lines land with easy, affectionate phrasing",
+      "uncertain": false
+    },
+    {
+      "start": 145.62,
+      "end": 150.06,
+      "text": "Sing the three outdoor lines from around 308 with wider spacing and a gently descending melody",
+      "uncertain": true
+    },
+    {
+      "start": 150.06,
+      "end": 154.58,
+      "text": "Release the sustained final on at about ten seconds before the hears you through the vent",
+      "uncertain": true
+    },
+    {
+      "start": 154.58,
+      "end": 158.72,
+      "text": "Hold it, Tony, hold it",
+      "uncertain": false
+    },
+    {
+      "start": 160.18,
+      "end": 166.94,
+      "text": "Ah, there it went by Tony T2PO8",
+      "uncertain": true
+    },
+    {
+      "start": 166.94,
+      "end": 169.62,
+      "text": "Ridge around two and I'm peered in brits",
+      "uncertain": true
+    },
+    {
+      "start": 169.62,
+      "end": 172.5,
+      "text": "Letting wet three pace verse one around zero chorus",
+      "uncertain": true
+    },
+    {
+      "start": 172.5,
+      "end": 174.32,
+      "text": "One around zero chorus there'll be six",
+      "uncertain": true
+    },
+    {
+      "start": 174.32,
+      "end": 177.54,
+      "text": "Do the one twenty-two verse two around one twenty-two thirty-nine",
+      "uncertain": true
+    },
+    {
+      "start": 177.54,
+      "end": 179.7,
+      "text": "And the bridge around two thirty-nine at three oh eight",
+      "uncertain": true
+    },
+    {
+      "start": 179.7,
+      "end": 181.82,
+      "text": "Then the bridge to electric piano bass and light rim clicks",
+      "uncertain": true
+    },
+    {
+      "start": 181.82,
+      "end": 183.98,
+      "text": "Letting the quoted lines land with easy affectionate phrasing",
+      "uncertain": false
+    },
+    {
+      "start": 183.98,
+      "end": 186.04,
+      "text": "Sing the three ultra lines from around three oh eight",
+      "uncertain": true
+    },
+    {
+      "start": 186.04,
+      "end": 187.98,
+      "text": "With wider spacing and a gently descending laugh",
+      "uncertain": true
+    },
+    {
+      "start": 187.98,
+      "end": 190.32,
+      "text": "I got one sock halfway down my heel",
+      "uncertain": false
+    },
+    {
+      "start": 190.32,
+      "end": 192.72,
+      "text": "He shot his wad and asked if I'd still take the other off",
+      "uncertain": false
+    },
+    {
+      "start": 194.46,
+      "end": 205.16,
+      "text": "Ah, they're welcome by Tony Dean to P.O.E. Ledgeron to not view them birds and weck three.",
+      "uncertain": true
+    }
+  ]
+}
