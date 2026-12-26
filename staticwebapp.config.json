@@ -235,6 +235,7 @@
     }
   },
   "mimeTypes": {
+    ".vtt": "text/vtt",
     ".mp4": "video/mp4",
     ".mp3": "audio/mpeg"
   }
