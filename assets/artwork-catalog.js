@@ -3432,20 +3432,26 @@ export default {
     ]
   },
   "distonyc-a0e078b7a0dbc5876f8aa0b9": {
-    "src": "/assets/artwork/distonyc-a0e078b7a0dbc5876f8aa0b9-incubating-c8e9c247fa1b-2182a65adada3d6c-q86.webp",
+    "src": "/assets/artwork/distonyc-a0e078b7a0dbc5876f8aa0b9-mature-18fbede77c3b-66aee9c341b1ac84-q86.webp",
     "alt": "Cover artwork for Various Ways of Not Coming.",
     "theme": "generated",
     "tier": 0,
     "remixed": false,
-    "treatment": "incubating",
+    "treatment": "mature",
     "model": "gpt-image-2",
     "sourceHash": "1ab8945212b18e42a9c2b0579f07f2214f1efa9b94149ca4fc21125e117c1d16",
-    "promptHash": "b903e0a96c58f9e44688d33e3a1d2ca89dcd684f04095ef711d89a5bed96f5b5",
-    "createdAt": "2026-12-25T21:40:02.534Z",
+    "promptHash": "4bd9c0265247f182b0f1db438eca761811348be33abe3ec9450a31ddd1aa9e4e",
+    "createdAt": "2026-12-26T21:40:25.633Z",
     "missingSources": [],
-    "previous": null,
+    "previous": "/assets/artwork/distonyc-a0e078b7a0dbc5876f8aa0b9-incubating-c8e9c247fa1b-2182a65adada3d6c-q86.webp",
     "firstSeenAt": "2026-12-25T21:39:44.328Z",
-    "history": []
+    "history": [
+      {
+        "src": "/assets/artwork/distonyc-a0e078b7a0dbc5876f8aa0b9-incubating-c8e9c247fa1b-2182a65adada3d6c-q86.webp",
+        "alt": "Cover artwork for Various Ways of Not Coming.",
+        "createdAt": "2026-12-25T21:40:02.534Z"
+      }
+    ]
   },
   "distonyc-c91feaed233e913fc7b832ef": {
     "src": "/assets/artwork/distonyc-c91feaed233e913fc7b832ef-incubating-431615f62505-e1f5609ca8aa49a0-q86.webp",
