@@ -3410,20 +3410,26 @@ export default {
     ]
   },
   "distonyc-806a3f1fd5a69757299da67a": {
-    "src": "/assets/artwork/distonyc-806a3f1fd5a69757299da67a-incubating-f4527716de31-08d3a1b215069b47-q86.webp",
+    "src": "/assets/artwork/distonyc-806a3f1fd5a69757299da67a-mature-c3e3c841368c-c7c21b41afb6744d-q86.webp",
     "alt": "Cover artwork for Keep a Chair by the Fire.",
     "theme": "generated",
     "tier": 0,
     "remixed": false,
-    "treatment": "incubating",
+    "treatment": "mature",
     "model": "gpt-image-2",
     "sourceHash": "ec732370b9036c28171525578ad8cfd16847626d22f72bacd7fb9563d9684193",
-    "promptHash": "36115a7dec0125ff9bf5c82cc9145efa4d2dde92d1f6c36b4b393d22021bd77c",
-    "createdAt": "2026-12-25T03:37:04.968Z",
+    "promptHash": "f42f8fdcc8302f4d90fcdd24baa4767ce7bcb20185f3f1d1d3981104b3d56a7f",
+    "createdAt": "2026-12-26T03:40:26.658Z",
     "missingSources": [],
-    "previous": null,
+    "previous": "/assets/artwork/distonyc-806a3f1fd5a69757299da67a-incubating-f4527716de31-08d3a1b215069b47-q86.webp",
     "firstSeenAt": "2026-12-25T03:36:45.084Z",
-    "history": []
+    "history": [
+      {
+        "src": "/assets/artwork/distonyc-806a3f1fd5a69757299da67a-incubating-f4527716de31-08d3a1b215069b47-q86.webp",
+        "alt": "Cover artwork for Keep a Chair by the Fire.",
+        "createdAt": "2026-12-25T03:37:04.968Z"
+      }
+    ]
   },
   "distonyc-a0e078b7a0dbc5876f8aa0b9": {
     "src": "/assets/artwork/distonyc-a0e078b7a0dbc5876f8aa0b9-incubating-c8e9c247fa1b-2182a65adada3d6c-q86.webp",
