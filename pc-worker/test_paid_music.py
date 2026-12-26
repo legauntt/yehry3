@@ -113,6 +113,71 @@ class PaidMusicTests(unittest.TestCase):
             self.assertTrue(all(3000 <= c['duration_ms'] <= 120000 for c in body['composition_plan']['chunks']))
             self.assertTrue(all(len(c['text'].splitlines()) <= 30 for c in body['composition_plan']['chunks']))
 
+    def test_arrangement_and_section_directions_never_become_provider_styles(self):
+        song = plan(215)
+        direction = 'Thin the bridge to electric piano at 2:39. Sing the three outro lines from 3:08.'
+        song['arrangement'] = direction + ' Release the sustained final “home” at 3:25.'
+        song['musicalSettings'] = dict(genre='Funk rock', meter='4/4',
+            instruments=['Electric piano', 'Bass'], structure=direction, energy=direction,
+            performance=direction, lyricWorkflow=direction)
+        song['generation']['structure'] = direction
+        for mode in ('lyrics', 'nonverbal'):
+            with self.subTest(mode=mode):
+                song['vocal_mode'] = mode
+                before = copy.deepcopy(song)
+                body = paid_music.provider_request(music_backend.composition(song, 123))
+                self.assertEqual(song, before)
+                self.assertEqual(body['seed'], 123)
+                self.assertEqual(paid_music.request_duration(body), 215000)
+                chunks = body['composition_plan']['chunks']
+                self.assertEqual([chunks[0]['text'], chunks[-1]['text']], ['[Intro]', '[Outro]'])
+                self.assertEqual('\n'.join(c['text'] for c in chunks[1:-1]), song['lyrics'].removesuffix('\n[End]'))
+                for chunk in chunks:
+                    styles = chunk['positive_styles']
+                    self.assertTrue({'Funk rock', 'Electric piano', 'Bass', '4/4', '108 BPM', 'A minor'} <= set(styles))
+                    self.assertNotRegex(json.dumps(chunk), r'Thin the bridge|Sing the three|sustained final|\d:\d\d|Section order')
+                    self.assertEqual('instrumental' in styles, '\n' not in chunk['text'])
+                    if mode == 'nonverbal':
+                        self.assertNotIn('clear closing lyrics', styles)
+                        self.assertIn('English words', chunk['negative_styles'])
+                self.assertIn('final chord resolves', chunks[-1]['positive_styles'][-1])
+
+    def test_paid_tags_honor_controls_and_guide_preferences_without_prose(self):
+        song = plan()
+        song['musicalSettings'] = dict(genre='Rock', meter='4/4', instruments=['Guitar'])
+        song['generation'].update(genre='R&B', meter='6/8', instruments=['Bass', 'Organ'],
+            avoidInstruments=['Brass'], performance='restrained', energy='waves',
+            instrumentalHeavy=True, vocalEntry=7, endingSeconds=12, maxBreakSeconds=8)
+        song['arrangement'] = 'Start the second chorus with a choir around 1:46.'
+        chunks = music_backend.composition(song, 123)['composition_plan']['chunks']
+        self.assertEqual((chunks[0]['duration_ms'], chunks[-1]['duration_ms']), (7000, 12000))
+        tags = set(chunks[1]['positive_styles'])
+        self.assertTrue({'R&B', 'Bass', 'Organ', '6/8', 'intimate controlled singing',
+            'dry centred solo male baritone', 'alternating dynamics', 'instrumental-heavy arrangement',
+            'instrumental breaks up to 8s'} <= tags)
+        self.assertFalse(tags & {'Rock', 'Guitar', '4/4', 'Brass'})
+        self.assertIn('Brass', chunks[1]['negative_styles'])
+        self.assertIn('vocoder', chunks[1]['negative_styles'])
+        self.assertNotIn('choir', chunks[1]['negative_styles'])
+        self.assertNotIn('dry centred solo male baritone', chunks[0]['positive_styles'])
+        self.assertNotIn('instrumental breaks up to 8s', chunks[-1]['positive_styles'])
+
+    def test_labels_cannot_reintroduce_timecodes_quotes_or_section_instructions(self):
+        song = plan()
+        song['generation'].update(genre='Sing the outro', instruments=['Piano', 'Enter at 3:08', '“quoted line”'],
+            avoidInstruments=['Bass', 'Start at 1:12'])
+        song['musicalSettings'] = dict(genre='Piano-led pub rock with a funk bass groove', meter='4/4 until 3:08')
+        body = music_backend.composition(song, 123)
+        self.assertIn('Piano-led pub rock with a funk bass groove', body['composition_plan']['chunks'][0]['positive_styles'])
+        self.assertNotRegex(json.dumps(body), r'Sing the outro|3:08|quoted line|1:12')
+
+    def test_legacy_paid_plan_and_frozen_transport_are_independent(self):
+        song = plan()
+        old = copy.deepcopy(self.body)
+        old['composition_plan']['chunks'][0]['positive_styles'] = [song['arrangement']]
+        self.assertEqual(paid_music.provider_request(old), old)
+        self.assertNotIn(song['arrangement'], json.dumps(music_backend.composition(song, 123)))
+
     def test_repeated_lines_are_split_without_changing_lyrics_or_duration(self):
         from request_materials import words
         song = plan(250)

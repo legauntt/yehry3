@@ -63,14 +63,3 @@ def normalize_sections(score, arrangement):
     if len(arrangement) > 5000:
         raise ValueError('Wordless section directions exceed the arrangement limit; shorten the arrangement.')
     return '\n'.join(lines), arrangement
-
-
-def composition_styles(plan, chunks):
-    """Replace lexical delivery defaults only for an explicitly planned wordless score."""
-    if plan.get('vocal_mode') != 'nonverbal': return
-    for chunk in chunks:
-        # Preserve the arrangement, timing/key and per-section instrumental cues.
-        chunk['positive_styles'] = [plan['arrangement'], NONVERBAL_DELIVERY,
-            f"{plan['bpm']} BPM, {plan['keyscale']}"] + chunk['positive_styles'][4:]
-        chunk['negative_styles'] = list(chunk['negative_styles']) + [
-            'English words', 'intelligible real-language lyrics', 'spoken narration']

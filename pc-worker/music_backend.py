@@ -10,6 +10,20 @@ from common import fingerprint, load, save, sha
 PAID = 'eleven_music'
 CAPABILITY = 'eleven-music-v1'
 REMIX_CAPABILITY = 'eleven-music-remix-v1'
+# Tony follows the guide's pitch. Keep the installed solo, low-register guide
+# defaults and the exceptions for effects that the arrangement calls for.
+GUIDE_VOCAL = ('dry centred solo male baritone', 'low-to-middle register', 'steady pitch',
+               'clear diction', 'connected vowels', 'clear closing lyrics')
+# Each entry is withheld when the approved arrangement itself asks for it.
+GUIDE_VOCAL_AVOID = {
+    'distorted vocals': ('distorted voc', 'distorted voice', 'distorted lead', 'vocal distortion'),
+    'megaphone vocals': ('megaphone',), 'vocoder': ('vocoder', 'talkbox'),
+    'stacked vocal harmonies': ('harmonies', 'harmony voc', 'harmonized'), 'doubled vocals': ('doubled voc', 'vocal double'),
+    'backing vocals': ('backing voc', 'gang voc', 'call and response', 'call-and-response'),
+    'choir': ('choir', 'choral'), 'heavy vocal reverb': ('vocal reverb', 'reverb on the vo'),
+    'vocal delay throws': ('vocal delay', 'delay throw', 'vocal echo'),
+    'growled vocals': ('growl',), 'screamed vocals': ('scream',), 'whispered vocals': ('whisper',),
+}
 
 
 def selected(prompt):
@@ -56,15 +70,71 @@ use the retained source lyrics and musical brief to guide the new version. Sourc
 references stay local and do not condition Eleven Music; do not promise its original melody. Basis audio, faithful
 remakes and the local band adapter are unavailable. Honor the supplied lyric sheet, style,
 instruments, tempo, key, meter, vocal-entry and ending targets. Use standard section headings.
-The complete lyric sheet and musical arrangement are sent to ElevenLabs; private admin notes,
-reference-page snapshots and Tony recordings are not sent. Do not put operational or private
-account information in lyrics or arrangement. Never request additional paid takes or repairs.
+Eleven's singer is only a guide: Tony's voice model keeps its melody, timing and words and replaces
+its timbre, and his roughness is added locally. In arrangement describe the lead's melody, phrasing
+and energy, and ask for one clear, steadily pitched lead. Leave rasp, smoke, growl, whisper, vocal
+effects, doubles and stacked or backing voices out unless the brief itself asks for them.
+Use compact musical labels for musicalSettings.genre, instruments and meter. These supply
+style tags for automatic choices. Keep timestamps, directions and quotes out of those labels.
+Only performed words and standard headings belong in lyrics. The full arrangement stays in
+the song plan. Keep private notes and account information out of all creative fields.
+Never request additional paid takes or repairs.
 '''
+
+
+def is_style_label(value):
+    """Accept compact musical names, leaving prose, timecodes and quoted lines out."""
+    value = value.strip()
+    return (0 < len(value) <= 80 and len(value.split()) <= 10
+            and re.fullmatch(r"[\w&+#/()'’ ‐‑–-]+", value) is not None
+            and not value.startswith(("'", '’'))
+            and not re.search(r'\b(?:verse|chorus|bridge|intro|outro|lyrics?|sing|seconds?)\b', value, re.I))
+
+
+def composition_styles(plan):
+    """Build descriptors only. Eleven can sing prose even in positive_styles."""
+    options = plan['generation']
+    settings = plan.get('musicalSettings') or {}
+    instruments = options.get('instruments') or settings.get('instruments', [])
+    avoid = [name.strip() for name in options.get('avoidInstruments', []) if is_style_label(name)]
+    excluded = {name.casefold() for name in avoid}
+    styles = []
+    for genre in (options.get('genre'), settings.get('genre')):
+        if genre and is_style_label(genre):
+            styles.append(genre.strip())
+            break
+    styles.extend(name.strip() for name in instruments
+                  if is_style_label(name) and name.strip().casefold() not in excluded)
+    meter = options.get('meter') or settings.get('meter', '')
+    if re.fullmatch(r'\d{1,2}/\d{1,2}', meter):
+        styles.append(meter)
+    styles.extend([f"{plan['bpm']} BPM", plan['keyscale']])
+    if options.get('instrumentalHeavy'):
+        styles.append('instrumental-heavy arrangement')
+    energy = {'build': 'gradual crescendo', 'waves': 'alternating dynamics',
+              'steady': 'steady groove'}.get(options.get('energy'))
+    if energy:
+        styles.append(energy)
+
+    # Match the worker's guide exclusions locally without copying the prose.
+    asked = plan['arrangement'].lower()
+    avoid.extend(style for style, words in GUIDE_VOCAL_AVOID.items()
+                 if not any(word in asked for word in words))
+    if plan.get('vocal_mode') == 'nonverbal':
+        styles.append('Entirely nonverbal')
+        vocal = ['solo male vocalizations', 'phonetic syllables']
+        avoid.extend(['English words', 'intelligible real-language lyrics', 'spoken narration'])
+    else:
+        delivery = {'restrained': 'intimate controlled singing', 'raw': 'raw expressive singing'}
+        vocal = [*GUIDE_VOCAL, delivery.get(options.get('performance'), 'natural melodic phrasing')]
+    if 'maxBreakSeconds' in options:
+        limit = options['maxBreakSeconds']
+        vocal.append(f'instrumental breaks up to {limit}s' if limit else 'continuous vocals')
+    return styles, vocal, avoid
 
 
 def composition(plan, seed):
     """Map the approved sheet to bounded v2.5 chunks without changing any lyric words."""
-    from generation_controls import arrangement_guidance
     from lyric_sections import section_label
     options = plan['generation']
     total = plan['duration'] * 1000
@@ -95,10 +165,7 @@ def composition(plan, seed):
     lengths = {i: 3000 + math.floor(extra * weights[i] / sum(weights.values())) for i in vocal}
     lengths[vocal[-1]] += available - sum(lengths.values())
     lengths.update(fixed)
-    styles = [plan['arrangement'], arrangement_guidance(options),
-              f"{plan['bpm']} BPM, {plan['keyscale']}",
-              'Expressive male melodic lead, connected vowels, complete every written closing lyric']
-    negative = options.get('avoidInstruments', [])
+    styles, vocal_styles, negative = composition_styles(plan)
     chunks = []
     for i, row in enumerate(rows):
         words = row['lines']
@@ -111,11 +178,11 @@ def composition(plan, seed):
         for part in range(count):
             section = words[len(words)*part//count:len(words)*(part+1)//count]
             duration = lengths[i]//count + (lengths[i] % count if part == count-1 else 0)
-            cues = ['Instrumental, no singing, final chord resolves and decays completely'] if i == len(rows)-1 and not words else []
+            cues = vocal_styles if section else ['instrumental']
+            if not section and i == len(rows)-1 and part == count-1:
+                cues = ['instrumental', 'final chord resolves with natural decay']
             chunks.append({'text': row['label'] + ('\n' + '\n'.join(section) if section else ''),
                            'duration_ms': duration, 'positive_styles': styles + cues, 'negative_styles': negative})
-    from vocal_score import composition_styles
-    composition_styles(plan, chunks)
     result = {'model_id': 'music_v2_5', 'composition_plan': {'chunks': chunks}, 'seed': seed}
     from paid_music import provider_request
     provider_request(result)

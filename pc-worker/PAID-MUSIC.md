@@ -36,6 +36,23 @@ go to ElevenLabs. Tony recordings, voice models, raw reference-page snapshots,
 credentials and private admin notes are not uploaded. Creative instructions can
 influence the resulting lyrics/arrangement, just as they do for local composition.
 
+## Keeping directions out of the guide vocal
+
+Eleven Music can sing prose from a section's style tags. New compositions send the
+approved words and headings in `text` and use `duration_ms` for section timing.
+The worker builds short tags for the band, tempo, key, meter and delivery. Explicit
+controls take priority over the plan's genre, instruments and meter. The full
+arrangement, quoted cues, structure notes and timing narrative stay in the plan.
+This also applies to phonetic scores. Detailed directions that appear only in
+the prose may have less influence on the recording.
+
+Run `python audit_paid_styles.py <completed-job-directory> [...]` from this folder
+to check saved receipts and compare the original and current requests offline.
+The audit reads the original audio for verification and checks every section's
+text and timing without calling the provider. It leaves the frozen request,
+ledger and recordings untouched. An input comparison cannot verify a new vocal
+performance.
+
 ## Spending and restart behavior
 
 Jesse authorized a **$200 total cap**, available to all submitters, on September 17,
