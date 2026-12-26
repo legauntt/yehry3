@@ -1,6 +1,7 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import videos from "../assets/song-videos.js";
+import { videoVersions } from "../assets/song-video-versions.js";
 import { matchesWatch, watchMode, watchButton } from "../assets/watch.js";
 import { sleeveDirection, makePrompt, sourcePacket } from "../scripts/artwork-policy.mjs";
 import { stat } from "node:fs/promises";
@@ -17,9 +18,13 @@ test("each active video belongs to exactly one Watch program", () => {
 });
 
 test("pilot can be watched with sound, without replacing the original sleeve", async () => {
-  const [id, video] = Object.entries(videos).find(([, v]) => v.treatment === "kitchen");
-  for (const url of [video.src, video.poster.src]) assert.ok((await stat(new URL(".." + url, import.meta.url))).size);
-  assert.match(watchButton({id,title:"Song"}, String), /Clip · 0:12.*With sound/);
+  const [id, video] = Object.entries(videos).find(([, v]) => v.treatment === "little-skip");
+  const cuts = videoVersions(id);
+  assert.deepEqual(cuts.map(v => [v.label, v.treatment]), [["A", "kitchen"], ["B", "little-skip"]]);
+  for (const url of [cuts[0].src, video.src, video.captions, video.poster.src]) {
+    assert.ok((await stat(new URL(".." + url, import.meta.url))).size);
+  }
+  assert.match(watchButton({id,title:"Song"}, String), /Clip · 0:21.*With sound/);
 });
 
 test("genre directions survive both artwork stages and keep the no-text instruction", () => {

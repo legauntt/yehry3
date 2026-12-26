@@ -1,8 +1,9 @@
 // Visual companions. Duration, framing and optional audio describe the published video.
 export default {
   "distonyc-ece24fd4aba7d29d766e4c36": {
-    src: "/assets/song-videos/i-got-every-word-kitchen.mp4", duration: 12,
-    framing: "landscape", hasAudio: true, treatment: "kitchen",
+    src: "/assets/song-videos/the-little-skip.mp4", duration: 21.25,
+    framing: "landscape", hasAudio: true, treatment: "little-skip",
+    captions: "/assets/song-videos/the-little-skip.vtt",
     poster: { src: "/assets/artwork/i-got-every-word-press.webp", alt: "A father in a flat cap cups an enormous ear toward a spinning pizza record." },
   },
   "distonyc-fad542ea50cb9e529f9864df": {"src":"https://github.com/legauntt/yehry3/releases/download/song-videos-v1/thirteen-robes-neon-noir-20261012.mp4","previewSrc":"https://github.com/legauntt/yehry3/releases/download/song-videos-v1/thirteen-robes-neon-noir-preview-20261012.mp4","framing":"landscape","duration":465.08408163265307,"hasAudio":true,"fullLength":true,"treatment":"thirteen-robes-neon-noir"},

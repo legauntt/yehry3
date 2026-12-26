@@ -1,5 +1,9 @@
 // Previously published clips, oldest first. Append preserved versions before replacing a default.
 export default {
+  "distonyc-ece24fd4aba7d29d766e4c36": [{
+    src: "/assets/song-videos/i-got-every-word-kitchen.mp4", duration: 12,
+    framing: "landscape", hasAudio: true, treatment: "kitchen",
+  }],
   "distonyc-d59c2b17c667891420654e76": [
     {
       "src": "https://github.com/legauntt/yehry3/releases/download/song-videos-v1/03-morning-routine-new-entries-20261003.mp4",

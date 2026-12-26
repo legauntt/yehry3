@@ -15,6 +15,7 @@ const types = {
   ".txt": "text/plain",
   ".mp3": "audio/mpeg",
   ".mp4": "video/mp4",
+  ".vtt": "text/vtt",
   ".webp": "image/webp",
   ".svg": "image/svg+xml",
 };

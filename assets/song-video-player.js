@@ -94,7 +94,9 @@ export function mountSongVideos(root, scope) {
     if (sound && autoplay) player.pause();
     status.textContent = "Loading video…";
     const duration = video.duration || 15;
-    dialog.querySelector("[data-video-description]").textContent = video.treatment === "kitchen"
+    dialog.querySelector("[data-video-description]").textContent = video.treatment === "little-skip"
+      ? "The Little Skip · 21 seconds · English captions"
+      : video.treatment === "kitchen"
       ? "12-second animated clip · Original recording"
       : video.hasAudio
       ? `${Math.floor(duration / 60)}:${String(Math.floor(duration % 60)).padStart(2, "0")} music video · Sing along`
@@ -110,6 +112,13 @@ export function mountSongVideos(root, scope) {
     full.muted = !sound;
     full.defaultMuted = !sound;
     full.preload = sound ? "auto" : "none";
+    full.querySelector("track[data-video-captions]")?.remove();
+    if (video.captions) {
+      const track = document.createElement("track");
+      track.dataset.videoCaptions = "";
+      Object.assign(track, { kind: "captions", srclang: "en", label: "English", src: video.captions });
+      full.append(track);
+    }
     full.src = video.loopVideo || video.src;
     if (!autoplay) {
       full.preload = "metadata";

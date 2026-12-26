@@ -2,7 +2,7 @@ import { test, expect } from "@playwright/test";
 import { readFileSync } from "node:fs";
 import videos from "../../assets/song-videos.js";
 
-const clip = Object.keys(videos).find(id => videos[id].treatment === "kitchen");
+const clip = Object.keys(videos).find(id => videos[id].treatment === "little-skip");
 const film = Object.keys(videos).find(id => videos[id].fullLength);
 const catalog = JSON.parse(readFileSync(new URL("../../catalog.json", import.meta.url)));
 const songs = [clip, film, catalog.songs.find(row => !videos[row.id]).id].map(id => ({
@@ -70,7 +70,15 @@ for (const width of [1366, 375]) test(`watch, poster, playback and history at ${
     await expect.poll(() => page.locator("#audio").evaluate(a => a.paused)).toBe(true);
     await video.evaluate(node => { node.currentTime = 7; });
     await expect.poll(() => video.evaluate(node => node.currentTime)).toBeGreaterThan(7);
+    await video.evaluate(node => { node.textTracks[0].mode = "showing"; });
+    await expect.poll(() => video.evaluate(node => node.textTracks[0]?.cues?.length)).toBe(9);
   }
+  await page.locator('.song-video-versions [data-version="0"]').click();
+  await expect(video).toHaveAttribute("src", /kitchen\.mp4$/);
+  await expect(video.locator("track")).toHaveCount(0);
+  await page.locator('.song-video-versions [data-version="1"]').click();
+  await expect(video).toHaveAttribute("src", videos[clip].src);
+  await expect(video.locator("track")).toHaveCount(1);
   await page.locator("[data-video-close]").click();
   await page.locator('[data-catalog-view="list"]').click();
   await expect(tracks.locator("[data-video-open]")).toBeVisible();
