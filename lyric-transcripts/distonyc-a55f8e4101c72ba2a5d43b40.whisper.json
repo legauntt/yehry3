@@ -1,0 +1,253 @@
+{
+  "version": 1,
+  "songId": "distonyc-a55f8e4101c72ba2a5d43b40",
+  "audioUrl": "https://github.com/legauntt/yehry3/releases/download/distonyc-v1/distonyc-a55f8e4101c72ba2a5d43b40-9bacbdb2d2e6.mp3",
+  "audioSha256": "9bacbdb2d2e6e978911624c9d9113aee3ad6867a13dbe27c121b6845442868c8",
+  "inputSha256": "a08f907a25237bf94ba8c2326689aa406df1a4af22169c8f398488aa6f754380",
+  "input": "converted-tony-vocals",
+  "model": "faster-whisper large-v3-turbo",
+  "review": "machine",
+  "duration": 259.99675,
+  "segments": [
+    {
+      "start": 16.56,
+      "end": 20.8,
+      "text": "Tony C came reaching for the bread",
+      "uncertain": false
+    },
+    {
+      "start": 20.8,
+      "end": 24.96,
+      "text": "Came again before the butter spread",
+      "uncertain": false
+    },
+    {
+      "start": 24.96,
+      "end": 29.32,
+      "text": "By the time the kettle clicked",
+      "uncertain": false
+    },
+    {
+      "start": 29.32,
+      "end": 33.64,
+      "text": "The kitchen had six inches of spunky in it",
+      "uncertain": false
+    },
+    {
+      "start": 33.64,
+      "end": 38.12,
+      "text": "Jizz in the toaster, spooge in the vents",
+      "uncertain": false
+    },
+    {
+      "start": 38.12,
+      "end": 42.16,
+      "text": "A whole week's wages on a wet vast bend",
+      "uncertain": true
+    },
+    {
+      "start": 42.16,
+      "end": 46.64,
+      "text": "He blocked it in and came free times",
+      "uncertain": true
+    },
+    {
+      "start": 46.64,
+      "end": 49.62,
+      "text": "The wet fact throwed it out of sight",
+      "uncertain": true
+    },
+    {
+      "start": 49.62,
+      "end": 52.12,
+      "text": "Ways of not coming",
+      "uncertain": false
+    },
+    {
+      "start": 59.66,
+      "end": 63.54,
+      "text": "Ways of not coming, one through ten",
+      "uncertain": false
+    },
+    {
+      "start": 63.54,
+      "end": 67.94,
+      "text": "Think about crowd and count again",
+      "uncertain": false
+    },
+    {
+      "start": 67.94,
+      "end": 72.12,
+      "text": "Tony C, came halfway through two",
+      "uncertain": false
+    },
+    {
+      "start": 72.12,
+      "end": 76.36,
+      "text": "Now the baby batter's in his good left shoe",
+      "uncertain": false
+    },
+    {
+      "start": 77.34,
+      "end": 80.72,
+      "text": "Call it nut milk, call it cum",
+      "uncertain": false
+    },
+    {
+      "start": 80.72,
+      "end": 85.06,
+      "text": "Call the water board and tell him where it's from",
+      "uncertain": false
+    },
+    {
+      "start": 85.06,
+      "end": 89.4,
+      "text": "Tony, see how much this time",
+      "uncertain": false
+    },
+    {
+      "start": 89.4,
+      "end": 93.04,
+      "text": "Stand on a chair and mark a line",
+      "uncertain": false
+    },
+    {
+      "start": 104.78,
+      "end": 108.72,
+      "text": "Aim for section entries, it's the one for it to sail",
+      "uncertain": true
+    },
+    {
+      "start": 108.72,
+      "end": 112.84,
+      "text": "Into Fanta came your sail and for it to stand",
+      "uncertain": true
+    },
+    {
+      "start": 112.84,
+      "end": 121.48,
+      "text": "He came putting toothpaste on the brush Came while he spat, came reaching for the flush",
+      "uncertain": true
+    },
+    {
+      "start": 121.48,
+      "end": 130.06,
+      "text": "The toilet lid rose like a fairy rant His rant jet sailed with a first-class stand",
+      "uncertain": false
+    },
+    {
+      "start": 130.06,
+      "end": 138.7,
+      "text": "He dog-paddled after it down the hall Through a waist-high tide of swimmers and all",
+      "uncertain": false
+    },
+    {
+      "start": 138.7,
+      "end": 142.82,
+      "text": "By the time he caught in at the telephone jack",
+      "uncertain": false
+    },
+    {
+      "start": 142.82,
+      "end": 147.28,
+      "text": "He'd come enough to swim the whole way back",
+      "uncertain": false
+    },
+    {
+      "start": 148.64,
+      "end": 150.76,
+      "text": "Ways of not coming",
+      "uncertain": false
+    },
+    {
+      "start": 151.7,
+      "end": 153.76,
+      "text": "Ten through one",
+      "uncertain": true
+    },
+    {
+      "start": 153.76,
+      "end": 157.86,
+      "text": "Think about taxes till your taxes are done",
+      "uncertain": false
+    },
+    {
+      "start": 157.86,
+      "end": 161.38,
+      "text": "Tony C. came back to piano",
+      "uncertain": true
+    },
+    {
+      "start": 161.38,
+      "end": 164.6,
+      "text": "Bass and a sparse a kiss are done",
+      "uncertain": true
+    },
+    {
+      "start": 164.6,
+      "end": 172.94,
+      "text": "tony c came sunny his mane now the landlord's filing a flood damage claim",
+      "uncertain": false
+    },
+    {
+      "start": 172.94,
+      "end": 181.96,
+      "text": "call it man bravey call it love sludge the front door's swollen and it won't budge",
+      "uncertain": false
+    },
+    {
+      "start": 181.96,
+      "end": 189.38,
+      "text": "tony c how much this time get on the fridge and mark the line",
+      "uncertain": false
+    },
+    {
+      "start": 194.6,
+      "end": 202.98,
+      "text": "The leader man came in a little tin boat, said, funny, your water meter's still at zero.",
+      "uncertain": false
+    },
+    {
+      "start": 203.62,
+      "end": 211.5,
+      "text": "In the bridge, stripped back to piano, so the meter reader's line lands dry.",
+      "uncertain": false
+    },
+    {
+      "start": 212.2,
+      "end": 215.86,
+      "text": "Tony said, buddy, I can show you why.",
+      "uncertain": false
+    },
+    {
+      "start": 216.34,
+      "end": 220.18,
+      "text": "Then came hard enough to float him outside.",
+      "uncertain": false
+    },
+    {
+      "start": 222.42,
+      "end": 232.16,
+      "text": "up on the roof with his coffee cup tony held it out till the rain filled it up in the bridge",
+      "uncertain": true
+    },
+    {
+      "start": 232.16,
+      "end": 243.24,
+      "text": "strip back to piano bait so the meter reader's line lands dry begin the rooftop outro quietly",
+      "uncertain": false
+    },
+    {
+      "start": 243.24,
+      "end": 248.08,
+      "text": "Then bring the full band back under the last two, then",
+      "uncertain": false
+    },
+    {
+      "start": 251.46,
+      "end": 253.54,
+      "text": "Ways of not counting",
+      "uncertain": false
+    }
+  ]
+}
