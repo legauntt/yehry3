@@ -2,6 +2,282 @@
   "version": 1,
   "songs": [
     {
+      "id": "distonyc-a55f8e4101c72ba2a5d43b40",
+      "title": "Ways of Not Coming",
+      "url": "https://github.com/legauntt/yehry3/releases/download/distonyc-v1/distonyc-a55f8e4101c72ba2a5d43b40-9bacbdb2d2e6.mp3",
+      "duration": 259.99673469387756,
+      "collection": "distonyc",
+      "voiceModel": "v9",
+      "publishedAt": "2026-12-26T01:02:03.999Z",
+      "authoredBy": "Scythe",
+      "songPlan": {
+        "version": 1,
+        "title": "Ways of Not Coming",
+        "recipe": "new",
+        "style": "rock",
+        "keyscale": "C major",
+        "arrangement": "Compose an original 260-second piano-led pub-rock song with a funk bass pocket, in C major at 112 BPM in 4/4. Use upright piano, electric rhythm guitar, electric bass and drum kit. Open with about six seconds of clipped piano chords and a short bass pickup. Keep the verses low and conversational with a clear, steadily pitched solo lead, natural stresses and enough space for the punch lines. Lift the chorus melody on “Ways of not coming” and give “mark the line” a compact descending answer. Let the bass get busier as the flood rises, with fuller guitar and drums in the second chorus. Aim for section entries around 0:06, 0:58, 1:48, 2:38, 3:27 and 3:48. In the bridge, strip back to piano, bass and a sparse backbeat so the meter reader’s line lands dry. Begin the rooftop outro quietly, then bring the full band back under the last two lines. Give “with it” a clear descending cadence and place the final sung syllable around 4:10, followed by one resolved C-major chord that decays through 4:20. Sing the supplied sheet once in order. Use the pinned Tony C v9 voice.",
+        "lyrics": "[Verse 1]\nTony C came reaching for the bread\nCame again before the butter spread\nBy the time the kettle clicked\nThe kitchen had six inches of spunk in it\nJizz in the toaster, spooge in the vents\nA whole week’s wages on a wet-vac spent\nHe plugged it in and came three times\nThe wet-vac floated out of sight\n\n[Chorus]\nWays of not coming, one through ten\nThink about grout and count again\nTony C came halfway through two\nNow the baby batter’s in his good left shoe\nCall it nut milk, call it come\nCall the water board and tell ’em where it’s from\nTony C, how much this time?\nStand on a chair and mark the line\n\n[Verse 2]\nHe came putting toothpaste on the brush\nCame while he spat, came reaching for the flush\nThe toilet lid rose like a ferry ramp\nHis rent check sailed with a first-class stamp\nHe dog-paddled after it down the hall\nThrough a waist-high tide of swimmers and all\nBy the time he caught it at the telephone jack\nHe’d come enough to swim the whole way back\n\n[Chorus]\nWays of not coming, ten through one\nThink about taxes till your taxes are done\nTony C came signing his name\nNow the landlord’s filing a flood-damage claim\nCall it man gravy, call it love sludge\nThe front door’s swollen and it won’t budge\nTony C, how much this time?\nGet on the fridge and mark the line\n\n[Bridge]\nThe meter man came in a little tin boat\nSaid, Funny, your water meter’s still at zero\nTony said, Buddy, I can show you why\nThen came hard enough to float him outside\n\n[Outro]\nUp on the roof with his coffee cup\nTony held it out till the rain filled it up\nHe got one sip before he came again\nAnd the gutter took the drainpipe with it\n[End]",
+        "duration": 260,
+        "bpm": 112,
+        "musicalSettings": {
+          "genre": "Piano-led pub rock with a funk bass groove",
+          "meter": "4/4",
+          "structure": "Short band intro, verse, chorus, verse, chorus, stripped-back bridge, sung rooftop outro and final chord",
+          "performance": "One clear melodic lead with relaxed verse phrasing, a lifted chorus and dry comic timing",
+          "energy": "Steady opening groove, fuller second chorus, sparse bridge and a final band lift for the rooftop punch line",
+          "lyricWorkflow": "Set the supplied lyrics verbatim in their original section order",
+          "instruments": [
+            "Upright piano",
+            "Electric rhythm guitar",
+            "Electric bass",
+            "Drum kit"
+          ]
+        }
+      },
+      "lyrics": {
+        "text": "[Verse 1]\nTony C came reaching for the bread\nCame again before the butter spread\nBy the time the kettle clicked\nThe kitchen had six inches of spunk in it\nJizz in the toaster, spooge in the vents\nA whole week’s wages on a wet-vac spent\nHe plugged it in and came three times\nThe wet-vac floated out of sight\n\n[Chorus]\nWays of not coming, one through ten\nThink about grout and count again\nTony C came halfway through two\nNow the baby batter’s in his good left shoe\nCall it nut milk, call it come\nCall the water board and tell ’em where it’s from\nTony C, how much this time?\nStand on a chair and mark the line\n\n[Verse 2]\nHe came putting toothpaste on the brush\nCame while he spat, came reaching for the flush\nThe toilet lid rose like a ferry ramp\nHis rent check sailed with a first-class stamp\nHe dog-paddled after it down the hall\nThrough a waist-high tide of swimmers and all\nBy the time he caught it at the telephone jack\nHe’d come enough to swim the whole way back\n\n[Chorus]\nWays of not coming, ten through one\nThink about taxes till your taxes are done\nTony C came signing his name\nNow the landlord’s filing a flood-damage claim\nCall it man gravy, call it love sludge\nThe front door’s swollen and it won’t budge\nTony C, how much this time?\nGet on the fridge and mark the line\n\n[Bridge]\nThe meter man came in a little tin boat\nSaid, Funny, your water meter’s still at zero\nTony said, Buddy, I can show you why\nThen came hard enough to float him outside\n\n[Outro]\nUp on the roof with his coffee cup\nTony held it out till the rain filled it up\nHe got one sip before he came again\nAnd the gutter took the drainpipe with it",
+        "kind": "written",
+        "cues": [
+          {
+            "line": 1,
+            "start": 16.58,
+            "end": 20.68
+          },
+          {
+            "line": 2,
+            "start": 20.68,
+            "end": 24.86
+          },
+          {
+            "line": 3,
+            "start": 24.86,
+            "end": 29.44
+          },
+          {
+            "line": 4,
+            "start": 29.82,
+            "end": 33.5
+          },
+          {
+            "line": 5,
+            "start": 34.52,
+            "end": 37.88
+          },
+          {
+            "line": 6,
+            "start": 38.66,
+            "end": 42.02
+          },
+          {
+            "line": 7,
+            "start": 42.92,
+            "end": 46.5
+          },
+          {
+            "line": 8,
+            "start": 47.24,
+            "end": 51.06
+          },
+          {
+            "line": 11,
+            "start": 59.54,
+            "end": 63.46
+          },
+          {
+            "line": 12,
+            "start": 64.34,
+            "end": 67.74
+          },
+          {
+            "line": 13,
+            "start": 68.78,
+            "end": 71.94
+          },
+          {
+            "line": 14,
+            "start": 72.98,
+            "end": 76.26
+          },
+          {
+            "line": 15,
+            "start": 77.12,
+            "end": 80.56
+          },
+          {
+            "line": 16,
+            "start": 81.54,
+            "end": 85
+          },
+          {
+            "line": 17,
+            "start": 85.8,
+            "end": 89.24
+          },
+          {
+            "line": 18,
+            "start": 89.24,
+            "end": 92.86
+          },
+          {
+            "line": 21,
+            "start": 109.44,
+            "end": 117.1
+          },
+          {
+            "line": 22,
+            "start": 117.86,
+            "end": 121.32
+          },
+          {
+            "line": 23,
+            "start": 122.16,
+            "end": 125.6
+          },
+          {
+            "line": 24,
+            "start": 126.42,
+            "end": 129.84
+          },
+          {
+            "line": 25,
+            "start": 130.62,
+            "end": 134.88
+          },
+          {
+            "line": 26,
+            "start": 134.88,
+            "end": 138.54
+          },
+          {
+            "line": 27,
+            "start": 138.54,
+            "end": 142.74
+          },
+          {
+            "line": 28,
+            "start": 143.6,
+            "end": 147.1
+          },
+          {
+            "line": 31,
+            "start": 148.34,
+            "end": 153.48
+          },
+          {
+            "line": 32,
+            "start": 154.4,
+            "end": 157.7
+          },
+          {
+            "line": 33,
+            "start": 158.28,
+            "end": 168.5
+          },
+          {
+            "line": 34,
+            "start": 169.06,
+            "end": 172.68
+          },
+          {
+            "line": 35,
+            "start": 172.68,
+            "end": 177.48
+          },
+          {
+            "line": 36,
+            "start": 177.48,
+            "end": 181.96
+          },
+          {
+            "line": 37,
+            "start": 181.96,
+            "end": 185.78
+          },
+          {
+            "line": 38,
+            "start": 186.48,
+            "end": 189.22
+          },
+          {
+            "line": 41,
+            "start": 193.92,
+            "end": 198.64
+          },
+          {
+            "line": 42,
+            "start": 198.64,
+            "end": 206.98
+          },
+          {
+            "line": 43,
+            "start": 206.98,
+            "end": 215.72
+          },
+          {
+            "line": 44,
+            "start": 215.72,
+            "end": 220.26
+          },
+          {
+            "line": 47,
+            "start": 222.94,
+            "end": 226.4
+          },
+          {
+            "line": 48,
+            "start": 226.4,
+            "end": 230.8
+          }
+        ]
+      },
+      "collections": [
+        "distonyc"
+      ],
+      "qualityIssues": [
+        {
+          "code": "long_instrumental_break",
+          "seconds": 17.38
+        },
+        {
+          "code": "unconfirmed_lyric_ending"
+        }
+      ],
+      "generationProfile": "v8",
+      "musicBackend": "eleven_music",
+      "pitchRepair": "wild",
+      "voiceEpoch": 300,
+      "guide": {
+        "sha256": "6c5736431a44b7be2ea1cfcf2225b3fee2ba976666e9a98dac870d784b547ec0",
+        "bytes": 6239965,
+        "duration": 259.996708,
+        "url": "https://github.com/legauntt/yehry3/releases/download/distonyc-v1/distonyc-a55f8e4101c72ba2a5d43b40-6c5736431a44.mp3"
+      },
+      "originalPrompt": {
+        "idea": "\"Ways of not coming.\" Tony C has an orgasm problem: Copious volume, frenetic frequency. He has to swim through an ocean of his own semen to accomplish basic life tasks.",
+        "direction": "Use the prompt as written.",
+        "keep": "Surprise me.",
+        "basisSongs": [],
+        "voiceModel": "v9",
+        "voiceEpoch": 300,
+        "musicBackend": "eleven_music",
+        "generation": {
+          "version": 1,
+          "candidates": 1,
+          "lyricWorkflow": "auto",
+          "performance": "natural",
+          "energy": "auto",
+          "variation": "balanced",
+          "reviewLyrics": false,
+          "vocalGainDb": 0,
+          "backingGainDb": 0,
+          "pitchRepair": "wild",
+          "duration": 260
+        },
+        "generationProfile": "v8"
+      }
+    },
+    {
       "id": "distonyc-c91feaed233e913fc7b832ef",
       "title": "Ways to Avoid Coming",
       "url": "https://github.com/legauntt/yehry3/releases/download/distonyc-v1/distonyc-c91feaed233e913fc7b832ef-40a6cb472522.mp3",
