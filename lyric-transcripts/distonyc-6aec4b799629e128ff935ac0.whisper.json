@@ -1,0 +1,301 @@
+{
+  "version": 1,
+  "songId": "distonyc-6aec4b799629e128ff935ac0",
+  "audioUrl": "https://github.com/legauntt/yehry3/releases/download/distonyc-v1/distonyc-6aec4b799629e128ff935ac0-668149bd96b8.mp3",
+  "audioSha256": "668149bd96b841acbba0c1220be7b76a1e9ff5e4eafeef2d49861d591fa4c6ad",
+  "inputSha256": "07dd7e440cabda835e54c839810e927973855e64236c2c3e81aa07f79e873651",
+  "input": "converted-tony-vocals",
+  "model": "faster-whisper large-v3-turbo",
+  "review": "machine",
+  "duration": 265.090625,
+  "segments": [
+    {
+      "start": 6.38,
+      "end": 10.74,
+      "text": "Tony C. says, give me a second",
+      "uncertain": true
+    },
+    {
+      "start": 10.74,
+      "end": 15.44,
+      "text": "She says, babe, you've had about ten",
+      "uncertain": true
+    },
+    {
+      "start": 15.44,
+      "end": 20.7,
+      "text": "He tries the Mets, he tries long division",
+      "uncertain": false
+    },
+    {
+      "start": 20.7,
+      "end": 25.18,
+      "text": "Then it's Tuesday morning again",
+      "uncertain": false
+    },
+    {
+      "start": 25.18,
+      "end": 31.04,
+      "text": "There's the little clock under the news crawl",
+      "uncertain": false
+    },
+    {
+      "start": 31.04,
+      "end": 35.66,
+      "text": "There's his mother with the cord stretched tight",
+      "uncertain": false
+    },
+    {
+      "start": 35.66,
+      "end": 40.8,
+      "text": "There's his spoon making rings in the cereal",
+      "uncertain": false
+    },
+    {
+      "start": 40.8,
+      "end": 45.44,
+      "text": "And the smoke going left to right",
+      "uncertain": false
+    },
+    {
+      "start": 48.12,
+      "end": 52.76,
+      "text": "Do not come, Tony C",
+      "uncertain": false
+    },
+    {
+      "start": 52.76,
+      "end": 57.66,
+      "text": "September 11th is on TV",
+      "uncertain": false
+    },
+    {
+      "start": 57.66,
+      "end": 62.98,
+      "text": "You could have named all 50 states",
+      "uncertain": false
+    },
+    {
+      "start": 62.98,
+      "end": 65.76,
+      "text": "Now you're eight years old",
+      "uncertain": false
+    },
+    {
+      "start": 65.76,
+      "end": 67.76,
+      "text": "And your toast can wait",
+      "uncertain": false
+    },
+    {
+      "start": 67.76,
+      "end": 70.22,
+      "text": "Do not come, Tony C",
+      "uncertain": false
+    },
+    {
+      "start": 70.22,
+      "end": 75.5,
+      "text": "Oh, that worked a little too well",
+      "uncertain": false
+    },
+    {
+      "start": 76.56,
+      "end": 80.64,
+      "text": "She's asking if you want her to move",
+      "uncertain": false
+    },
+    {
+      "start": 80.64,
+      "end": 86.26,
+      "text": "You're waiting for the school bearer",
+      "uncertain": false
+    },
+    {
+      "start": 88.76,
+      "end": 94.18,
+      "text": "There's a man in a tie with his mouth full of dust",
+      "uncertain": false
+    },
+    {
+      "start": 94.18,
+      "end": 97.82,
+      "text": "There's a shoe in the middle of the street",
+      "uncertain": false
+    },
+    {
+      "start": 97.82,
+      "end": 104.04,
+      "text": "There's a sheet of somebody's office work",
+      "uncertain": false
+    },
+    {
+      "start": 104.04,
+      "end": 107.92,
+      "text": "Stuck to the sole of a cop's wet feet",
+      "uncertain": false
+    },
+    {
+      "start": 107.92,
+      "end": 113.28,
+      "text": "Then the second tower's gone from the picture",
+      "uncertain": false
+    },
+    {
+      "start": 113.28,
+      "end": 117.96,
+      "text": "And the weatherman's still standing there",
+      "uncertain": false
+    },
+    {
+      "start": 117.96,
+      "end": 123.4,
+      "text": "Tony opens one eye in the bedroom",
+      "uncertain": false
+    },
+    {
+      "start": 123.4,
+      "end": 128.02,
+      "text": "She's got his sock caught in her hair",
+      "uncertain": false
+    },
+    {
+      "start": 135.7,
+      "end": 140.24,
+      "text": "Do not come, Tony C",
+      "uncertain": true
+    },
+    {
+      "start": 140.24,
+      "end": 145.16,
+      "text": "September 11th is on TV",
+      "uncertain": true
+    },
+    {
+      "start": 145.16,
+      "end": 150.88,
+      "text": "Your mother saying, pick up, pick up",
+      "uncertain": true
+    },
+    {
+      "start": 150.88,
+      "end": 155.38,
+      "text": "There's a skin on the milk in your little blue cup",
+      "uncertain": false
+    },
+    {
+      "start": 155.38,
+      "end": 160.4,
+      "text": "Do not come, Tony, see",
+      "uncertain": false
+    },
+    {
+      "start": 161.78,
+      "end": 165.5,
+      "text": "Buddy, you can call it a night",
+      "uncertain": true
+    },
+    {
+      "start": 165.5,
+      "end": 171.8,
+      "text": "She reaches over to turn off the fan",
+      "uncertain": false
+    },
+    {
+      "start": 171.8,
+      "end": 175.62,
+      "text": "You say, could you leave on the line?",
+      "uncertain": false
+    },
+    {
+      "start": 178.96,
+      "end": 183.94,
+      "text": "She says, where'd you go just now?",
+      "uncertain": false
+    },
+    {
+      "start": 183.94,
+      "end": 188.22,
+      "text": "He says the South Tower mostly",
+      "uncertain": false
+    },
+    {
+      "start": 188.22,
+      "end": 194.14,
+      "text": "She pulls his sock out of her hair",
+      "uncertain": false
+    },
+    {
+      "start": 194.14,
+      "end": 198.02,
+      "text": "And says you could have just said slowly",
+      "uncertain": false
+    },
+    {
+      "start": 198.02,
+      "end": 204.04,
+      "text": "He laughs once, then he rubs his eyes",
+      "uncertain": false
+    },
+    {
+      "start": 204.04,
+      "end": 207.94,
+      "text": "She says come here, your feet are cold",
+      "uncertain": false
+    },
+    {
+      "start": 207.94,
+      "end": 214.06,
+      "text": "He says, I've still got the weather, guy",
+      "uncertain": false
+    },
+    {
+      "start": 214.06,
+      "end": 220.44,
+      "text": "She says, what's the weather going to be?",
+      "uncertain": true
+    },
+    {
+      "start": 223.52,
+      "end": 228.36,
+      "text": "He looks through the gap in the curtains",
+      "uncertain": false
+    },
+    {
+      "start": 228.36,
+      "end": 232.84,
+      "text": "Says, looks like rain to me",
+      "uncertain": false
+    },
+    {
+      "start": 232.84,
+      "end": 238.8,
+      "text": "She says, all right, give me your hand",
+      "uncertain": false
+    },
+    {
+      "start": 238.8,
+      "end": 242.92,
+      "text": "Tell me when you need me to stop",
+      "uncertain": false
+    },
+    {
+      "start": 242.92,
+      "end": 248.32,
+      "text": "The first drops hit the window unit",
+      "uncertain": false
+    },
+    {
+      "start": 248.32,
+      "end": 253.12,
+      "text": "And he lets himself lose count",
+      "uncertain": false
+    },
+    {
+      "start": 262.84,
+      "end": 263.24,
+      "text": "You",
+      "uncertain": true
+    }
+  ]
+}
