@@ -2,6 +2,212 @@
   "version": 1,
   "songs": [
     {
+      "id": "distonyc-8e1f9bc3c08b66fde5b8d6c5",
+      "title": "The Night the Signs Went Out",
+      "url": "https://github.com/legauntt/yehry3/releases/download/distonyc-v1/distonyc-8e1f9bc3c08b66fde5b8d6c5-33660c31c247.mp3",
+      "duration": 145.03183673469388,
+      "collection": "distonyc",
+      "voiceModel": "v9.1",
+      "publishedAt": "2026-12-27T05:42:56.303Z",
+      "authoredBy": "Pancakeo",
+      "songPlan": {
+        "version": 1,
+        "title": "The Night the Signs Went Out",
+        "recipe": "new",
+        "style": "rock",
+        "keyscale": "D major",
+        "arrangement": "Bright, bass-forward power pop in straight 4/4. Start with a clipped electric guitar figure and a brief sung pickup. Bring in electric bass, drums and electric piano for a lean verse groove, with the bass answering the ends of lines. Open the guitar chords and lean into the snare in each chorus. Give the exact opening hook a sustained vowel and a short rising turn, with a clear landing on the final consonant. Use one clear, steadily pitched melodic guide lead with natural, conversational verse phrasing and longer chorus notes. Keep the bridge close and spare, then bring the full band back for the final chorus around 1:51. Let the last two lines descend and stretch the final syllable of “out” to about 2:15. Follow with one resolved D major chord and let it decay to 2:25. Use the pinned Tony v9.1 voice for the finished lead.",
+        "lyrics": "[Intro]\nWooooooooah\n\n[Verse 1]\nThe laundromat went quiet halfway through a spin\nThe woman folding towels said, well, where do we begin?\nI took my basket up the stairs to see how far it went\nEvery sign on Fulton Street went black above the cement\n\n[Chorus]\nWooooooooah\nWould you look at all that sky?\nI’ve been walking home beneath it\nAll these years with my eyes down\nWooooooooah\nThe night the signs went out\n\n[Verse 2]\nThe kid from three came up to see what I was looking at\nHe pointed out a satellite and asked me where it lands\nHis mother brought a folding chair, then went and got one more\nSomeone wedged a laundry basket underneath the rooftop door\n\n[Chorus]\nWooooooooah\nWould you look at all that sky?\nI’ve been walking home beneath it\nAll these years with my eyes down\nWooooooooah\nThe night the signs went out\n\n[Bridge]\nThen the pharmacy lit up\nAnd the washers caught their breath\nHis mother said, five minutes\nAnd we stayed for twenty yet\n\n[Chorus]\nWooooooooah\nOne last point of light\nHe kept his finger on it\nTill it slipped out of our sight\nWooooooooah\nWe took the long way down\nAnd left the landing light turned out\n[End]",
+        "duration": 145,
+        "bpm": 108,
+        "musicalSettings": {
+          "genre": "Power pop",
+          "meter": "4/4",
+          "structure": "Brief sung intro, verse, chorus, second verse, chorus, stripped-back bridge, final chorus with a closing tag",
+          "performance": "Natural, conversational verses and a firmly pitched melodic hook with long vowels",
+          "energy": "Lean opening, bright chorus lift, quiet bridge and a full-band return that settles into one final chord",
+          "lyricWorkflow": "Original blackout story built around the supplied hook, with a final chorus that completes the rooftop scene",
+          "instruments": [
+            "Electric guitar",
+            "Electric bass",
+            "Drums",
+            "Electric piano"
+          ]
+        }
+      },
+      "lyrics": {
+        "text": "[Intro]\nWooooooooah\n\n[Verse 1]\nThe laundromat went quiet halfway through a spin\nThe woman folding towels said, well, where do we begin?\nI took my basket up the stairs to see how far it went\nEvery sign on Fulton Street went black above the cement\n\n[Chorus]\nWooooooooah\nWould you look at all that sky?\nI’ve been walking home beneath it\nAll these years with my eyes down\nWooooooooah\nThe night the signs went out\n\n[Verse 2]\nThe kid from three came up to see what I was looking at\nHe pointed out a satellite and asked me where it lands\nHis mother brought a folding chair, then went and got one more\nSomeone wedged a laundry basket underneath the rooftop door\n\n[Chorus]\nWooooooooah\nWould you look at all that sky?\nI’ve been walking home beneath it\nAll these years with my eyes down\nWooooooooah\nThe night the signs went out\n\n[Bridge]\nThen the pharmacy lit up\nAnd the washers caught their breath\nHis mother said, five minutes\nAnd we stayed for twenty yet\n\n[Chorus]\nWooooooooah\nOne last point of light\nHe kept his finger on it\nTill it slipped out of our sight\nWooooooooah\nWe took the long way down\nAnd left the landing light turned out",
+        "kind": "written",
+        "cues": [
+          {
+            "line": 4,
+            "start": 13.48,
+            "end": 16.74
+          },
+          {
+            "line": 5,
+            "start": 16.74,
+            "end": 21.22
+          },
+          {
+            "line": 6,
+            "start": 22.1,
+            "end": 25.72
+          },
+          {
+            "line": 7,
+            "start": 25.72,
+            "end": 29.84
+          },
+          {
+            "line": 11,
+            "start": 37.18,
+            "end": 39
+          },
+          {
+            "line": 12,
+            "start": 39,
+            "end": 41.56
+          },
+          {
+            "line": 13,
+            "start": 41.56,
+            "end": 43.58
+          },
+          {
+            "line": 15,
+            "start": 47.24,
+            "end": 49.48
+          },
+          {
+            "line": 18,
+            "start": 56.46,
+            "end": 61.36
+          },
+          {
+            "line": 19,
+            "start": 61.8,
+            "end": 65.84
+          },
+          {
+            "line": 20,
+            "start": 66.42,
+            "end": 70.2
+          },
+          {
+            "line": 21,
+            "start": 70.8,
+            "end": 75.52
+          },
+          {
+            "line": 25,
+            "start": 85.86,
+            "end": 87.88
+          },
+          {
+            "line": 26,
+            "start": 87.88,
+            "end": 90.46
+          },
+          {
+            "line": 27,
+            "start": 90.46,
+            "end": 92.54
+          },
+          {
+            "line": 29,
+            "start": 95,
+            "end": 98.32
+          },
+          {
+            "line": 32,
+            "start": 99.18,
+            "end": 103.66
+          },
+          {
+            "line": 33,
+            "start": 103.66,
+            "end": 105.66
+          },
+          {
+            "line": 34,
+            "start": 105.94,
+            "end": 107.98
+          },
+          {
+            "line": 35,
+            "start": 107.98,
+            "end": 110.3
+          },
+          {
+            "line": 39,
+            "start": 117.42,
+            "end": 119.14
+          },
+          {
+            "line": 40,
+            "start": 119.6,
+            "end": 121.94
+          },
+          {
+            "line": 41,
+            "start": 121.94,
+            "end": 123.48
+          },
+          {
+            "line": 43,
+            "start": 128.34,
+            "end": 130.34
+          },
+          {
+            "line": 44,
+            "start": 130.7,
+            "end": 133.38
+          }
+        ]
+      },
+      "collections": [
+        "distonyc"
+      ],
+      "qualityIssues": [
+        {
+          "code": "long_instrumental_break",
+          "seconds": 13.22
+        }
+      ],
+      "generationProfile": "v8",
+      "musicBackend": "eleven_music",
+      "pitchRepair": "clean",
+      "guide": {
+        "sha256": "05777a96159509693dd845993281d4f957b2e83aaa0dbe706931073f80aec66e",
+        "bytes": 3480808,
+        "duration": 145.031833,
+        "url": "https://github.com/legauntt/yehry3/releases/download/distonyc-v1/distonyc-8e1f9bc3c08b66fde5b8d6c5-05777a961595.mp3"
+      },
+      "originalPrompt": {
+        "idea": "Wooooooooah",
+        "direction": "Use the prompt as written.",
+        "keep": "Surprise me.",
+        "basisSongs": [],
+        "voiceModel": "v9.1",
+        "musicBackend": "eleven_music",
+        "generation": {
+          "version": 1,
+          "candidates": 1,
+          "lyricWorkflow": "auto",
+          "performance": "natural",
+          "energy": "auto",
+          "variation": "balanced",
+          "reviewLyrics": false,
+          "vocalGainDb": 0,
+          "backingGainDb": 0,
+          "pitchRepair": "clean",
+          "duration": 145
+        },
+        "generationProfile": "v8"
+      }
+    },
+    {
       "id": "distonyc-6aec4b799629e128ff935ac0",
       "title": "The Weather Guy",
       "url": "https://github.com/legauntt/yehry3/releases/download/distonyc-v1/distonyc-6aec4b799629e128ff935ac0-668149bd96b8.mp3",
