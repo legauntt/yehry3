@@ -404,7 +404,7 @@ for (const request of [
       ].includes(field),
       `Unexpected public field: ${field}`,
     );
-  assert.match(request.voiceModel, /^(?:v[1-9][0-9]*|vdb)$/);
+  assert.match(request.voiceModel, /^(?:v[1-9][0-9]*|v9\.1|vdb)$/);
   verifyEpochRange(request);
   verifyEpochRange(request.originalPrompt);
   if (request.voiceEpoch !== undefined) {
@@ -444,7 +444,7 @@ for (const request of [
   assert.equal(typeof request.originalPrompt.idea, "string");
   assert.equal(typeof request.originalPrompt.direction, "string");
   assert.equal(typeof request.originalPrompt.keep, "string");
-  assert.match(request.originalPrompt.voiceModel, /^(?:v[1-9][0-9]*|vdb)$/);
+  assert.match(request.originalPrompt.voiceModel, /^(?:v[1-9][0-9]*|v9\.1|vdb)$/);
   if (request.originalPrompt.voiceEpoch !== undefined) {
     assert.equal(request.originalPrompt.voiceModel, "v9");
     assert.ok(Number.isInteger(request.originalPrompt.voiceEpoch) && request.originalPrompt.voiceEpoch >= 10 && request.originalPrompt.voiceEpoch <= 300 && request.originalPrompt.voiceEpoch % 10 === 0,

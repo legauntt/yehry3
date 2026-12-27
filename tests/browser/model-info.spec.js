@@ -34,7 +34,7 @@ test("model comparison lives with the request selector while generated songs kee
   await expect(dialog).toBeVisible();
   await expect(dialog).toContainText("without saved-favorite weighting");
   await expect(dialog).toContainText("better Tony likeness or musical quality has not been established");
-  await expect(dialog).toContainText("V9 is the default for new requests when available");
+  await expect(dialog).toContainText("V9.1 is the default for new requests when available");
   await expect(dialog).toContainText("VDB · Demonophonic Blues");
   await expect(page.getByRole("heading", { name: "Tony voice models" })).toBeFocused();
   await page.keyboard.press("Tab");

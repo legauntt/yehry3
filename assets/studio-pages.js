@@ -18,7 +18,7 @@ import { dehakaThread } from "./dehaka.js";
 import { workerPresence } from "./worker-presence.js";
 import { qualityNotice } from "./quality.js";
 import { modelInfoButton, voiceVersionLabel } from "./model-info.js";
-import { rememberedVoice, rememberVoice, startingVoice, usesGeneration, rememberedEpoch, rememberEpoch, startingEpoch, v9Selection } from "./voice-choice.js";
+import { rememberedVoice, rememberVoice, startingVoice, usesGeneration, rememberedEpoch, rememberEpoch, startingEpoch, restoreVoice, v9Selection } from "./voice-choice.js";
 import { rotateSuggestions } from "./suggestions.js";
 import { api, login, logout, signedIn, loginPersistence, storage } from "./api.js";
 import { loadBasisSongs, mountBasisPicker } from "./basis.js";
@@ -33,7 +33,7 @@ let voiceModels = [
   { id: "v7", label: "Tony V7", note: "Separate fresh-catalog adapter and references", experimental: true },
 ];
 const voiceModel = (id) =>
-  voiceModels.find((model) => model.id === id) || (/^(?:v\d+|vdb)$/i.test(id || "")
+  voiceModels.find((model) => model.id === id) || (/^(?:v\d+|v9\.1|vdb)$/i.test(id || "")
     ? { id, label: `Tony ${id.toUpperCase()}`, note: "Versioned Tony voice profile", experimental: id !== "v6" }
     : voiceModels[0]);
 const voiceModelLabel = voiceVersionLabel;
@@ -334,7 +334,7 @@ export async function requests() {
             <div id="lyric-workshop-root"></div>
             <div id="music-backend-root"></div>
             <div class="voice-model-label"><label for="voice-model">Tony voice model</label>${modelInfoButton()}</div>
-            <select id="voice-model" name="voiceModel">${voiceModels.map((model) => `<option value="${escape(model.id)}">${escape(voiceModelLabel(model.id))}</option>`).join("")}</select><p class="small voice-model-note"></p><div id="voice-epoch-field" hidden><label for="voice-epoch">V9 training epoch</label><select id="voice-epoch" name="voiceEpoch" aria-describedby="voice-epoch-help"></select><p id="voice-epoch-help" class="small">An epoch is one pass through the training recordings. V9.1 adds more expressive phrasing to new songs and reinterpretations. For a laugh, ask for Easy (relaxed) or Low (drawled) in your prompt. Tony needs a clear vocal break. Pick a numbered V9 checkpoint to keep the original voice.</p><button type="button" class="text-link" id="epoch-range-link">Epoch range → Advanced</button></div>
+            <select id="voice-model" name="voiceModel">${voiceModels.map((model) => `<option value="${escape(model.id)}">${escape(voiceModelLabel(model.id))}</option>`).join("")}</select><p class="small voice-model-note"></p><div id="voice-epoch-field" hidden><label for="voice-epoch">V9 training epoch</label><select id="voice-epoch" name="voiceEpoch" aria-describedby="voice-epoch-help"></select><p id="voice-epoch-help" class="small">An epoch is one pass through the training recordings. Choose 300 for the final V9 checkpoint or try an earlier stage of training.</p><button type="button" class="text-link" id="epoch-range-link">Epoch range → Advanced</button></div>
             <div id="pitch-root"></div>
             <label for="keep">What matters most? <span class="small">(optional)</span></label><textarea id="keep" rows="2" maxlength="1000" placeholder="Tony’s slurred delivery and a big hook. Or: preserve the melody and words of the basis song."></textarea><p class="small field-hint">Leave this empty for “Surprise me.”</p>
           </div>
@@ -391,21 +391,23 @@ export async function requests() {
       $("#keep").value = savedKeep === "Surprise me." ? "" : savedKeep;
       const voiceDraftKey = `voice-draft:${draft.id}`;
       const savedVoice = storage.get(voiceDraftKey);
-      const initialVoice = /^(?:v[6-9]|vdb)$/.test(savedVoice || '') ? savedVoice : initialDetails.voiceModel;
+      const epochDraftKey = `voice-epoch-draft:${draft.id}`;
+      const draftEpoch = storage.get(epochDraftKey);
+      const initialVoice = restoreVoice(/^(?:v[6-9]|v9\.1|vdb)$/.test(savedVoice || '') ? savedVoice : initialDetails.voiceModel, draftEpoch);
+      const lastEpoch = rememberedEpoch();
       if (initialVoice && !voiceModels.some(model => model.id === initialVoice)) {
         const unavailable = new Option(`${voiceModelLabel(initialVoice)} · temporarily unavailable`, initialVoice);
         unavailable.disabled = true; $("#voice-model").append(unavailable);
       }
-      $("#voice-model").value = startingVoice({ saved: initialVoice, remembered: rememberedVoice(), models: voiceModels, generationAvailable });
-      const epochDraftKey = `voice-epoch-draft:${draft.id}`;
+      $("#voice-model").value = startingVoice({ saved: initialVoice, remembered: restoreVoice(rememberedVoice(), lastEpoch), models: voiceModels, generationAvailable });
       const epochModel = voiceModels.find(model => model.id === 'v9');
       const epochs = epochModel?.epochs || [];
-      const savedEpoch = startingEpoch({ saved: storage.get(epochDraftKey) || initialDetails.voiceEpoch,
-        remembered: rememberedEpoch(), epochs: [9.1, ...epochs], defaultEpoch: 9.1 });
+      const savedEpoch = startingEpoch({ saved: draftEpoch || initialDetails.voiceEpoch,
+        remembered: lastEpoch, epochs, defaultEpoch: epochModel?.defaultEpoch });
       const earliestEpoch = Math.min(...epochs);
       const epochLabels = { [earliestEpoch]: 'Earliest saved checkpoint', 50: 'Early training', 100: 'Earlier checkpoint', 150: 'Mid-training', 200: 'Later checkpoint', 250: 'Near-final checkpoint', 300: 'Final V9 checkpoint' };
       const menuEpochs = epochs.filter(epoch => epoch === earliestEpoch || epoch % 25 === 0 || epoch === savedEpoch);
-      $('#voice-epoch').innerHTML = '<option value="9.1">V9.1 · Expressive</option>' + menuEpochs.map(epoch => `<option value="${Number(epoch)}">${Number(epoch)} · ${epochLabels[epoch] || 'Saved checkpoint'}</option>`).join('');
+      $('#voice-epoch').innerHTML = menuEpochs.map(epoch => `<option value="${Number(epoch)}">${Number(epoch)} · ${epochLabels[epoch] || 'Saved checkpoint'}</option>`).join('');
       $('#voice-epoch').value = String(savedEpoch);
       $('#voice-epoch').onchange = () => {
         storage.set(epochDraftKey, $('#voice-epoch').value);
@@ -421,9 +423,16 @@ export async function requests() {
         $('#epoch-range-link').hidden = !epochModel?.epochRange;
         epochRange.sync();
         generation.setRequired(usesGeneration(model.id));
-        $(".voice-model-note").textContent = `${model.note}.${model.experimental ? " This voice is still being evaluated." : ""}`;
+        const laughTip = model.id === "v9.1" ? " Ask for an Easy laugh or a Low drawl in your prompt. Tony needs a clear vocal break." : "";
+        $(".voice-model-note").textContent = `${model.note}.${laughTip}${model.experimental ? " This voice is still being evaluated." : ""}`;
       };
-      $("#voice-model").onchange = () => { storage.set(voiceDraftKey, $("#voice-model").value); rememberVoice($("#voice-model").value); describeVoice(); };
+      $("#voice-model").onchange = () => {
+        const id = $("#voice-model").value;
+        storage.set(voiceDraftKey, id);
+        rememberVoice(id);
+        if (id === "v9" && epochs.length) $("#voice-epoch").onchange();
+        describeVoice();
+      };
       describeVoice();
       const music = mountMusicBackend($('#music-backend-root'), { draft: { ...draft, details: initialDetails }, generation, basisRoot: $('#basis-root'), storage, api, escape, onChange: describeVoice });
       const requestMaterials = materialsAvailable ? mountMaterials($("#request-materials-root"), { ...draft, details: initialDetails }, { api, storage, escape, lyricChoiceRoot: $('#remix-lyric-choice'), originalLyrics: attachedRemix && remix?.id === attachedRemix.songId ? remix.seed?.lyricSheet?.text || "" : "" }) : {

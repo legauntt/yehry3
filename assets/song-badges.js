@@ -12,8 +12,8 @@ export function voiceModelBadge(item) {
   const value = typeof item === "string"
     ? item
     : item?.voiceModel ?? item?.originalPrompt?.voiceModel ?? item?.details?.voiceModel;
-  const version = /^(?:v\d+|vdb)$/i.test(value || "") ? value.toLowerCase() : "v6";
-  const variant = /^(?:v[789]|vdb)$/.test(version) ? " " + version : "";
+  const version = /^(?:v\d+|v9\.1|vdb)$/i.test(value || "") ? value.toLowerCase() : "v6";
+  const variant = version === "v9.1" ? " v9" : /^(?:v[789]|vdb)$/.test(version) ? " " + version : "";
   const epoch = item?.voiceEpoch ?? item?.originalPrompt?.voiceEpoch ?? item?.details?.voiceEpoch;
   const range = item?.voiceEpochRange ?? item?.originalPrompt?.voiceEpochRange ?? item?.details?.voiceEpochRange;
   const displayEpoch = Number.isInteger(epoch) && epoch >= 10 && epoch <= 300 && epoch % 10 === 0 ? epoch : null;

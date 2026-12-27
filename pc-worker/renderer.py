@@ -304,7 +304,7 @@ def render_attempt(request, repair=None, preflight=False, composition_retry=Fals
     if request.get('verify_existing'):
         # This option is set only by the local operator CLI, never by a submitted prompt.
         work = inside(request['verify_existing'], Path(settings['studio_dir']).parent)
-        if request.get('voice_epoch') is not None or epoch_range or plan.get('voice_revision'):
+        if request.get('voice_epoch') is not None or epoch_range or plan.get('voice_revision') or voice_model == 'v9.1':
             frozen = load(work / 'distonyc-configured.json')
             if frozen.get('voice_profile_fingerprint') != profile_fingerprint:
                 raise ValueError('The retained recording uses a different V9 epoch profile')
@@ -316,7 +316,7 @@ def render_attempt(request, repair=None, preflight=False, composition_retry=Fals
         return result
     if plan['recipe'] == 'barbershop':
         if epoch_range: raise ValueError('V9 epoch ranges need a single lead vocal; choose a rock, acoustic or opera song')
-        if voice_model not in ('v6', 'v9'): raise ValueError(f'Tony {voice_model.upper()} is not available for the specialized four-voice quartet recipe; choose Tony V6 or Tony V9')
+        if voice_model not in ('v6', 'v9', 'v9.1'): raise ValueError(f'Tony {voice_model.upper()} is not available for the specialized four-voice quartet recipe; choose Tony V6, V9 or V9.1')
         result = render_quartet(request, engine, voice_model, voice_profile)
         if request.get('voice_epoch') is not None: result['voice_epoch'] = request['voice_epoch']
         if epoch_range: result['voice_epoch_range'] = epoch_range
@@ -500,7 +500,7 @@ def render_quartet(request, engine, voice_model='v6', voice_profile=None):
             calibration = original.with_name('cuda-feature-calibration.json')
             if calibration.exists(): shutil.copy2(calibration, work / calibration.name)
         rvc = None
-        if voice_model == 'v9':
+        if voice_model in ('v9', 'v9.1'):
             rvc_snapshot = work / 'quartet_rvc.py'
             if not rvc_snapshot.exists(): shutil.copy2(Path(__file__).with_name('quartet_rvc.py'), rvc_snapshot)
             sing_snapshot = work / 'quartet_rvc_sing.py'

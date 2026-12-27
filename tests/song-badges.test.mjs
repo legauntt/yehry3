@@ -5,6 +5,15 @@ import { remixBadge, remixOrigin } from "../assets/remix-badge.js";
 
 const source = { songId: "distonyc-aaaaaaaaaaaaaaaaaaaaaaaa", title: "The <original>" };
 
+test('V9.1 keeps its voice identity without V9 checkpoint text', () => {
+  for (const item of ['v9.1', { voiceModel: 'v9.1', voiceEpoch: 300 },
+    { details: { voiceModel: 'v9.1' } }, { originalPrompt: { voiceModel: 'v9.1' } }]) {
+    const html = voiceModelBadge(item);
+    assert.match(html, />V9\.1<\/span>/);
+    assert.doesNotMatch(html, /epoch|V6/);
+  }
+});
+
 test('explicit V9 epochs follow the voice badge through requests and recordings', () => {
   for (const item of [{ voiceModel: 'v9', voiceEpoch: 100 },
     { details: { voiceModel: 'v9', voiceEpoch: 100 } },

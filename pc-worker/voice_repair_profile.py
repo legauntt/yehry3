@@ -4,7 +4,7 @@ import sys
 from pathlib import Path
 from common import fingerprint, load, save, sha
 
-VERSIONED = ('v7', 'v8', 'v9')
+VERSIONED = ('v7', 'v8', 'v9', 'v9.1')
 
 
 def supported(request):

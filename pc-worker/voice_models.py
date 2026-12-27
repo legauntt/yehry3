@@ -1,7 +1,7 @@
 """Resolve and freeze per-request Tony voice profiles without mixing model assets."""
 from pathlib import Path
 import re
-from common import fingerprint, sha
+from common import fingerprint, load, sha
 
 PROFILE_FILES = {
     'adapter': 'candidates/c/adapter.pt',
@@ -32,7 +32,7 @@ REFERENCE_PROFILES = {
 
 def selected(prompt):
     value = (prompt.get('details') or {}).get('voiceModel', 'v6')
-    if not isinstance(value, str) or not re.fullmatch(r'(?:v[1-9][0-9]*|vdb)', value):
+    if not isinstance(value, str) or not re.fullmatch(r'(?:v[1-9][0-9]*|v9\.1|vdb)', value):
         raise ValueError('The request has an unsupported Tony voice model')
     return value
 
@@ -72,12 +72,26 @@ def resolve_range(config, value):
     frozen['fingerprint'] = fingerprint(frozen)
     return frozen
 
+def release_path(config):
+    profile = (config.get('voice_models') or {}).get('v9') or {}
+    if profile.get('root') and profile.get('runtime_kind') == 'rvc-v1':
+        return Path(profile['root']).parent / 'runtime-9.1' / 'release.json'
+
+
+def expressive_settings(config):
+    path = release_path(config)
+    if not path or not path.is_file():
+        raise ValueError('Restore the Tony 9.1 release to resume this recording')
+    return dict(root=str(path.parent), label='Tony V9.1', runtime_kind='rvc-v1',
+                sha256=load(path)['sha256'])
+
+
 def resolve(config, name, epoch=None, _hashes=None):
     if epoch is not None and (name != 'v9' or type(epoch) is not int or epoch not in range(10, 301, 10)):
         raise ValueError('Invalid Tony V9 epoch')
     if name == 'v6':
         return {'name': 'v6', 'label': 'Tony V6', 'fingerprint': 'v6-established'}
-    configured = (config.get('voice_models') or {}).get(name)
+    configured = expressive_settings(config) if name == 'v9.1' else (config.get('voice_models') or {}).get(name)
     # Epoch 300 retains the established profile and fingerprint for legacy resumptions.
     if epoch is not None and epoch != 300:
         configured = ((config.get('voice_model_epochs') or {}).get(name) or {}).get(str(epoch))
@@ -137,6 +151,10 @@ def capabilities(config):
     if 'v9' in models:
         resolve(config, 'v9', _hashes=hashes)
         result.append('voice-v9-v1')
+        release = release_path(config)
+        if release and release.is_file():
+            resolve(config, 'v9.1', _hashes=hashes)
+            result.append('voice-v9-1-v1')
         if (config.get('voice_model_epochs') or {}).get('v9'):
             for epoch in range(10, 301, 10):
                 resolve(config, 'v9', epoch, _hashes=hashes)

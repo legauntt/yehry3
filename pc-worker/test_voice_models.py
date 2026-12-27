@@ -93,6 +93,50 @@ class VoiceModelTests(unittest.TestCase):
                 capabilities({'voice_models': {'v9': entry}})
 
 
+    def test_v91_has_its_own_identity_and_preserves_frozen_revision_jobs(self):
+        from common import save
+        from tony_reactions import production_profile
+        from voice_models import selected_epoch, selected_range
+
+        def install(root):
+            for relative in RVC_FILES.values():
+                path = root / relative
+                path.parent.mkdir(parents=True, exist_ok=True)
+                path.write_bytes((root.name + relative).encode())
+            return {key: sha(root / relative) for key, relative in RVC_FILES.items()}
+
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory) / 'runtime-profile'
+            release = root.parent / 'runtime-9.1'
+            config = {'voice_models': {'v9': {'root': str(root), 'runtime_kind': 'rvc-v1', 'sha256': install(root)}}}
+            self.assertEqual(capabilities(config), ['voice-v9-v1'])
+            with self.assertRaises(ValueError):
+                resolve(config, 'v9.1')
+            save(release / 'release.json', {'sha256': install(release)})
+            self.assertEqual(capabilities(config), ['voice-v9-v1', 'voice-v9-1-v1'])
+            model = resolve(config, 'v9.1')
+            self.assertEqual((model['name'], model['label']), ('v9.1', 'Tony V9.1'))
+            self.assertEqual(selected({'details': {'voiceModel': 'v9.1'}}), 'v9.1')
+            with self.assertRaises(ValueError):
+                selected({'details': {'voiceModel': 'v9.2'}})
+            v9 = resolve(config, 'v9')
+            self.assertEqual(v9, resolve(config, 'v9', 300))
+            for key in ('adapter', 'index'):
+                self.assertNotEqual(model['files'][key], v9['files'][key])
+            legacy = production_profile(dict(config=config, voice_model='v9'))
+            self.assertEqual(legacy['name'], 'v9')
+            self.assertEqual(legacy['files'], model['files'])
+            self.assertNotEqual(legacy['fingerprint'], model['fingerprint'])
+            with self.assertRaises(ValueError):
+                resolve(config, 'v9.1', 300)
+            with self.assertRaises(ValueError):
+                selected_epoch({'details': {'voiceModel': 'v9.1', 'voiceEpoch': 300}})
+            with self.assertRaises(ValueError):
+                selected_range({'details': {'voiceModel': 'v9.1', 'voiceEpochRange': {'start': 10, 'end': 250}}})
+            (release / RVC_FILES['index']).write_bytes(b'wrong index')
+            with self.assertRaisesRegex(ValueError, 'changed'):
+                capabilities(config)
+
     def test_completion_metadata_carries_verified_v8_identity(self):
         from worker import metadata
         from unittest.mock import patch

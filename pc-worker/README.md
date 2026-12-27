@@ -2,17 +2,17 @@
 
 ## Tony 9.1 and planned laughter
 
-For a new original or reinterpretation, V9 with no numbered checkpoint uses the
-installed 9.1 release. A specific epoch, an epoch range or a previously saved
-plan keeps its original voice. A new plan records the worker's revision before
-audio production begins. The public API still calls the family `v9`.
+Tony V9.1 has its own `v9.1` model ID, weights and retrieval index. The worker
+advertises `voice-v9-1-v1` after checking the installed profile. Only V9 accepts
+numbered epochs or ranges. Older V9 plans with a frozen 9.1 revision resume
+with their original fingerprint. Public recordings keep their saved IDs.
 
 The private release sits beside the V9 runtime under `runtime-9.1`. Its
 `release.json` pins the RVC files and both approved performances by SHA-256.
 Keep the profile, index and WAVs on the worker. Restore the same release if a
 saved 9.1 plan needs to resume. Never replace the original V9 epoch files.
 
-New V9 planning offers one optional Easy or Low laugh across the whole song.
+V9 and V9.1 planning offer one optional Easy or Low laugh across the whole song.
 The planner leaves an instrumental answer in the selected section. The mixer
 checks the guide and converted stems, keeps the complete reaction away from
 the ending, and skips it if the rest is too short. The private job's

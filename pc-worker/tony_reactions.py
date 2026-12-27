@@ -3,7 +3,7 @@ from pathlib import Path
 import shutil
 
 from common import load, sha
-from voice_models import resolve
+from voice_models import expressive_settings, release_path, resolve
 
 STYLES = ('easy', 'low')
 POSITIONS = ('early', 'middle', 'late')
@@ -25,15 +25,9 @@ The mixer adds the approved performance separately. Use [] for all other recipes
 """
 
 
-def release_path(config):
-    profile = (config.get('voice_models') or {}).get('v9') or {}
-    if profile.get('root') and profile.get('runtime_kind') == 'rvc-v1':
-        return Path(profile['root']).parent / 'runtime-9.1' / 'release.json'
-
-
 def enabled(config, details):
     path = release_path(config)
-    return details.get('voiceModel') == 'v9' and path is not None and path.is_file()
+    return details.get('voiceModel') in ('v9', 'v9.1') and path is not None and path.is_file()
 
 
 def validate(plan):
@@ -57,9 +51,9 @@ def freeze(plan, details, available):
         raise ValueError('Voice revision is a worker setting')
     if plan.get('laugh_cues') and not available:
         raise ValueError('Tony reactions require the installed V9.1 release')
-    if (available and plan['recipe'] in RECIPES and details.get('voiceEpoch') is None
-            and details.get('voiceEpochRange') is None):
-        plan = {**plan, 'voice_revision': '9.1'}
+    if details.get('voiceModel') == 'v9.1':
+        if not available or details.get('voiceEpoch') is not None or details.get('voiceEpochRange') is not None:
+            raise ValueError('Tony V9.1 requires its own installed model and no V9 epoch')
     return plan
 
 
@@ -73,14 +67,13 @@ def for_movement(plan, index):
 
 
 def production_profile(request):
-    if (request.get('voice_model') != 'v9' or request.get('voice_epoch') is not None
+    if (request.get('voice_model') not in ('v9', 'v9.1') or request.get('voice_epoch') is not None
             or request.get('voice_epoch_range') is not None):
         raise ValueError('A Tony 9.1 plan cannot replace another checkpoint')
-    path = release_path(request['config'])
-    if not path or not path.is_file():
-        raise ValueError('Restore the Tony 9.1 release to resume this recording')
-    settings = dict(root=str(path.parent), label='Tony V9.1', runtime_kind='rvc-v1',
-                    sha256=load(path)['sha256'])
+    if request['voice_model'] == 'v9.1':
+        return resolve(request['config'], 'v9.1')
+    # Keep the V9 name and fingerprint of already frozen revision-based jobs.
+    settings = expressive_settings(request['config'])
     return resolve({'voice_models': {'v9': settings}}, 'v9')
 
 
@@ -89,7 +82,7 @@ def configure(request, work, track, finish):
     validate(plan)
     if not plan.get('laugh_cues'):
         return finish
-    if request.get('voice_model') != 'v9':
+    if request.get('voice_model') not in ('v9', 'v9.1'):
         raise ValueError('A Tony reaction requires the V9 voice family')
     cue = plan['laugh_cues'][0]
     path = release_path(request['config'])

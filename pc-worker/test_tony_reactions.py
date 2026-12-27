@@ -25,13 +25,13 @@ class TonyReactions(unittest.TestCase):
                        'voice_models': {'v9': {'root': str(self.root / 'runtime-profile'), 'runtime_kind': 'rvc-v1'}}}
         self.cue = {'style': 'low', 'section': 'middle'}
         self.plan = {**fixture(), 'laugh_cues': [self.cue]}
-        self.request = dict(config=self.config, plan=self.plan, voice_model='v9')
+        self.request = dict(config=self.config, plan=self.plan, voice_model='v9.1')
         (self.root / 'PREFERENCES.md').write_text('Leave room for reactions.')
         sf.write(self.release / 'low.wav', np.full(28520, .1), 8000)
         save(self.release / 'release.json', {'reactions': {'low': sha(self.release / 'low.wav')}})
 
     def test_planning_and_cached_revision(self):
-        brief = {'prompt': 'A low chuckle in the bridge', 'details': {'voiceModel': 'v9'}}
+        brief = {'prompt': 'A low chuckle in the bridge', 'details': {'voiceModel': 'v9.1'}}
         def model(command, *args, **kwargs):
             self.assertIn('laugh_cues', kwargs['input_text'])
             schema = load(self.root / 'plan-schema.json')
@@ -39,7 +39,7 @@ class TonyReactions(unittest.TestCase):
             save(Path(command[command.index('--output-last-message') + 1]), self.plan)
         with patch('planner.run_owned', side_effect=model) as call:
             result = make_plan(self.config, brief, self.root, [])
-            self.assertEqual(result['voice_revision'], '9.1')
+            self.assertNotIn('voice_revision', result)
             self.assertEqual(result['laugh_cues'], [self.cue])
             self.assertNotIn('laugh_cues', public_plan(result))
             self.assertEqual(result['lyrics'], fixture()['lyrics'])
@@ -52,8 +52,14 @@ class TonyReactions(unittest.TestCase):
     def test_legacy_and_epoch_choices(self):
         self.assertEqual(validate(fixture(), []), fixture())
         self.assertFalse(reactions.enabled(self.config, {'voiceModel': 'v6'}))
+        legacy = dict(self.plan, voice_revision='9.1')
+        self.assertEqual(validate(legacy, []), legacy)
+        self.assertTrue(reactions.enabled(self.config, {'voiceModel': 'v9'}))
+        self.assertNotIn('voice_revision', reactions.freeze(self.plan, {'voiceModel': 'v9'}, True))
         for details in ({'voiceEpoch': 300}, {'voiceEpochRange': {'start': 10, 'end': 250}}):
-            self.assertNotIn('voice_revision', reactions.freeze(self.plan, details, True))
+            self.assertNotIn('voice_revision', reactions.freeze(self.plan, dict(details, voiceModel='v9'), True))
+            with self.assertRaises(ValueError):
+                reactions.freeze(self.plan, dict(details, voiceModel='v9.1'), True)
         with self.assertRaises(ValueError):
             reactions.production_profile({**self.request, 'voice_epoch': 300})
         with self.assertRaises(ValueError):
