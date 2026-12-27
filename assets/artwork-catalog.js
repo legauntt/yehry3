@@ -3498,5 +3498,22 @@ export default {
         "createdAt": "2026-12-26T01:04:20.219Z"
       }
     ]
+  },
+  "distonyc-7f5a21bdae1841d97066ac68": {
+    "src": "/assets/artwork/distonyc-7f5a21bdae1841d97066ac68-incubating-41b199205ada-993a4c404b730058-q86.webp",
+    "alt": "Cover artwork for Ways to Avoid Coming.",
+    "theme": "generated",
+    "tier": 0,
+    "remixed": false,
+    "treatment": "incubating",
+    "model": "gpt-image-2",
+    "sourceHash": "65d497db520e3f326546a1095186961f7c3e6830752699f3876afaefe55f8a7b",
+    "promptHash": "ddeb6a99d0e3c4d1f5a9ab72b7fac2fa9c9db71ed410e789882793396d7fa574",
+    "createdAt": "2026-12-27T01:58:22.526Z",
+    "missingSources": [],
+    "previous": null,
+    "firstSeenAt": "2026-12-27T01:57:46.821Z",
+    "interpretation": "automatic-safe-interpretation",
+    "history": []
   }
 };
