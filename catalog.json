@@ -2,6 +2,367 @@
   "version": 1,
   "songs": [
     {
+      "id": "distonyc-7917cb70e5cbd2b7ae97c129",
+      "title": "The Pigeon Took My Bow",
+      "url": "https://github.com/legauntt/yehry3/releases/download/distonyc-v1/distonyc-7917cb70e5cbd2b7ae97c129-0f41106bf9a0.mp3",
+      "duration": 250.07020408163265,
+      "collection": "distonyc",
+      "voiceModel": "v9.1",
+      "publishedAt": "2026-12-27T05:52:06.809Z",
+      "authoredBy": "Pancakeo",
+      "songPlan": {
+        "version": 1,
+        "title": "The Pigeon Took My Bow",
+        "recipe": "new",
+        "style": "rock",
+        "keyscale": "G major",
+        "arrangement": "Make a playful funk-rock track in G major, in 4/4 at 96 BPM. Use syncopated electric bass, muted electric guitar, clipped clavinet chords and a dry drum-kit backbeat. Open with four bars and bring the lead in during the first two bars. Use one clear, steadily pitched lead with natural conversational timing in the verses and a longer melodic lift on the title line. Let bass answer the verse phrases and give the choruses wider guitar voicings. In verse two, after “And I couldn't even lose my hat,” leave a 4.5-second instrumental answer before the chorus. Pull back to bass and rim clicks beneath the bridge, then bring the full band in as the kid takes over the show. Give the final chorus 16 bars, with room to stretch the last two lines. Start the closing verse around 3:40, bring the lead down in register, and sustain the final “too” so the last sung syllable ends at about 4:00. Resolve to one G-major chord and let it decay through 4:10. Keep the Eleven Music accompaniment and apply the pinned Tony v9.1 voice for the final lead.",
+        "lyrics": "[Intro]\nI brought a deck, a wand, a hat\nAnd one white feather tucked in back\n\n[Verse 1]\nThe school gym smelled like floor wax\nMy cape kept catching on a chair\nI told the kids to watch my fingers\nThen pulled a feather out of thin air\nA pigeon on the basketball rim\nCame down and took it from my hand\nI had a speech prepared for this\nWell, this was never in the plan\n\n[Chorus]\nThe pigeon took my bow\nRight in the middle of the show\nI said, behold, and there he went\nWith the only trick I know\nThe front row laughed, I laughed right back\nTill my hat fell on the floor\nThe pigeon took my bow\nAnd they hollered out for more\n\n[Verse 2]\nI found a feather in my pocket\nAnd tucked it in my other sleeve\nA kid said, mister, there's one behind you\nI turned around and found three\nI'd snagged my cape on a raffle table\nAnd split the lining down the back\nI'd billed myself as the Great Vanisher\nAnd I couldn't even lose my hat\n\n[Chorus]\nThe pigeon took my bow\nRight in the middle of the show\nI said, behold, and there he went\nWith the only trick I know\nThe front row laughed, I laughed right back\nTill my hat fell on the floor\nThe pigeon took my bow\nAnd they hollered out for more\n\n[Bridge]\nThe kid who spotted all the feathers\nAsked if she could try the trick\nI showed her where I hid the extra\nShe said, watch, I've got a better bit\nShe made me hold my empty hat up\nThen shook my sleeve till feathers flew\nI asked her where she'd learned that one\nShe said, I watched what happened to you\n\n[Chorus]\nThe pigeon took my bow\nBut she got the big applause\nShe shook my sleeve a second time\nAnd out came somebody's raffle card\nI held the hat so she could reach it\nShe tipped it low and took her bow\nThe bird was back above the backboard\nWe had two magicians now\n\n[Closing Verse]\nI left the deck and wand beside her\nShe could keep the hat as well\nAt the door I heard her tell them\nWatch my fingers, watch them close\nThen I heard the whole gym laughing\nAnd I walked home laughing too\n[End]",
+        "duration": 250,
+        "bpm": 96,
+        "musicalSettings": {
+          "genre": "Funk rock",
+          "meter": "4/4",
+          "structure": "Intro, verse, chorus, second verse, chorus, bridge, final chorus, closing verse",
+          "performance": "Natural solo lead with conversational verses and a sustained melodic lift in the chorus",
+          "energy": "Springy pocket, bigger choruses, a quieter bridge, and a warm closing verse",
+          "lyricWorkflow": "Original comic story in which a feather trick goes wrong and a kid turns the mishap into her own act",
+          "instruments": [
+            "Electric bass",
+            "Electric guitar",
+            "Clavinet",
+            "Drum kit"
+          ]
+        }
+      },
+      "lyrics": {
+        "text": "[Intro]\nI brought a deck, a wand, a hat\nAnd one white feather tucked in back\n\n[Verse 1]\nThe school gym smelled like floor wax\nMy cape kept catching on a chair\nI told the kids to watch my fingers\nThen pulled a feather out of thin air\nA pigeon on the basketball rim\nCame down and took it from my hand\nI had a speech prepared for this\nWell, this was never in the plan\n\n[Chorus]\nThe pigeon took my bow\nRight in the middle of the show\nI said, behold, and there he went\nWith the only trick I know\nThe front row laughed, I laughed right back\nTill my hat fell on the floor\nThe pigeon took my bow\nAnd they hollered out for more\n\n[Verse 2]\nI found a feather in my pocket\nAnd tucked it in my other sleeve\nA kid said, mister, there's one behind you\nI turned around and found three\nI'd snagged my cape on a raffle table\nAnd split the lining down the back\nI'd billed myself as the Great Vanisher\nAnd I couldn't even lose my hat\n\n[Chorus]\nThe pigeon took my bow\nRight in the middle of the show\nI said, behold, and there he went\nWith the only trick I know\nThe front row laughed, I laughed right back\nTill my hat fell on the floor\nThe pigeon took my bow\nAnd they hollered out for more\n\n[Bridge]\nThe kid who spotted all the feathers\nAsked if she could try the trick\nI showed her where I hid the extra\nShe said, watch, I've got a better bit\nShe made me hold my empty hat up\nThen shook my sleeve till feathers flew\nI asked her where she'd learned that one\nShe said, I watched what happened to you\n\n[Chorus]\nThe pigeon took my bow\nBut she got the big applause\nShe shook my sleeve a second time\nAnd out came somebody's raffle card\nI held the hat so she could reach it\nShe tipped it low and took her bow\nThe bird was back above the backboard\nWe had two magicians now\n\n[Closing Verse]\nI left the deck and wand beside her\nShe could keep the hat as well\nAt the door I heard her tell them\nWatch my fingers, watch them close\nThen I heard the whole gym laughing\nAnd I walked home laughing too",
+        "kind": "written",
+        "cues": [
+          {
+            "line": 1,
+            "start": 4.64,
+            "end": 8.9
+          },
+          {
+            "line": 2,
+            "start": 8.9,
+            "end": 14.04
+          },
+          {
+            "line": 5,
+            "start": 15.24,
+            "end": 18.4
+          },
+          {
+            "line": 6,
+            "start": 18.4,
+            "end": 23.86
+          },
+          {
+            "line": 7,
+            "start": 24.8,
+            "end": 28.46
+          },
+          {
+            "line": 8,
+            "start": 29.06,
+            "end": 34.24
+          },
+          {
+            "line": 9,
+            "start": 35.16,
+            "end": 38.58
+          },
+          {
+            "line": 10,
+            "start": 39.3,
+            "end": 44.18
+          },
+          {
+            "line": 11,
+            "start": 45.44,
+            "end": 47.4
+          },
+          {
+            "line": 12,
+            "start": 47.52,
+            "end": 49.5
+          },
+          {
+            "line": 15,
+            "start": 49.5,
+            "end": 53.22
+          },
+          {
+            "line": 16,
+            "start": 53.22,
+            "end": 58.14
+          },
+          {
+            "line": 17,
+            "start": 58.14,
+            "end": 61.88
+          },
+          {
+            "line": 18,
+            "start": 61.88,
+            "end": 64.44
+          },
+          {
+            "line": 19,
+            "start": 64.44,
+            "end": 67.72
+          },
+          {
+            "line": 20,
+            "start": 67.72,
+            "end": 69.52
+          },
+          {
+            "line": 21,
+            "start": 69.52,
+            "end": 72.2
+          },
+          {
+            "line": 22,
+            "start": 72.2,
+            "end": 74.26
+          },
+          {
+            "line": 25,
+            "start": 85.36,
+            "end": 89
+          },
+          {
+            "line": 26,
+            "start": 89,
+            "end": 95.26
+          },
+          {
+            "line": 27,
+            "start": 95.26,
+            "end": 97.58
+          },
+          {
+            "line": 28,
+            "start": 97.58,
+            "end": 99.92
+          },
+          {
+            "line": 29,
+            "start": 99.92,
+            "end": 103.12
+          },
+          {
+            "line": 30,
+            "start": 103.12,
+            "end": 105.16
+          },
+          {
+            "line": 31,
+            "start": 106.76,
+            "end": 109.58
+          },
+          {
+            "line": 32,
+            "start": 109.58,
+            "end": 113.9
+          },
+          {
+            "line": 35,
+            "start": 116.18,
+            "end": 118.98
+          },
+          {
+            "line": 36,
+            "start": 118.98,
+            "end": 123.82
+          },
+          {
+            "line": 37,
+            "start": 123.82,
+            "end": 127.56
+          },
+          {
+            "line": 38,
+            "start": 128.22,
+            "end": 130.14
+          },
+          {
+            "line": 39,
+            "start": 135.6,
+            "end": 138.44
+          },
+          {
+            "line": 40,
+            "start": 138.44,
+            "end": 140.26
+          },
+          {
+            "line": 41,
+            "start": 141.32,
+            "end": 142.92
+          },
+          {
+            "line": 42,
+            "start": 143.06,
+            "end": 145.3
+          },
+          {
+            "line": 45,
+            "start": 148.76,
+            "end": 151.68
+          },
+          {
+            "line": 46,
+            "start": 151.68,
+            "end": 155.44
+          },
+          {
+            "line": 47,
+            "start": 155.44,
+            "end": 160.62
+          },
+          {
+            "line": 48,
+            "start": 160.62,
+            "end": 164.22
+          },
+          {
+            "line": 49,
+            "start": 164.22,
+            "end": 169.8
+          },
+          {
+            "line": 50,
+            "start": 169.8,
+            "end": 173.04
+          },
+          {
+            "line": 51,
+            "start": 175.28,
+            "end": 178.42
+          },
+          {
+            "line": 52,
+            "start": 178.42,
+            "end": 182.12
+          },
+          {
+            "line": 55,
+            "start": 183.96,
+            "end": 187.14
+          },
+          {
+            "line": 56,
+            "start": 188.5,
+            "end": 192.06
+          },
+          {
+            "line": 57,
+            "start": 193.7,
+            "end": 196.68
+          },
+          {
+            "line": 58,
+            "start": 196.68,
+            "end": 199.66
+          },
+          {
+            "line": 59,
+            "start": 201.86,
+            "end": 205.06
+          },
+          {
+            "line": 60,
+            "start": 206.18,
+            "end": 208.44
+          },
+          {
+            "line": 61,
+            "start": 210.78,
+            "end": 213.92
+          },
+          {
+            "line": 62,
+            "start": 213.92,
+            "end": 217.14
+          },
+          {
+            "line": 65,
+            "start": 219.92,
+            "end": 222.68
+          },
+          {
+            "line": 66,
+            "start": 222.68,
+            "end": 224.92
+          },
+          {
+            "line": 67,
+            "start": 225.5,
+            "end": 227.82
+          },
+          {
+            "line": 68,
+            "start": 228.22,
+            "end": 231.2
+          },
+          {
+            "line": 69,
+            "start": 231.82,
+            "end": 233.96
+          },
+          {
+            "line": 70,
+            "start": 233.96,
+            "end": 237.28
+          }
+        ]
+      },
+      "collections": [
+        "distonyc"
+      ],
+      "qualityIssues": [
+        {
+          "code": "long_instrumental_break",
+          "seconds": 11.26
+        }
+      ],
+      "generationProfile": "v8",
+      "musicBackend": "eleven_music",
+      "pitchRepair": "clean",
+      "guide": {
+        "sha256": "52e2e96def7068aea4a8152c086002977501dc6498d2287bd8f7b90efbb818b8",
+        "bytes": 6001728,
+        "duration": 250.070167,
+        "url": "https://github.com/legauntt/yehry3/releases/download/distonyc-v1/distonyc-7917cb70e5cbd2b7ae97c129-52e2e96def70.mp3"
+      },
+      "originalPrompt": {
+        "idea": "Tony laughs about feathers and magic",
+        "direction": "Use the prompt as written.",
+        "keep": "Lots of laughters",
+        "basisSongs": [],
+        "voiceModel": "v9.1",
+        "musicBackend": "eleven_music",
+        "generation": {
+          "version": 1,
+          "candidates": 1,
+          "lyricWorkflow": "auto",
+          "performance": "natural",
+          "energy": "auto",
+          "variation": "balanced",
+          "reviewLyrics": false,
+          "vocalGainDb": 0,
+          "backingGainDb": 0,
+          "pitchRepair": "clean",
+          "duration": 250
+        },
+        "generationProfile": "v8"
+      }
+    },
+    {
       "id": "distonyc-8e1f9bc3c08b66fde5b8d6c5",
       "title": "The Night the Signs Went Out",
       "url": "https://github.com/legauntt/yehry3/releases/download/distonyc-v1/distonyc-8e1f9bc3c08b66fde5b8d6c5-33660c31c247.mp3",
