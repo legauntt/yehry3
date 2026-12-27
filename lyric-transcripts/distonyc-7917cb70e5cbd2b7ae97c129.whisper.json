@@ -1,0 +1,367 @@
+{
+  "version": 1,
+  "songId": "distonyc-7917cb70e5cbd2b7ae97c129",
+  "audioUrl": "https://github.com/legauntt/yehry3/releases/download/distonyc-v1/distonyc-7917cb70e5cbd2b7ae97c129-0f41106bf9a0.mp3",
+  "audioSha256": "0f41106bf9a0b08ba4656175313e985f6446f392e4185151dc9165a15ce35514",
+  "inputSha256": "bcc25f2034c1e786eefaa2615f0ffc22ec452904f5efcce1f0be90f292c0e549",
+  "input": "converted-tony-vocals",
+  "model": "faster-whisper large-v3-turbo",
+  "review": "machine",
+  "duration": 250.0701875,
+  "segments": [
+    {
+      "start": 4.8,
+      "end": 6.54,
+      "text": "I brought a dead",
+      "uncertain": true
+    },
+    {
+      "start": 7.44,
+      "end": 9.06,
+      "text": "Oh, on the hand",
+      "uncertain": true
+    },
+    {
+      "start": 9.9,
+      "end": 12.38,
+      "text": "And one white feather",
+      "uncertain": false
+    },
+    {
+      "start": 12.38,
+      "end": 14.02,
+      "text": "Tucked in back",
+      "uncertain": false
+    },
+    {
+      "start": 15.44,
+      "end": 18.42,
+      "text": "The school gym smelled like floor wax",
+      "uncertain": false
+    },
+    {
+      "start": 19.94,
+      "end": 23.98,
+      "text": "My kid kept catching on a chair",
+      "uncertain": false
+    },
+    {
+      "start": 25.0,
+      "end": 28.48,
+      "text": "I told the kids to watch my fingers",
+      "uncertain": false
+    },
+    {
+      "start": 29.74,
+      "end": 34.34,
+      "text": "Then pulled a feather out of thin air",
+      "uncertain": false
+    },
+    {
+      "start": 34.34,
+      "end": 38.7,
+      "text": "A pigeon on the basketball rim",
+      "uncertain": true
+    },
+    {
+      "start": 39.92,
+      "end": 44.36,
+      "text": "Came down and took it from my hand",
+      "uncertain": false
+    },
+    {
+      "start": 44.36,
+      "end": 47.46,
+      "text": "I had a speech prepared for this",
+      "uncertain": false
+    },
+    {
+      "start": 47.46,
+      "end": 49.58,
+      "text": "For this was never in the plan",
+      "uncertain": true
+    },
+    {
+      "start": 49.58,
+      "end": 53.42,
+      "text": "The pigeon took my boat",
+      "uncertain": true
+    },
+    {
+      "start": 55.46,
+      "end": 58.26,
+      "text": "Right in the middle of the show",
+      "uncertain": false
+    },
+    {
+      "start": 59.24,
+      "end": 62.04,
+      "text": "I said, behold, and there he went",
+      "uncertain": false
+    },
+    {
+      "start": 62.04,
+      "end": 64.58,
+      "text": "With the only trick I know",
+      "uncertain": false
+    },
+    {
+      "start": 64.58,
+      "end": 67.76,
+      "text": "The front row left, I left right back",
+      "uncertain": false
+    },
+    {
+      "start": 67.76,
+      "end": 69.58,
+      "text": "Till my hat fell on the floor",
+      "uncertain": false
+    },
+    {
+      "start": 69.58,
+      "end": 72.28,
+      "text": "The pigeon took my bow",
+      "uncertain": false
+    },
+    {
+      "start": 72.28,
+      "end": 74.76,
+      "text": "And they hollered out for more",
+      "uncertain": false
+    },
+    {
+      "start": 85.62,
+      "end": 89.06,
+      "text": "I found a feather in my pocket",
+      "uncertain": false
+    },
+    {
+      "start": 90.22,
+      "end": 93.68,
+      "text": "And tucked it in my other sleeve",
+      "uncertain": true
+    },
+    {
+      "start": 94.6,
+      "end": 97.66,
+      "text": "My kid said, mister, there's one behind you",
+      "uncertain": false
+    },
+    {
+      "start": 97.66,
+      "end": 99.98,
+      "text": "I turned around and found three",
+      "uncertain": false
+    },
+    {
+      "start": 99.98,
+      "end": 103.16,
+      "text": "I'd snag my cape on a raffle table",
+      "uncertain": false
+    },
+    {
+      "start": 103.16,
+      "end": 105.28,
+      "text": "And split the lining down the back",
+      "uncertain": false
+    },
+    {
+      "start": 106.66,
+      "end": 109.78,
+      "text": "I'd build myself as the great thanisher",
+      "uncertain": true
+    },
+    {
+      "start": 110.64,
+      "end": 114.08,
+      "text": "And I couldn't even lose my hat",
+      "uncertain": false
+    },
+    {
+      "start": 115.84,
+      "end": 119.02,
+      "text": "The pigeon took my bow",
+      "uncertain": true
+    },
+    {
+      "start": 121.0,
+      "end": 123.96,
+      "text": "Right in the middle of the show",
+      "uncertain": false
+    },
+    {
+      "start": 124.78,
+      "end": 127.74,
+      "text": "I said behold and there he went",
+      "uncertain": false
+    },
+    {
+      "start": 127.74,
+      "end": 130.26,
+      "text": "With the only trick I know",
+      "uncertain": false
+    },
+    {
+      "start": 135.52,
+      "end": 138.48,
+      "text": "The front row left, I laughed right back",
+      "uncertain": false
+    },
+    {
+      "start": 138.48,
+      "end": 140.34,
+      "text": "Till my hat fell on the floor",
+      "uncertain": true
+    },
+    {
+      "start": 140.34,
+      "end": 142.98,
+      "text": "The pigeon took my bow",
+      "uncertain": false
+    },
+    {
+      "start": 142.98,
+      "end": 145.42,
+      "text": "And they hollered out for more",
+      "uncertain": false
+    },
+    {
+      "start": 148.84,
+      "end": 151.8,
+      "text": "The kid who spotted all the feathers",
+      "uncertain": false
+    },
+    {
+      "start": 153.16,
+      "end": 155.44,
+      "text": "Asked if she could try the trick",
+      "uncertain": false
+    },
+    {
+      "start": 157.64,
+      "end": 160.68,
+      "text": "I showed her where I hid the extra",
+      "uncertain": false
+    },
+    {
+      "start": 160.68,
+      "end": 164.26,
+      "text": "She said, watch, I've got a better bet",
+      "uncertain": false
+    },
+    {
+      "start": 166.28,
+      "end": 169.86,
+      "text": "She made me hold my empty hat up",
+      "uncertain": false
+    },
+    {
+      "start": 169.86,
+      "end": 173.14,
+      "text": "Then shook my sleeve till feathers flew",
+      "uncertain": true
+    },
+    {
+      "start": 175.32,
+      "end": 178.56,
+      "text": "I asked her where she learned that one",
+      "uncertain": false
+    },
+    {
+      "start": 178.56,
+      "end": 182.3,
+      "text": "She said, I watched what happened to you",
+      "uncertain": false
+    },
+    {
+      "start": 184.06,
+      "end": 187.24,
+      "text": "The pigeon took my bow",
+      "uncertain": false
+    },
+    {
+      "start": 188.54,
+      "end": 192.3,
+      "text": "But she got the big applause",
+      "uncertain": false
+    },
+    {
+      "start": 193.68,
+      "end": 196.64,
+      "text": "She shook my sleeve a second time",
+      "uncertain": true
+    },
+    {
+      "start": 196.64,
+      "end": 199.7,
+      "text": "And out came somebody's revel car",
+      "uncertain": true
+    },
+    {
+      "start": 201.86,
+      "end": 205.14,
+      "text": "I held the hat so she could reach it",
+      "uncertain": false
+    },
+    {
+      "start": 205.14,
+      "end": 208.52,
+      "text": "She ticked it low and took her bow",
+      "uncertain": false
+    },
+    {
+      "start": 210.76,
+      "end": 213.96,
+      "text": "The bird was back above the backboard",
+      "uncertain": false
+    },
+    {
+      "start": 213.96,
+      "end": 217.26,
+      "text": "We had two magicians now",
+      "uncertain": false
+    },
+    {
+      "start": 219.5,
+      "end": 222.72,
+      "text": "I left the deck and walked beside her",
+      "uncertain": false
+    },
+    {
+      "start": 222.72,
+      "end": 225.02,
+      "text": "She could keep the hat as well",
+      "uncertain": true
+    },
+    {
+      "start": 225.02,
+      "end": 227.84,
+      "text": "At the door I heard her tell them",
+      "uncertain": false
+    },
+    {
+      "start": 228.74,
+      "end": 231.4,
+      "text": "Watch my fingers, watch them close",
+      "uncertain": false
+    },
+    {
+      "start": 231.4,
+      "end": 234.04,
+      "text": "Then I heard the whole gym laughing",
+      "uncertain": false
+    },
+    {
+      "start": 234.04,
+      "end": 237.36,
+      "text": "And I walked home laughing too",
+      "uncertain": false
+    },
+    {
+      "start": 247.26,
+      "end": 248.0,
+      "text": "You",
+      "uncertain": true
+    }
+  ]
+}
