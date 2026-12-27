@@ -1,0 +1,199 @@
+{
+  "version": 1,
+  "songId": "distonyc-8e1f9bc3c08b66fde5b8d6c5",
+  "audioUrl": "https://github.com/legauntt/yehry3/releases/download/distonyc-v1/distonyc-8e1f9bc3c08b66fde5b8d6c5-33660c31c247.mp3",
+  "audioSha256": "33660c31c247fc49f050b11e324d018d2709425d3bd5594eb804e0ccbddd8715",
+  "inputSha256": "4be5be4cfc86f0f382d988f831bdc1ec96b902e6b8418668798ea381c54ef96a",
+  "input": "converted-tony-vocals",
+  "model": "faster-whisper large-v3-turbo",
+  "review": "machine",
+  "duration": 145.031875,
+  "segments": [
+    {
+      "start": 12.64,
+      "end": 13.28,
+      "text": "A",
+      "uncertain": true
+    },
+    {
+      "start": 13.28,
+      "end": 14.92,
+      "text": "Laundry mat went quiet",
+      "uncertain": true
+    },
+    {
+      "start": 14.92,
+      "end": 16.92,
+      "text": "Halfway through a spin",
+      "uncertain": true
+    },
+    {
+      "start": 16.92,
+      "end": 21.3,
+      "text": "The warm and folding towel said, well where do we begin?",
+      "uncertain": true
+    },
+    {
+      "start": 21.74,
+      "end": 25.82,
+      "text": "I took my basket up the stairs to see how far it went",
+      "uncertain": false
+    },
+    {
+      "start": 25.82,
+      "end": 30.54,
+      "text": "Every sign on Fulton Street went black above the sea, man.",
+      "uncertain": true
+    },
+    {
+      "start": 30.82,
+      "end": 34.64,
+      "text": "You're gonna have a key, it's that war.",
+      "uncertain": true
+    },
+    {
+      "start": 37.24,
+      "end": 39.16,
+      "text": "Would you look at all that sky?",
+      "uncertain": false
+    },
+    {
+      "start": 39.7,
+      "end": 43.68,
+      "text": "I've been walking home beneath it all these years with my eyes down.",
+      "uncertain": false
+    },
+    {
+      "start": 44.24,
+      "end": 49.6,
+      "text": "Whoa, the night the sun's went on.",
+      "uncertain": true
+    },
+    {
+      "start": 56.78,
+      "end": 61.46,
+      "text": "The kid from three came up to see what I was looking at",
+      "uncertain": false
+    },
+    {
+      "start": 61.46,
+      "end": 66.0,
+      "text": "He pointed out a satellite and asked me where it lands",
+      "uncertain": true
+    },
+    {
+      "start": 66.0,
+      "end": 70.38,
+      "text": "His mother brought a folding chair and went and got one more",
+      "uncertain": true
+    },
+    {
+      "start": 70.38,
+      "end": 75.9,
+      "text": "Someone wedged a laundry basket underneath the rooftop door",
+      "uncertain": false
+    },
+    {
+      "start": 78.36,
+      "end": 79.2,
+      "text": "Whoa",
+      "uncertain": false
+    },
+    {
+      "start": 82.62,
+      "end": 83.46,
+      "text": "Whoa",
+      "uncertain": false
+    },
+    {
+      "start": 85.8,
+      "end": 88.04,
+      "text": "Would you look at all that sky",
+      "uncertain": false
+    },
+    {
+      "start": 88.04,
+      "end": 90.52,
+      "text": "I've been walking home beneath it",
+      "uncertain": false
+    },
+    {
+      "start": 90.52,
+      "end": 92.62,
+      "text": "All these years with my eyes down",
+      "uncertain": true
+    },
+    {
+      "start": 92.62,
+      "end": 93.52,
+      "text": "Whoa",
+      "uncertain": true
+    },
+    {
+      "start": 95.8,
+      "end": 98.48,
+      "text": "And like the sun's wet out",
+      "uncertain": true
+    },
+    {
+      "start": 98.48,
+      "end": 103.68,
+      "text": "Then the pharmacy lit up",
+      "uncertain": false
+    },
+    {
+      "start": 103.68,
+      "end": 105.82,
+      "text": "And the washers caught their breath",
+      "uncertain": false
+    },
+    {
+      "start": 105.82,
+      "end": 108.22,
+      "text": "His mother said five minutes",
+      "uncertain": false
+    },
+    {
+      "start": 108.22,
+      "end": 110.42,
+      "text": "And we stayed for 20 yet",
+      "uncertain": true
+    },
+    {
+      "start": 116.72,
+      "end": 119.26,
+      "text": "One last point of light",
+      "uncertain": true
+    },
+    {
+      "start": 119.26,
+      "end": 121.6,
+      "text": "He kept his finger on it",
+      "uncertain": true
+    },
+    {
+      "start": 121.6,
+      "end": 123.7,
+      "text": "Till it slipped out of our sight",
+      "uncertain": true
+    },
+    {
+      "start": 123.7,
+      "end": 130.46,
+      "text": "We took the long way down",
+      "uncertain": false
+    },
+    {
+      "start": 130.46,
+      "end": 133.6,
+      "text": "And left the landing light turned out",
+      "uncertain": false
+    },
+    {
+      "start": 140.42,
+      "end": 141.14,
+      "text": "You",
+      "uncertain": true
+    }
+  ]
+}
