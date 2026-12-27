@@ -2,6 +2,308 @@
   "version": 1,
   "songs": [
     {
+      "id": "distonyc-6aec4b799629e128ff935ac0",
+      "title": "The Weather Guy",
+      "url": "https://github.com/legauntt/yehry3/releases/download/distonyc-v1/distonyc-6aec4b799629e128ff935ac0-668149bd96b8.mp3",
+      "duration": 265.09061224489795,
+      "collection": "distonyc",
+      "voiceModel": "v9",
+      "publishedAt": "2026-12-27T05:38:06.126Z",
+      "authoredBy": "Scythe",
+      "songPlan": {
+        "version": 1,
+        "title": "The Weather Guy",
+        "recipe": "new",
+        "style": "rock",
+        "keyscale": "D minor",
+        "arrangement": "Set the complete lyric sheet in piano-led roots rock, in 4/4 at 96 BPM. Open with four bars of upright piano, a moving electric bass line and a light cross-stick. Bring in one clear, steadily pitched melodic lead at 0:10, with natural conversational phrasing and small pickups for the dialogue. Give the chorus hook longer notes and a modest lift in register. Let the live drums open up and the tremolo electric guitar answer between lines. Pull back the guitar and thin the drum part as the second verse turns to the news images. Play the bridge dialogue over piano and bass, leaving a beat after “slowly” before the next sung line. Keep the sung outro moving from 3:30, with piano figures and soft bass connecting the phrases. Let the final two lines open into longer notes. Release the final sung syllable of “count” at 4:15, resolve to one D minor chord and let it decay naturally through 4:25. Use the saved Tony C v9 voice for the final lead over the Eleven Music accompaniment.",
+        "lyrics": "[Verse 1]\nTony C says, give me a second\nShe says, babe, you've had about ten\nHe tries the Mets, he tries long division\nThen it's Tuesday morning again\nThere's the little clock under the news crawl\nThere's his mother with the cord stretched tight\nThere's his spoon making rings in the cereal\nAnd the smoke going left to right\n\n[Chorus]\nDo not come, Tony C\nSeptember eleventh is on TV\nYou could've named all fifty states\nNow you're eight years old and your toast can wait\nDo not come, Tony C\nOh, that worked a little too well\nShe's asking if you want her to move\nYou're waiting for the school bell\n\n[Verse 2]\nThere's a man in a tie with his mouth full of dust\nThere's a shoe in the middle of the street\nThere's a sheet of somebody's office work\nStuck to the sole of a cop's wet feet\nThen the second tower's gone from the picture\nAnd the weatherman's still standing there\nTony opens one eye in the bedroom\nShe's got his sock caught in her hair\n\n[Chorus]\nDo not come, Tony C\nSeptember eleventh is on TV\nYour mother's saying, pick up, pick up\nThere's a skin on the milk in your little blue cup\nDo not come, Tony C\nBuddy, you can call it a night\nShe reaches over to turn off the fan\nYou say, could you leave on the light?\n\n[Bridge]\nShe says, where'd you go just now?\nHe says, the South Tower, mostly\nShe pulls his sock out of her hair\nAnd says, you could've just said slowly\nHe laughs once, then he rubs his eyes\nShe says, c'mere, your feet are cold\nHe says, I've still got the weather guy\nShe says, what's the weather going to be?\n\n[Outro]\nHe looks through the gap in the curtains\nSays, looks like rain to me\nShe says, all right, give me your hand\nTell me when you need me to stop\nThe first drops hit the window unit\nAnd he lets himself lose count\n[End]",
+        "duration": 265,
+        "bpm": 96,
+        "musicalSettings": {
+          "genre": "Piano-led roots rock",
+          "meter": "4/4",
+          "structure": "Four-bar intro, verse, chorus, second verse, second chorus, bridge, sung outro, final chord",
+          "performance": "One melodic lead with conversational phrasing, a higher chorus and sustained closing notes",
+          "energy": "Dry, lightly swinging opening, fuller choruses, a hushed bridge and a gentle close",
+          "lyricWorkflow": "Set the supplied lyric sheet verbatim in its original section order.",
+          "instruments": [
+            "Upright piano",
+            "Electric bass",
+            "Drum kit",
+            "Tremolo electric guitar"
+          ]
+        }
+      },
+      "lyrics": {
+        "text": "[Verse 1]\nTony C says, give me a second\nShe says, babe, you've had about ten\nHe tries the Mets, he tries long division\nThen it's Tuesday morning again\nThere's the little clock under the news crawl\nThere's his mother with the cord stretched tight\nThere's his spoon making rings in the cereal\nAnd the smoke going left to right\n\n[Chorus]\nDo not come, Tony C\nSeptember eleventh is on TV\nYou could've named all fifty states\nNow you're eight years old and your toast can wait\nDo not come, Tony C\nOh, that worked a little too well\nShe's asking if you want her to move\nYou're waiting for the school bell\n\n[Verse 2]\nThere's a man in a tie with his mouth full of dust\nThere's a shoe in the middle of the street\nThere's a sheet of somebody's office work\nStuck to the sole of a cop's wet feet\nThen the second tower's gone from the picture\nAnd the weatherman's still standing there\nTony opens one eye in the bedroom\nShe's got his sock caught in her hair\n\n[Chorus]\nDo not come, Tony C\nSeptember eleventh is on TV\nYour mother's saying, pick up, pick up\nThere's a skin on the milk in your little blue cup\nDo not come, Tony C\nBuddy, you can call it a night\nShe reaches over to turn off the fan\nYou say, could you leave on the light?\n\n[Bridge]\nShe says, where'd you go just now?\nHe says, the South Tower, mostly\nShe pulls his sock out of her hair\nAnd says, you could've just said slowly\nHe laughs once, then he rubs his eyes\nShe says, c'mere, your feet are cold\nHe says, I've still got the weather guy\nShe says, what's the weather going to be?\n\n[Outro]\nHe looks through the gap in the curtains\nSays, looks like rain to me\nShe says, all right, give me your hand\nTell me when you need me to stop\nThe first drops hit the window unit\nAnd he lets himself lose count",
+        "kind": "written",
+        "cues": [
+          {
+            "line": 1,
+            "start": 6.48,
+            "end": 10.7
+          },
+          {
+            "line": 2,
+            "start": 11.68,
+            "end": 15.32
+          },
+          {
+            "line": 3,
+            "start": 16.76,
+            "end": 20.04
+          },
+          {
+            "line": 4,
+            "start": 21.8,
+            "end": 24.98
+          },
+          {
+            "line": 5,
+            "start": 26.4,
+            "end": 30.84
+          },
+          {
+            "line": 6,
+            "start": 31.8,
+            "end": 35.56
+          },
+          {
+            "line": 7,
+            "start": 36.66,
+            "end": 40.74
+          },
+          {
+            "line": 8,
+            "start": 41.54,
+            "end": 44.84
+          },
+          {
+            "line": 11,
+            "start": 48.14,
+            "end": 52.66
+          },
+          {
+            "line": 12,
+            "start": 52.66,
+            "end": 57.48
+          },
+          {
+            "line": 13,
+            "start": 57.48,
+            "end": 62.7
+          },
+          {
+            "line": 14,
+            "start": 63.02,
+            "end": 67.66
+          },
+          {
+            "line": 15,
+            "start": 67.66,
+            "end": 70.26
+          },
+          {
+            "line": 16,
+            "start": 70.26,
+            "end": 75.52
+          },
+          {
+            "line": 17,
+            "start": 75.52,
+            "end": 80.3
+          },
+          {
+            "line": 18,
+            "start": 81.95,
+            "end": 85.38
+          },
+          {
+            "line": 21,
+            "start": 85.38,
+            "end": 93.96
+          },
+          {
+            "line": 22,
+            "start": 93.96,
+            "end": 97.7
+          },
+          {
+            "line": 23,
+            "start": 97.7,
+            "end": 104
+          },
+          {
+            "line": 24,
+            "start": 104,
+            "end": 107.8
+          },
+          {
+            "line": 25,
+            "start": 108.96,
+            "end": 113.14
+          },
+          {
+            "line": 26,
+            "start": 114,
+            "end": 117.76
+          },
+          {
+            "line": 27,
+            "start": 119.28,
+            "end": 123.16
+          },
+          {
+            "line": 28,
+            "start": 123.16,
+            "end": 127.92
+          },
+          {
+            "line": 31,
+            "start": 127.92,
+            "end": 140.18
+          },
+          {
+            "line": 32,
+            "start": 140.18,
+            "end": 147.06
+          },
+          {
+            "line": 33,
+            "start": 147.06,
+            "end": 150.86
+          },
+          {
+            "line": 34,
+            "start": 151.12,
+            "end": 155.26
+          },
+          {
+            "line": 35,
+            "start": 156.32,
+            "end": 160.16
+          },
+          {
+            "line": 36,
+            "start": 162.26,
+            "end": 165.38
+          },
+          {
+            "line": 37,
+            "start": 166.96,
+            "end": 171.5
+          },
+          {
+            "line": 38,
+            "start": 172,
+            "end": 175.5
+          },
+          {
+            "line": 41,
+            "start": 179.12,
+            "end": 183.74
+          },
+          {
+            "line": 42,
+            "start": 184.66,
+            "end": 187.74
+          },
+          {
+            "line": 43,
+            "start": 189.38,
+            "end": 194.06
+          },
+          {
+            "line": 44,
+            "start": 194.06,
+            "end": 197.82
+          },
+          {
+            "line": 45,
+            "start": 197.82,
+            "end": 203.88
+          },
+          {
+            "line": 47,
+            "start": 209.08,
+            "end": 214.02
+          },
+          {
+            "line": 48,
+            "start": 214.68,
+            "end": 220.28
+          },
+          {
+            "line": 51,
+            "start": 223.48,
+            "end": 228
+          },
+          {
+            "line": 52,
+            "start": 228,
+            "end": 232.72
+          },
+          {
+            "line": 53,
+            "start": 234.16,
+            "end": 238.74
+          },
+          {
+            "line": 54,
+            "start": 239.28,
+            "end": 242.76
+          },
+          {
+            "line": 55,
+            "start": 244.22,
+            "end": 247.86
+          },
+          {
+            "line": 56,
+            "start": 247.86,
+            "end": 252.78
+          }
+        ]
+      },
+      "collections": [
+        "distonyc"
+      ],
+      "generationProfile": "v8",
+      "musicBackend": "eleven_music",
+      "pitchRepair": "wild",
+      "voiceEpoch": 300,
+      "guide": {
+        "sha256": "9ec69dca94feeab33593d41bc865452126a727376f6d39dd734cdd8cf265712c",
+        "bytes": 6362218,
+        "duration": 265.090583,
+        "url": "https://github.com/legauntt/yehry3/releases/download/distonyc-v1/distonyc-6aec4b799629e128ff935ac0-9ec69dca94fe.mp3"
+      },
+      "originalPrompt": {
+        "idea": "\"Do not come.\" Tony C tries to avoid jizzing by thinking about the horrors of 9/11.",
+        "direction": "Use the prompt as written.",
+        "keep": "Surprise me.",
+        "basisSongs": [],
+        "voiceModel": "v9",
+        "voiceEpoch": 300,
+        "musicBackend": "eleven_music",
+        "generation": {
+          "version": 1,
+          "candidates": 1,
+          "lyricWorkflow": "auto",
+          "performance": "natural",
+          "energy": "auto",
+          "variation": "balanced",
+          "reviewLyrics": false,
+          "vocalGainDb": 0,
+          "backingGainDb": 0,
+          "pitchRepair": "wild",
+          "duration": 265
+        },
+        "generationProfile": "v8"
+      }
+    },
+    {
       "id": "distonyc-579f45bec707a9e0d28bc02d",
       "title": "Ways of Not Coming",
       "url": "https://github.com/legauntt/yehry3/releases/download/distonyc-v1/distonyc-579f45bec707a9e0d28bc02d-88519af2a2ea.mp3",
