@@ -2,6 +2,274 @@
   "version": 1,
   "songs": [
     {
+      "id": "distonyc-7f5a21bdae1841d97066ac68",
+      "title": "Ways to Avoid Coming",
+      "url": "https://github.com/legauntt/yehry3/releases/download/distonyc-v1/distonyc-7f5a21bdae1841d97066ac68-cb1241120b15.mp3",
+      "duration": 215.04,
+      "collection": "distonyc",
+      "voiceModel": "v9",
+      "publishedAt": "2026-12-27T01:57:11.101Z",
+      "authoredBy": "Scythe",
+      "songPlan": {
+        "version": 1,
+        "title": "Ways to Avoid Coming",
+        "recipe": "new",
+        "style": "rock",
+        "keyscale": "E minor",
+        "arrangement": "Set the exact lyric sheet to dry, bass-forward funk rock in 4/4 at 112 BPM in E minor. Start with two bars of syncopated electric bass, muted electric guitar and a tight drum kit. Bring in one clear, steadily pitched melodic lead around 0:04. Use broad Tony rock references and the pinned Tony C v9 voice for the final lead. Give the long verse lines room to breathe, with clipped pickups, firm pitches on the punchlines and small gaps for the guitar to answer. Lift the chorus into longer, higher notes on “Hold it, Tony, hold it,” then leave a short ensemble stop before “Ah, there it went.” In verse two, slip into a brief electric piano and walking electric bass figure under the hold-music line, then snap back into the full groove. Pace verse one around 0:04–0:56, chorus one around 0:56–1:22, verse two around 1:22–2:13, chorus two around 2:13–2:39 and the bridge around 2:39–3:08. Thin the bridge to electric piano, bass and light rim clicks, letting the quoted lines land with easy, affectionate phrasing. Sing the three outro lines from around 3:08 with wider spacing and a gently descending melody. Release the sustained final “on” at about 3:25, ten seconds before the 3:35 ending. On that release, land one soft E minor chord and let it decay naturally. Keep one lead throughout and sing the supplied sections in order.",
+        "lyrics": "[Verse 1]\nTony C tried baseball, every World Series since the war\nGot to nineteen eighty-six and had to start at forty-four\nTried picturing his dentist with that little paper bib\nThen the dentist said, “You’re doing great,” and Tony blew his load\nHe put a frozen bag of peas against his inner thigh\nThe bag split down the seam. He said, “Those roll, by the way”\nI bent to get the last one from behind the fireplace\nAnd there’s Tony C jizzing all over the place\n\n[Chorus]\nHold it, Tony, hold it\nThink about the grout\nThink about the warranty\nAnd what it leaves out\nThink about the guy downstairs\nWho hears you through the vent\nHold it, Tony, hold it\nAh, there it went\n\n[Verse 2]\nHe tried a breathing app that said to picture someplace still\nHe picked the parking lot behind the blood lab on the hill\nBusted a nut at “Breathe in,” got his spunk across the screen\nThen bought a little tube of extra-strength delaying cream\nThe label said to use about a single grain of rice\nHe squeezed the whole damn tube and called the number for advice\nThe hold music was smooth jazz with a little walking bass\nAnd there’s Tony C shooting ropes all over the place\n\n[Chorus]\nHold it, Tony, hold it\nThink about the grout\nThink about the warranty\nAnd what it leaves out\nThink about the guy downstairs\nWho hears you through the vent\nHold it, Tony, hold it\nAh, there it went\n\n[Bridge]\nLast night I said, “Hang on, I gotta take my socks off”\nHe said, “Take your time,” so sweet I almost didn’t laugh\nI got one sock halfway down my heel\nHe shot his wad and asked if I’d still take the other off\n\n[Outro]\nTony, honey\nYou had one job\nNext time let me keep my socks on\n[End]",
+        "duration": 215,
+        "bpm": 112,
+        "musicalSettings": {
+          "genre": "Funk rock",
+          "meter": "4/4",
+          "structure": "Two-bar intro, verse 1, chorus, verse 2 with a brief hold-music turn, chorus, stripped bridge, sung outro and final chord decay",
+          "performance": "One melodic Tony C lead with natural phrasing, deadpan verse delivery, sustained chorus notes and a warm final aside",
+          "energy": "Tight bass-led verses open into punchy choruses, then settle into a sparse bridge and a gently descending farewell.",
+          "lyricWorkflow": "Set the submitted lyric sheet verbatim, preserving its section order, comic pauses and final line.",
+          "instruments": [
+            "Electric bass",
+            "Electric guitar",
+            "Drum kit",
+            "Electric piano"
+          ]
+        }
+      },
+      "lyrics": {
+        "text": "[Verse 1]\nTony C tried baseball, every World Series since the war\nGot to nineteen eighty-six and had to start at forty-four\nTried picturing his dentist with that little paper bib\nThen the dentist said, “You’re doing great,” and Tony blew his load\nHe put a frozen bag of peas against his inner thigh\nThe bag split down the seam. He said, “Those roll, by the way”\nI bent to get the last one from behind the fireplace\nAnd there’s Tony C jizzing all over the place\n\n[Chorus]\nHold it, Tony, hold it\nThink about the grout\nThink about the warranty\nAnd what it leaves out\nThink about the guy downstairs\nWho hears you through the vent\nHold it, Tony, hold it\nAh, there it went\n\n[Verse 2]\nHe tried a breathing app that said to picture someplace still\nHe picked the parking lot behind the blood lab on the hill\nBusted a nut at “Breathe in,” got his spunk across the screen\nThen bought a little tube of extra-strength delaying cream\nThe label said to use about a single grain of rice\nHe squeezed the whole damn tube and called the number for advice\nThe hold music was smooth jazz with a little walking bass\nAnd there’s Tony C shooting ropes all over the place\n\n[Chorus]\nHold it, Tony, hold it\nThink about the grout\nThink about the warranty\nAnd what it leaves out\nThink about the guy downstairs\nWho hears you through the vent\nHold it, Tony, hold it\nAh, there it went\n\n[Bridge]\nLast night I said, “Hang on, I gotta take my socks off”\nHe said, “Take your time,” so sweet I almost didn’t laugh\nI got one sock halfway down my heel\nHe shot his wad and asked if I’d still take the other off\n\n[Outro]\nTony, honey\nYou had one job\nNext time let me keep my socks on",
+        "kind": "written",
+        "cues": [
+          {
+            "line": 1,
+            "start": 16.64,
+            "end": 20.5
+          },
+          {
+            "line": 2,
+            "start": 20.5,
+            "end": 24.66
+          },
+          {
+            "line": 3,
+            "start": 24.66,
+            "end": 28.82
+          },
+          {
+            "line": 4,
+            "start": 29.32,
+            "end": 33.3
+          },
+          {
+            "line": 5,
+            "start": 33.3,
+            "end": 37.38
+          },
+          {
+            "line": 6,
+            "start": 37.38,
+            "end": 41.94
+          },
+          {
+            "line": 7,
+            "start": 41.94,
+            "end": 45.76
+          },
+          {
+            "line": 8,
+            "start": 45.76,
+            "end": 50.2
+          },
+          {
+            "line": 11,
+            "start": 68.04,
+            "end": 70.06
+          },
+          {
+            "line": 12,
+            "start": 70.42,
+            "end": 72.08
+          },
+          {
+            "line": 13,
+            "start": 72.66,
+            "end": 74.24
+          },
+          {
+            "line": 14,
+            "start": 74.24,
+            "end": 76.28
+          },
+          {
+            "line": 15,
+            "start": 76.9,
+            "end": 78.72
+          },
+          {
+            "line": 16,
+            "start": 78.72,
+            "end": 80.54
+          },
+          {
+            "line": 17,
+            "start": 81.16,
+            "end": 83.26
+          },
+          {
+            "line": 21,
+            "start": 102.27,
+            "end": 106.16
+          },
+          {
+            "line": 22,
+            "start": 106.88,
+            "end": 110.48
+          },
+          {
+            "line": 23,
+            "start": 110.48,
+            "end": 114.8
+          },
+          {
+            "line": 24,
+            "start": 115.44,
+            "end": 118.98
+          },
+          {
+            "line": 25,
+            "start": 119.74,
+            "end": 123.42
+          },
+          {
+            "line": 26,
+            "start": 123.42,
+            "end": 127.46
+          },
+          {
+            "line": 27,
+            "start": 127.88,
+            "end": 131.92
+          },
+          {
+            "line": 28,
+            "start": 132.2,
+            "end": 135.92
+          },
+          {
+            "line": 31,
+            "start": 145.32,
+            "end": 147.2
+          },
+          {
+            "line": 32,
+            "start": 147.62,
+            "end": 149.24
+          },
+          {
+            "line": 33,
+            "start": 149.8,
+            "end": 151.38
+          },
+          {
+            "line": 34,
+            "start": 151.38,
+            "end": 153.42
+          },
+          {
+            "line": 35,
+            "start": 154.08,
+            "end": 155.82
+          },
+          {
+            "line": 36,
+            "start": 155.82,
+            "end": 157.66
+          },
+          {
+            "line": 37,
+            "start": 158.46,
+            "end": 160.06
+          },
+          {
+            "line": 41,
+            "start": 170.6,
+            "end": 174.9
+          },
+          {
+            "line": 42,
+            "start": 174.9,
+            "end": 179.08
+          },
+          {
+            "line": 43,
+            "start": 179.08,
+            "end": 183.32
+          },
+          {
+            "line": 44,
+            "start": 183.32,
+            "end": 187.67
+          },
+          {
+            "line": 47,
+            "start": 196.81,
+            "end": 197.99
+          },
+          {
+            "line": 48,
+            "start": 198.61,
+            "end": 200.43
+          },
+          {
+            "line": 49,
+            "start": 201.01,
+            "end": 204.19
+          }
+        ]
+      },
+      "collections": [
+        "distonyc"
+      ],
+      "qualityIssues": [
+        {
+          "code": "long_instrumental_break",
+          "seconds": 17.86
+        }
+      ],
+      "generationProfile": "v8",
+      "musicBackend": "eleven_music",
+      "pitchRepair": "wild",
+      "voiceEpoch": 250,
+      "guide": {
+        "sha256": "049325578553f58319e6aa48f5f01bd0ce85753cb147b597d0eb30b690b4a688",
+        "bytes": 5161004,
+        "duration": 215.04,
+        "url": "https://github.com/legauntt/yehry3/releases/download/distonyc-v1/distonyc-7f5a21bdae1841d97066ac68-049325578553.mp3"
+      },
+      "originalPrompt": {
+        "idea": "\"Ways to avoid coming.\" In meticulous, vicious detail, a lyrical assault of every way Tony C has tried to prevent himself from ejaculating.",
+        "direction": "Use the prompt as written.",
+        "keep": "Surprise me.",
+        "basisSongs": [],
+        "voiceModel": "v9",
+        "voiceEpoch": 250,
+        "musicBackend": "eleven_music",
+        "generation": {
+          "version": 1,
+          "candidates": 1,
+          "lyricWorkflow": "auto",
+          "performance": "natural",
+          "energy": "auto",
+          "variation": "balanced",
+          "reviewLyrics": false,
+          "vocalGainDb": 0,
+          "backingGainDb": 0,
+          "pitchRepair": "wild",
+          "duration": 215
+        },
+        "generationProfile": "v8"
+      }
+    },
+    {
       "id": "distonyc-a55f8e4101c72ba2a5d43b40",
       "title": "Ways of Not Coming",
       "url": "https://github.com/legauntt/yehry3/releases/download/distonyc-v1/distonyc-a55f8e4101c72ba2a5d43b40-9bacbdb2d2e6.mp3",
