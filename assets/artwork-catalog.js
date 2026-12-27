@@ -3532,5 +3532,21 @@ export default {
     "firstSeenAt": "2026-12-27T02:12:48.892Z",
     "interpretation": "automatic-safe-interpretation",
     "history": []
+  },
+  "distonyc-6aec4b799629e128ff935ac0": {
+    "src": "/assets/artwork/distonyc-6aec4b799629e128ff935ac0-incubating-fb952974156d-f5bad98d3c9aed77-q86.webp",
+    "alt": "Cover artwork for The Weather Guy.",
+    "theme": "generated",
+    "tier": 0,
+    "remixed": false,
+    "treatment": "incubating",
+    "model": "gpt-image-2",
+    "sourceHash": "9448973991bf264ec09b9d3cbbd18d725bd304c361b81ba76f25c974afcf937f",
+    "promptHash": "0275d09fc454a141bab1883c4a38417637bd70a89e27b8dc3cfc64531939e47c",
+    "createdAt": "2026-12-27T05:40:04.971Z",
+    "missingSources": [],
+    "previous": null,
+    "firstSeenAt": "2026-12-27T05:39:44.191Z",
+    "history": []
   }
 };
