@@ -441,11 +441,11 @@ test('Eleven Remix retains its source while Auto stays blank through switching, 
   expect(sent.generation).not.toHaveProperty('duration');
   expect(sent.remixSongId).toBe(song.id);
   expect(sent.musicBackend).toBe('eleven_music');
-  await expect(page.locator('.paid-music-confirmation')).toContainText('$0.56');
-  await expect(page.locator('.paid-music-confirmation')).toContainText('$3.75');
+  const estimate = '$0.56 estimated generation cost for 3.75 minutes.';
+  await expect(page.locator('.paid-music-confirmation')).toContainText(estimate);
   expect(state.confirmations()).toBe(0);
   await page.reload();
-  await expect(page.locator('.paid-music-confirmation')).toContainText('$3.75');
+  await expect(page.locator('.paid-music-confirmation')).toContainText(estimate);
   await page.getByRole('button', { name: 'Fine-tune it' }).click();
   await expect(page.locator('#gen-duration')).toHaveValue('225');
   await expect(page.locator('#essentials-panel [data-remix-source]')).toContainText(source.title);
