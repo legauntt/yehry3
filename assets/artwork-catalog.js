@@ -3515,5 +3515,22 @@ export default {
     "firstSeenAt": "2026-12-27T01:57:46.821Z",
     "interpretation": "automatic-safe-interpretation",
     "history": []
+  },
+  "distonyc-579f45bec707a9e0d28bc02d": {
+    "src": "/assets/artwork/distonyc-579f45bec707a9e0d28bc02d-incubating-51dc0bdf0e3f-f90ef42892d29902-q86.webp",
+    "alt": "Cover artwork for Ways of Not Coming.",
+    "theme": "generated",
+    "tier": 0,
+    "remixed": false,
+    "treatment": "incubating",
+    "model": "gpt-image-2",
+    "sourceHash": "52c76f9141e441023c07406fcb2e0a57dc4327620d8ce6df4c94c046006e942d",
+    "promptHash": "bdb5c44038eb16a7473afd58e51d224afa0284139018c546fd2c51d10265b895",
+    "createdAt": "2026-12-27T02:13:22.567Z",
+    "missingSources": [],
+    "previous": null,
+    "firstSeenAt": "2026-12-27T02:12:48.892Z",
+    "interpretation": "automatic-safe-interpretation",
+    "history": []
   }
 };
