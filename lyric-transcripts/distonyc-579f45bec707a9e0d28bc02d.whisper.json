@@ -1,0 +1,289 @@
+{
+  "version": 1,
+  "songId": "distonyc-579f45bec707a9e0d28bc02d",
+  "audioUrl": "https://github.com/legauntt/yehry3/releases/download/distonyc-v1/distonyc-579f45bec707a9e0d28bc02d-88519af2a2ea.mp3",
+  "audioSha256": "88519af2a2eabd781f5f28560f3f3be17ddc98fcbdaad93bdf611cd931f58a56",
+  "inputSha256": "cc9288049ac17fd8f57de32b3220f45a53c51702eb0a137735782d21ae7836b8",
+  "input": "converted-tony-vocals",
+  "model": "faster-whisper large-v3-turbo",
+  "review": "machine",
+  "duration": 259.99675,
+  "segments": [
+    {
+      "start": 16.96,
+      "end": 20.72,
+      "text": "Tony C. came reaching for the bread",
+      "uncertain": true
+    },
+    {
+      "start": 20.72,
+      "end": 24.64,
+      "text": "Came again before the butter spread",
+      "uncertain": false
+    },
+    {
+      "start": 24.64,
+      "end": 28.92,
+      "text": "By the time the kettle clicked",
+      "uncertain": false
+    },
+    {
+      "start": 28.92,
+      "end": 33.26,
+      "text": "The kitchen had six inches of spunk in it",
+      "uncertain": false
+    },
+    {
+      "start": 33.26,
+      "end": 37.68,
+      "text": "Jizz in the toast, the spooge in the vents",
+      "uncertain": false
+    },
+    {
+      "start": 37.68,
+      "end": 41.76,
+      "text": "A whole week's wages on a wet vac spent",
+      "uncertain": true
+    },
+    {
+      "start": 41.76,
+      "end": 46.44,
+      "text": "He plugged it in and came three times",
+      "uncertain": false
+    },
+    {
+      "start": 46.44,
+      "end": 49.34,
+      "text": "The wet vac floated out of sight",
+      "uncertain": false
+    },
+    {
+      "start": 49.34,
+      "end": 53.56,
+      "text": "Ways of not coming, one through ten",
+      "uncertain": false
+    },
+    {
+      "start": 53.56,
+      "end": 57.84,
+      "text": "Think about proud and count again",
+      "uncertain": true
+    },
+    {
+      "start": 58.96,
+      "end": 63.24,
+      "text": "Tony C. came halfway through two",
+      "uncertain": false
+    },
+    {
+      "start": 63.24,
+      "end": 67.5,
+      "text": "Now the baby batter's in his good laugh's shoe",
+      "uncertain": true
+    },
+    {
+      "start": 67.5,
+      "end": 71.8,
+      "text": "Call it nut milk, call it cum",
+      "uncertain": false
+    },
+    {
+      "start": 71.8,
+      "end": 76.16,
+      "text": "Call the water board and tell them where it's from",
+      "uncertain": false
+    },
+    {
+      "start": 76.16,
+      "end": 80.52,
+      "text": "Tony C. how much this time",
+      "uncertain": false
+    },
+    {
+      "start": 80.52,
+      "end": 83.7,
+      "text": "Stand on a chair and mark the line",
+      "uncertain": false
+    },
+    {
+      "start": 83.7,
+      "end": 99.32,
+      "text": "Thank you.",
+      "uncertain": true
+    },
+    {
+      "start": 118.94,
+      "end": 123.34,
+      "text": "The toilet lid rose like a ferry ramp",
+      "uncertain": true
+    },
+    {
+      "start": 123.34,
+      "end": 127.56,
+      "text": "His rent jack sailed with a first-class stamp",
+      "uncertain": true
+    },
+    {
+      "start": 127.56,
+      "end": 131.96,
+      "text": "He dog-paddled after it down the hall",
+      "uncertain": false
+    },
+    {
+      "start": 131.96,
+      "end": 136.32,
+      "text": "Through a waist-high tide of swimmers and all",
+      "uncertain": false
+    },
+    {
+      "start": 136.32,
+      "end": 140.34,
+      "text": "By the time he caught it at the telephone jack",
+      "uncertain": false
+    },
+    {
+      "start": 140.34,
+      "end": 142.86,
+      "text": "He'd come enough to swim",
+      "uncertain": false
+    },
+    {
+      "start": 142.86,
+      "end": 145.94,
+      "text": "The whole way back",
+      "uncertain": false
+    },
+    {
+      "start": 149.2,
+      "end": 151.54,
+      "text": "Ways of not coming",
+      "uncertain": false
+    },
+    {
+      "start": 151.54,
+      "end": 153.34,
+      "text": "Ten through one",
+      "uncertain": true
+    },
+    {
+      "start": 153.34,
+      "end": 155.76,
+      "text": "Think about taxes",
+      "uncertain": false
+    },
+    {
+      "start": 155.76,
+      "end": 157.52,
+      "text": "Till your taxes are done",
+      "uncertain": false
+    },
+    {
+      "start": 157.52,
+      "end": 158.86,
+      "text": "Tony C.",
+      "uncertain": false
+    },
+    {
+      "start": 159.2,
+      "end": 161.88,
+      "text": "Came signing his name",
+      "uncertain": true
+    },
+    {
+      "start": 161.88,
+      "end": 163.88,
+      "text": "Now the landlord's",
+      "uncertain": false
+    },
+    {
+      "start": 163.88,
+      "end": 166.08,
+      "text": "Filing a flood damage claim",
+      "uncertain": false
+    },
+    {
+      "start": 166.08,
+      "end": 168.0,
+      "text": "Call it men gravy",
+      "uncertain": true
+    },
+    {
+      "start": 175.0,
+      "end": 179.3,
+      "text": "Call it man gravy, call it love sludge",
+      "uncertain": false
+    },
+    {
+      "start": 179.3,
+      "end": 183.7,
+      "text": "The front door's swollen and it won't budge",
+      "uncertain": false
+    },
+    {
+      "start": 183.7,
+      "end": 187.66,
+      "text": "Tony, see how much this time",
+      "uncertain": false
+    },
+    {
+      "start": 187.66,
+      "end": 190.02,
+      "text": "Get on the fridge",
+      "uncertain": false
+    },
+    {
+      "start": 190.02,
+      "end": 192.94,
+      "text": "And marf the lime",
+      "uncertain": true
+    },
+    {
+      "start": 194.48,
+      "end": 198.28,
+      "text": "The meter man came in a little tin bowl",
+      "uncertain": false
+    },
+    {
+      "start": 198.28,
+      "end": 202.36,
+      "text": "Said, funny, your water meter's still at zero",
+      "uncertain": false
+    },
+    {
+      "start": 202.36,
+      "end": 206.96,
+      "text": "Tony said, buddy, I can show you why",
+      "uncertain": false
+    },
+    {
+      "start": 206.96,
+      "end": 211.26,
+      "text": "Then came hard enough to float him outside",
+      "uncertain": true
+    },
+    {
+      "start": 228.6,
+      "end": 232.64,
+      "text": "Up on the roof with his coffee cup",
+      "uncertain": false
+    },
+    {
+      "start": 232.64,
+      "end": 237.14,
+      "text": "Tony held it out till the rain filled it up",
+      "uncertain": true
+    },
+    {
+      "start": 237.14,
+      "end": 241.04,
+      "text": "He got one sip before he came again",
+      "uncertain": false
+    },
+    {
+      "start": 241.04,
+      "end": 246.72,
+      "text": "And the gutter took the drain pipe with it",
+      "uncertain": false
+    }
+  ]
+}
