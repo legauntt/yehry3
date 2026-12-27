@@ -1,0 +1,187 @@
+{
+  "version": 1,
+  "songId": "distonyc-7f5a21bdae1841d97066ac68",
+  "audioUrl": "https://github.com/legauntt/yehry3/releases/download/distonyc-v1/distonyc-7f5a21bdae1841d97066ac68-cb1241120b15.mp3",
+  "audioSha256": "cb1241120b159a3ba3004ee63c0a15adc4fb97259ba1b1e7b26af4bf34ac8e51",
+  "inputSha256": "51326facf33283fcafe6ea2b94634fef09ead60de30eb33b59e55c0e3d2cf140",
+  "input": "converted-tony-vocals",
+  "model": "faster-whisper large-v3-turbo",
+  "review": "machine",
+  "duration": 215.04,
+  "segments": [
+    {
+      "start": 16.42,
+      "end": 20.62,
+      "text": "Tony C. tried baseball every world's here since the war",
+      "uncertain": true
+    },
+    {
+      "start": 20.62,
+      "end": 24.62,
+      "text": "Got to 1986 and had to start at 44",
+      "uncertain": true
+    },
+    {
+      "start": 24.62,
+      "end": 29.22,
+      "text": "Tried picturing his dentist with that little paper bill",
+      "uncertain": false
+    },
+    {
+      "start": 29.22,
+      "end": 33.4,
+      "text": "Then the dentist said you're doing great and Tony blew his load",
+      "uncertain": true
+    },
+    {
+      "start": 33.4,
+      "end": 37.56,
+      "text": "He put a frozen bag of bees against his inner thigh",
+      "uncertain": true
+    },
+    {
+      "start": 37.56,
+      "end": 42.06,
+      "text": "The back split down the scene, he said those rolled by the way",
+      "uncertain": false
+    },
+    {
+      "start": 42.06,
+      "end": 46.14,
+      "text": "I bent to get the last one from behind the fireplace",
+      "uncertain": false
+    },
+    {
+      "start": 46.14,
+      "end": 50.42,
+      "text": "And there's Tony's sieges and all over the place",
+      "uncertain": false
+    },
+    {
+      "start": 68.14,
+      "end": 75.84,
+      "text": "Hold it Tony, hold it, think about the grout, think about the warranty and what it leaves",
+      "uncertain": true
+    },
+    {
+      "start": 75.84,
+      "end": 82.74,
+      "text": "out, think about the guy downstairs who hears you through the vent, hold it Tony, hold",
+      "uncertain": false
+    },
+    {
+      "start": 82.74,
+      "end": 84.94,
+      "text": "it all over the place.",
+      "uncertain": false
+    },
+    {
+      "start": 101.88,
+      "end": 106.36,
+      "text": "He tried to read an app that said to picture someplace killed",
+      "uncertain": true
+    },
+    {
+      "start": 106.36,
+      "end": 110.54,
+      "text": "He picked the parking lot behind the blood lab on the hill",
+      "uncertain": false
+    },
+    {
+      "start": 110.54,
+      "end": 112.52,
+      "text": "Busted a nut at breathing",
+      "uncertain": false
+    },
+    {
+      "start": 112.52,
+      "end": 114.98,
+      "text": "Got his spunk across the screen",
+      "uncertain": false
+    },
+    {
+      "start": 114.98,
+      "end": 119.12,
+      "text": "Then bought a little tube of extra straight delaying cream",
+      "uncertain": false
+    },
+    {
+      "start": 119.12,
+      "end": 123.5,
+      "text": "The label said to use about a single grain of rice",
+      "uncertain": false
+    },
+    {
+      "start": 123.5,
+      "end": 125.3,
+      "text": "He squeezed the whole damn two",
+      "uncertain": false
+    },
+    {
+      "start": 125.3,
+      "end": 127.7,
+      "text": "And called the number for advice",
+      "uncertain": true
+    },
+    {
+      "start": 127.7,
+      "end": 129.96,
+      "text": "The whole music was smooth jazz",
+      "uncertain": false
+    },
+    {
+      "start": 129.96,
+      "end": 132.04,
+      "text": "With a little walking bass",
+      "uncertain": false
+    },
+    {
+      "start": 132.04,
+      "end": 136.22,
+      "text": "And there's Tony C shooting ropes all over the place",
+      "uncertain": false
+    },
+    {
+      "start": 145.3,
+      "end": 161.92,
+      "text": "Hold it, Tony, hold it. Think about the grout. Think about the warranty and what it leaves out. Think about the guy downstairs who hears you through the vent. Hold it, Tony, hold it. All over the twins.",
+      "uncertain": false
+    },
+    {
+      "start": 170.58,
+      "end": 174.98,
+      "text": "Last night I said, hang on, I gotta take my socks off",
+      "uncertain": false
+    },
+    {
+      "start": 174.98,
+      "end": 179.18,
+      "text": "He said, take your time, so sweet I almost didn't laugh",
+      "uncertain": true
+    },
+    {
+      "start": 179.18,
+      "end": 183.3,
+      "text": "I got one sock, halfway down my heel",
+      "uncertain": false
+    },
+    {
+      "start": 183.3,
+      "end": 187.86,
+      "text": "He shot his warden, asked if I'd still take the other off",
+      "uncertain": true
+    },
+    {
+      "start": 196.6,
+      "end": 200.48,
+      "text": "Johnny honey, you've had one job",
+      "uncertain": true
+    },
+    {
+      "start": 200.48,
+      "end": 204.06,
+      "text": "Next time let me keep my socks on",
+      "uncertain": true
+    }
+  ]
+}
