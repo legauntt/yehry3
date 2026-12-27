@@ -3454,21 +3454,27 @@ export default {
     ]
   },
   "distonyc-c91feaed233e913fc7b832ef": {
-    "src": "/assets/artwork/distonyc-c91feaed233e913fc7b832ef-incubating-431615f62505-e1f5609ca8aa49a0-q86.webp",
+    "src": "/assets/artwork/distonyc-c91feaed233e913fc7b832ef-mature-ea4a109908ea-8bc0d33eb4e7622b-q86.webp",
     "alt": "Cover artwork for Ways to Avoid Coming.",
     "theme": "generated",
     "tier": 0,
     "remixed": false,
-    "treatment": "incubating",
+    "treatment": "mature",
     "model": "gpt-image-2",
     "sourceHash": "b4fc23e38d03ed04b6072c715b33cf197ed186ccada1646decc77dc9659da466",
-    "promptHash": "ddeb6a99d0e3c4d1f5a9ab72b7fac2fa9c9db71ed410e789882793396d7fa574",
-    "createdAt": "2026-12-26T00:43:18.053Z",
+    "promptHash": "c9b1979a79cbb602a54248d0023569f8aac55157fd697f7e1969f943fbe1dca2",
+    "createdAt": "2026-12-27T00:47:07.248Z",
     "missingSources": [],
-    "previous": null,
+    "previous": "/assets/artwork/distonyc-c91feaed233e913fc7b832ef-incubating-431615f62505-e1f5609ca8aa49a0-q86.webp",
     "firstSeenAt": "2026-12-26T00:42:44.832Z",
     "interpretation": "automatic-safe-interpretation",
-    "history": []
+    "history": [
+      {
+        "src": "/assets/artwork/distonyc-c91feaed233e913fc7b832ef-incubating-431615f62505-e1f5609ca8aa49a0-q86.webp",
+        "alt": "Cover artwork for Ways to Avoid Coming.",
+        "createdAt": "2026-12-26T00:43:18.053Z"
+      }
+    ]
   },
   "distonyc-a55f8e4101c72ba2a5d43b40": {
     "src": "/assets/artwork/distonyc-a55f8e4101c72ba2a5d43b40-incubating-295604723d63-9af4467e2b5a6ac3-q86.webp",
