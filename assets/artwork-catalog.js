@@ -3548,5 +3548,21 @@ export default {
     "previous": null,
     "firstSeenAt": "2026-12-27T05:39:44.191Z",
     "history": []
+  },
+  "distonyc-8e1f9bc3c08b66fde5b8d6c5": {
+    "src": "/assets/artwork/distonyc-8e1f9bc3c08b66fde5b8d6c5-incubating-7928021dab4f-bb04d44b624b99bc-q86.webp",
+    "alt": "Cover artwork for The Night the Signs Went Out.",
+    "theme": "generated",
+    "tier": 0,
+    "remixed": false,
+    "treatment": "incubating",
+    "model": "gpt-image-2",
+    "sourceHash": "3ac70ec78b9aa074e49db68bbfe95207e459f55c92075dbc0dcef9892ea4b0e9",
+    "promptHash": "c4316d69340c7a8ef691fca22e6785dcbb7479201654b3a9c9e742605852c5ac",
+    "createdAt": "2026-12-27T05:46:01.820Z",
+    "missingSources": [],
+    "previous": null,
+    "firstSeenAt": "2026-12-27T05:45:44.657Z",
+    "history": []
   }
 };
