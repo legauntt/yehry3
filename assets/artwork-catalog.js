@@ -3564,5 +3564,21 @@ export default {
     "previous": null,
     "firstSeenAt": "2026-12-27T05:45:44.657Z",
     "history": []
+  },
+  "distonyc-7917cb70e5cbd2b7ae97c129": {
+    "src": "/assets/artwork/distonyc-7917cb70e5cbd2b7ae97c129-incubating-f9b7489f5b74-16dc002353abb7cb-q86.webp",
+    "alt": "Cover artwork for The Pigeon Took My Bow.",
+    "theme": "generated",
+    "tier": 0,
+    "remixed": false,
+    "treatment": "incubating",
+    "model": "gpt-image-2",
+    "sourceHash": "c57e12bd53e2cbce2b9f5e7b6951daaf172528e1cfe5d367b9eefb4ef8e86f23",
+    "promptHash": "f43a324103364548b8e0f20deae1082df79a1ea796155222cee6110f50a03da4",
+    "createdAt": "2026-12-27T05:55:05.486Z",
+    "missingSources": [],
+    "previous": null,
+    "firstSeenAt": "2026-12-27T05:54:45.233Z",
+    "history": []
   }
 };
