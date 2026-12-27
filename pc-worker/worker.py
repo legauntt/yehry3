@@ -119,7 +119,10 @@ def run_once(config, api, verify_existing=None):
         if error.status != 410: raise
         claim = new_claim(journal); prompt = api.call('/claim', {**claim, 'capabilities': capabilities})['prompt']
     if not prompt:
-        journal.unlink(); save(health, {'at': utc(), 'status': 'idle'}); return
+        journal.unlink(); save(health, {'at': utc(), 'status': 'idle'})
+        from remix_health import check_due
+        check_due(config, api)
+        return
     claim['promptId'] = prompt['id']; save(journal, claim)
     directory = inside(state / 'jobs' / prompt['id'], state / 'jobs'); directory.mkdir(parents=True, exist_ok=True)
     save(directory / 'prompt.json', prompt)
@@ -287,8 +290,6 @@ def main():
             api = API(config['api'], config['worker_id'], token)
             announce(api, state='starting', stage='Checking for requests')
             run_once(config, api, args.verify_existing)
-            from remix_health import check_due
-            check_due(config, api)
             announce(api, state / 'health.json')
         except Exception as error:
             save(state / 'health.json', {'at': utc(), 'status': 'needs_attention', 'error': str(error)[:1000]})

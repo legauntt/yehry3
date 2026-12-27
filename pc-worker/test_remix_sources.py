@@ -1,7 +1,8 @@
-import tempfile, unittest
+import io, tempfile, unittest
 from pathlib import Path
-from unittest.mock import patch
-from common import load, save, sha
+from unittest.mock import Mock, patch
+from common import APIError, load, save, sha
+from remix_health import CHECK_SECONDS, RETRY_SECONDS, check_due, check_library
 from remix_sources import prepare, resolve, material, register, descriptor, archive_vocals
 from source_material import source_material
 from worker import basis_files, run_once
@@ -52,13 +53,12 @@ class RemixSources(unittest.TestCase):
         self.assertEqual(sha(Path(material(self.config, basis)['vocal_reference_path'])), sha(archived))
 
     def test_health_reports_missing_material_and_can_restore_readiness(self):
-        from remix_health import check_library, check_due
         source = prepare(self.config, self.prompt); basis = resolve(self.config, source)
         calls = []
         class API:
             def call(self, path, body=None):
                 calls.append((path, body))
-                return {'sources': [source]} if path == '/remix-sources' else {}
+                return {'liveOnly': True, 'sources': [source]} if path == '/remix-sources' else {}
         api = API()
         self.assertEqual(check_library(self.config, api)['counts']['ready'], 1)
         vocals = Path(basis['path']).parent / 'vocals.wav'; original = vocals.read_bytes()
@@ -79,6 +79,69 @@ class RemixSources(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, 'no verified'): resolve(self.config, {**source, 'songId': 'other-same-title'})
         for change in ({'songId': '../escape'}, {'url': 'https://127.0.0.1/private'}, {'bytes': 64000001}, {'duration': float('nan')}):
             with self.assertRaises(ValueError): descriptor({**source, **change})
+
+    def test_legacy_inventory_uses_public_archive_and_resumes_restored_sources(self):
+        source = prepare(self.config, self.prompt)
+        api = Mock(base='https://example.test/yehry3')
+        api.call.side_effect = [{'sources': [source]}, {'sources': [source]}, {}]
+        with patch('remix_health.urllib.request.urlopen', side_effect=[
+                io.BytesIO(b'{"archived":["distonyc-source"]}'), io.BytesIO(b'{"archived":[]}')]) as catalog:
+            self.assertEqual(check_library(self.config, api)['sources'], [])
+            catalog.assert_called_once_with(api.base + '/catalog', timeout=10)
+            api.call.assert_called_once_with('/remix-sources')
+            self.assertEqual(check_library(self.config, api)['counts']['ready'], 1)
+
+    def test_only_a_disappearing_song_skips_the_short_retry(self):
+        source = prepare(self.config, self.prompt)
+        self.config['catalog_remix_health'] = True
+        schedule = self.root / 'state/remix-source-health-schedule.json'
+        journal = self.root / 'state/remix-source-health.json'
+        for status, message, result, delay in [
+                (404, 'Published song not found.', 'skipped', CHECK_SECONDS),
+                (404, 'Unknown route', 'error', RETRY_SECONDS),
+                (409, 'Recording changed', 'error', RETRY_SECONDS),
+                (503, 'Published song not found.', 'error', RETRY_SECONDS)]:
+            with self.subTest(status=status, message=message):
+                schedule.unlink(missing_ok=True)
+                api = Mock()
+                api.call.side_effect = [{'liveOnly': True, 'sources': [source]}, APIError(status, message)]
+                check_due(self.config, api, now=100)
+                self.assertEqual(load(journal)['counts'][result], 1)
+                self.assertEqual(load(schedule)['next_check'], 100 + delay)
+
+    def test_idle_polls_resume_without_rechecking_and_drop_removed_recordings(self):
+        from remix_health import SLICE_SECONDS
+        source = prepare(self.config, self.prompt)
+        sources = [dict(source, songId=name) for name in ('first', 'second', 'third', 'fourth')]
+        self.config['catalog_remix_health'] = True
+        api = Mock()
+        api.call.side_effect = [{'liveOnly': True, 'sources': sources}, {}, {},
+                                {'liveOnly': True, 'sources': [sources[3], sources[0]]}, {}]
+        journal = self.root / 'state/remix-source-health.json'
+        schedule = self.root / 'state/remix-source-health-schedule.json'
+        with patch('remix_health.archive_vocals'), patch('remix_health.resolve'), \
+                patch('remix_health.time') as clock:
+            clock.monotonic.side_effect = [0, 1, 2, SLICE_SECONDS, 120, 121]
+            check_due(self.config, api, now=100)
+            self.assertFalse(load(journal)['complete'])
+            self.assertEqual(load(schedule)['next_check'], 100)
+            check_due(self.config, api, now=220)
+        self.assertEqual([c.args[0] for c in api.call.call_args_list],
+                         ['/remix-sources', '/songs/first/remix-source', '/songs/second/remix-source',
+                          '/remix-sources', '/songs/fourth/remix-source'])
+        self.assertTrue(load(journal)['complete'])
+        self.assertEqual([r['song_id'] for r in load(journal)['sources']], ['first', 'fourth'])
+        self.assertEqual(load(schedule)['next_check'], 220 + CHECK_SECONDS)
+
+    def test_only_empty_claims_run_scheduled_maintenance(self):
+        api = Mock()
+        api.call.return_value = {'prompt': {'id': 'canceled', 'status': 'canceled'}}
+        with patch('remix_health.check_due') as maintenance:
+            run_once(self.config, api)
+            maintenance.assert_not_called()
+            api.call.return_value = {'prompt': None}
+            run_once(self.config, api)
+            maintenance.assert_called_once_with(self.config, api)
 
     def test_changed_manifest_and_lyrics_cannot_modify_started_material(self):
         source = prepare(self.config, self.prompt); basis = resolve(self.config, source)

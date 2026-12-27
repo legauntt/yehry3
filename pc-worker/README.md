@@ -233,13 +233,16 @@ For existing retained publications, load the worker token using the normal DPAPI
 `--prepare-only` verifies and retains local sources without changing server metadata. The command
 never mutates queue state; per-song results live in `state/remix-source-registration.json`.
 
-After installing the matching API and runtime, enable `catalog_remix_health: true`. At the end of
-normal worker runs, a journaled check runs at most every six hours, archives any legacy vocal
-references, verifies registered sources, and reports readiness. Missing or corrupt material becomes
-unavailable; successful later verification restores it. Server readiness expires after 48 hours without
-a successful check. Network failures retain diagnostics and retry after 15 minutes without blocking
-normal production or changing queued jobs. Run `sync_remix_sources.py --config <installed-config>
---check-library` for an immediate targeted library check; evidence is `state/remix-source-health.json`.
+With `catalog_remix_health: true`, only an empty claim starts scheduled maintenance.
+The worker checks live recordings, archives legacy vocal references and reports readiness.
+It stops starting new recordings after 40 seconds and resumes on the next idle poll.
+`state/remix-source-health.json` records progress and marks the last batch with `complete: true`.
+Archived songs leave the inventory and rejoin when restored. Older servers use the public
+catalog's archive list. A song removed during a check is marked skipped.
+
+A clean pass schedules the next check in six hours. Network and API errors retry after 15 minutes.
+Missing or corrupt material stays unavailable until reverified. Readiness expires after 48 hours.
+For an immediate full check, run `sync_remix_sources.py --config <installed-config> --check-library`.
 
 Published catalog remixes include `remixOf` derived from the frozen source recording. The API
 registration step backfills this link from an existing published request, and the worker retains it
