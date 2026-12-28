@@ -3590,19 +3590,25 @@ export default {
     ]
   },
   "distonyc-7917cb70e5cbd2b7ae97c129": {
-    "src": "/assets/artwork/distonyc-7917cb70e5cbd2b7ae97c129-incubating-f9b7489f5b74-16dc002353abb7cb-q86.webp",
+    "src": "/assets/artwork/distonyc-7917cb70e5cbd2b7ae97c129-mature-1cff36c9984f-e8492fbb38c41a4a-q86.webp",
     "alt": "Cover artwork for The Pigeon Took My Bow.",
     "theme": "generated",
     "tier": 0,
     "remixed": false,
-    "treatment": "incubating",
+    "treatment": "mature",
     "model": "gpt-image-2",
     "sourceHash": "c57e12bd53e2cbce2b9f5e7b6951daaf172528e1cfe5d367b9eefb4ef8e86f23",
-    "promptHash": "f43a324103364548b8e0f20deae1082df79a1ea796155222cee6110f50a03da4",
-    "createdAt": "2026-12-27T05:55:05.486Z",
+    "promptHash": "3007973b9dc8a6ab193f6565b37d42a051082243755a348d47f7c06c5e876eb5",
+    "createdAt": "2026-12-28T05:58:27.927Z",
     "missingSources": [],
-    "previous": null,
+    "previous": "/assets/artwork/distonyc-7917cb70e5cbd2b7ae97c129-incubating-f9b7489f5b74-16dc002353abb7cb-q86.webp",
     "firstSeenAt": "2026-12-27T05:54:45.233Z",
-    "history": []
+    "history": [
+      {
+        "src": "/assets/artwork/distonyc-7917cb70e5cbd2b7ae97c129-incubating-f9b7489f5b74-16dc002353abb7cb-q86.webp",
+        "alt": "Cover artwork for The Pigeon Took My Bow.",
+        "createdAt": "2026-12-27T05:55:05.486Z"
+      }
+    ]
   }
 };
