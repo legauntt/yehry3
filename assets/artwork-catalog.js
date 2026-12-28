@@ -3568,20 +3568,26 @@ export default {
     ]
   },
   "distonyc-8e1f9bc3c08b66fde5b8d6c5": {
-    "src": "/assets/artwork/distonyc-8e1f9bc3c08b66fde5b8d6c5-incubating-7928021dab4f-bb04d44b624b99bc-q86.webp",
+    "src": "/assets/artwork/distonyc-8e1f9bc3c08b66fde5b8d6c5-mature-56e3710b6cf7-90e23cdaad64686f-q86.webp",
     "alt": "Cover artwork for The Night the Signs Went Out.",
     "theme": "generated",
     "tier": 0,
     "remixed": false,
-    "treatment": "incubating",
+    "treatment": "mature",
     "model": "gpt-image-2",
     "sourceHash": "3ac70ec78b9aa074e49db68bbfe95207e459f55c92075dbc0dcef9892ea4b0e9",
-    "promptHash": "c4316d69340c7a8ef691fca22e6785dcbb7479201654b3a9c9e742605852c5ac",
-    "createdAt": "2026-12-27T05:46:01.820Z",
+    "promptHash": "fa5dba4cddf847b4b181985d1097cc4f01e8e50fa44df003b49ceb6866322198",
+    "createdAt": "2026-12-28T05:46:26.289Z",
     "missingSources": [],
-    "previous": null,
+    "previous": "/assets/artwork/distonyc-8e1f9bc3c08b66fde5b8d6c5-incubating-7928021dab4f-bb04d44b624b99bc-q86.webp",
     "firstSeenAt": "2026-12-27T05:45:44.657Z",
-    "history": []
+    "history": [
+      {
+        "src": "/assets/artwork/distonyc-8e1f9bc3c08b66fde5b8d6c5-incubating-7928021dab4f-bb04d44b624b99bc-q86.webp",
+        "alt": "Cover artwork for The Night the Signs Went Out.",
+        "createdAt": "2026-12-27T05:46:01.820Z"
+      }
+    ]
   },
   "distonyc-7917cb70e5cbd2b7ae97c129": {
     "src": "/assets/artwork/distonyc-7917cb70e5cbd2b7ae97c129-incubating-f9b7489f5b74-16dc002353abb7cb-q86.webp",
