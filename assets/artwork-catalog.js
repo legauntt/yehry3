@@ -3546,20 +3546,26 @@ export default {
     ]
   },
   "distonyc-6aec4b799629e128ff935ac0": {
-    "src": "/assets/artwork/distonyc-6aec4b799629e128ff935ac0-incubating-fb952974156d-f5bad98d3c9aed77-q86.webp",
+    "src": "/assets/artwork/distonyc-6aec4b799629e128ff935ac0-mature-dee8dd2cd384-23bc6a64563c6678-q86.webp",
     "alt": "Cover artwork for The Weather Guy.",
     "theme": "generated",
     "tier": 0,
     "remixed": false,
-    "treatment": "incubating",
+    "treatment": "mature",
     "model": "gpt-image-2",
     "sourceHash": "9448973991bf264ec09b9d3cbbd18d725bd304c361b81ba76f25c974afcf937f",
-    "promptHash": "0275d09fc454a141bab1883c4a38417637bd70a89e27b8dc3cfc64531939e47c",
-    "createdAt": "2026-12-27T05:40:04.971Z",
+    "promptHash": "421770d810056561af1e44b92f7157e1f13f918e3a84920375c278a0c36b62b0",
+    "createdAt": "2026-12-28T05:40:31.335Z",
     "missingSources": [],
-    "previous": null,
+    "previous": "/assets/artwork/distonyc-6aec4b799629e128ff935ac0-incubating-fb952974156d-f5bad98d3c9aed77-q86.webp",
     "firstSeenAt": "2026-12-27T05:39:44.191Z",
-    "history": []
+    "history": [
+      {
+        "src": "/assets/artwork/distonyc-6aec4b799629e128ff935ac0-incubating-fb952974156d-f5bad98d3c9aed77-q86.webp",
+        "alt": "Cover artwork for The Weather Guy.",
+        "createdAt": "2026-12-27T05:40:04.971Z"
+      }
+    ]
   },
   "distonyc-8e1f9bc3c08b66fde5b8d6c5": {
     "src": "/assets/artwork/distonyc-8e1f9bc3c08b66fde5b8d6c5-incubating-7928021dab4f-bb04d44b624b99bc-q86.webp",
