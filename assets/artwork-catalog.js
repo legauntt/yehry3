@@ -3500,38 +3500,50 @@ export default {
     ]
   },
   "distonyc-7f5a21bdae1841d97066ac68": {
-    "src": "/assets/artwork/distonyc-7f5a21bdae1841d97066ac68-incubating-41b199205ada-993a4c404b730058-q86.webp",
+    "src": "/assets/artwork/distonyc-7f5a21bdae1841d97066ac68-mature-dfe8d0256e6f-3b6ae259793025f4-q86.webp",
     "alt": "Cover artwork for Ways to Avoid Coming.",
     "theme": "generated",
     "tier": 0,
     "remixed": false,
-    "treatment": "incubating",
+    "treatment": "mature",
     "model": "gpt-image-2",
     "sourceHash": "65d497db520e3f326546a1095186961f7c3e6830752699f3876afaefe55f8a7b",
-    "promptHash": "ddeb6a99d0e3c4d1f5a9ab72b7fac2fa9c9db71ed410e789882793396d7fa574",
-    "createdAt": "2026-12-27T01:58:22.526Z",
+    "promptHash": "c9b1979a79cbb602a54248d0023569f8aac55157fd697f7e1969f943fbe1dca2",
+    "createdAt": "2026-12-28T04:08:03.510Z",
     "missingSources": [],
-    "previous": null,
+    "previous": "/assets/artwork/distonyc-7f5a21bdae1841d97066ac68-incubating-41b199205ada-993a4c404b730058-q86.webp",
     "firstSeenAt": "2026-12-27T01:57:46.821Z",
     "interpretation": "automatic-safe-interpretation",
-    "history": []
+    "history": [
+      {
+        "src": "/assets/artwork/distonyc-7f5a21bdae1841d97066ac68-incubating-41b199205ada-993a4c404b730058-q86.webp",
+        "alt": "Cover artwork for Ways to Avoid Coming.",
+        "createdAt": "2026-12-27T01:58:22.526Z"
+      }
+    ]
   },
   "distonyc-579f45bec707a9e0d28bc02d": {
-    "src": "/assets/artwork/distonyc-579f45bec707a9e0d28bc02d-incubating-51dc0bdf0e3f-f90ef42892d29902-q86.webp",
+    "src": "/assets/artwork/distonyc-579f45bec707a9e0d28bc02d-mature-60721beee63f-15bcd62b1b3cdce5-q86.webp",
     "alt": "Cover artwork for Ways of Not Coming.",
     "theme": "generated",
     "tier": 0,
     "remixed": false,
-    "treatment": "incubating",
+    "treatment": "mature",
     "model": "gpt-image-2",
     "sourceHash": "52c76f9141e441023c07406fcb2e0a57dc4327620d8ce6df4c94c046006e942d",
-    "promptHash": "bdb5c44038eb16a7473afd58e51d224afa0284139018c546fd2c51d10265b895",
-    "createdAt": "2026-12-27T02:13:22.567Z",
+    "promptHash": "15a1fa61fd9da7aff72c36ed6f354e471ee491ab74034086b0fc41054f84cad7",
+    "createdAt": "2026-12-28T04:08:09.536Z",
     "missingSources": [],
-    "previous": null,
+    "previous": "/assets/artwork/distonyc-579f45bec707a9e0d28bc02d-incubating-51dc0bdf0e3f-f90ef42892d29902-q86.webp",
     "firstSeenAt": "2026-12-27T02:12:48.892Z",
     "interpretation": "automatic-safe-interpretation",
-    "history": []
+    "history": [
+      {
+        "src": "/assets/artwork/distonyc-579f45bec707a9e0d28bc02d-incubating-51dc0bdf0e3f-f90ef42892d29902-q86.webp",
+        "alt": "Cover artwork for Ways of Not Coming.",
+        "createdAt": "2026-12-27T02:13:22.567Z"
+      }
+    ]
   },
   "distonyc-6aec4b799629e128ff935ac0": {
     "src": "/assets/artwork/distonyc-6aec4b799629e128ff935ac0-incubating-fb952974156d-f5bad98d3c9aed77-q86.webp",
