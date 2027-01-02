@@ -3626,5 +3626,21 @@ export default {
     "previous": null,
     "firstSeenAt": "2027-01-02T05:21:46.552Z",
     "history": []
+  },
+  "distonyc-f8499822ed78f40ee87a7205": {
+    "src": "/assets/artwork/distonyc-f8499822ed78f40ee87a7205-incubating-e46cc9701c3d-7f87cf12bca109db-q86.webp",
+    "alt": "Cover artwork for The Water Didn't Help.",
+    "theme": "generated",
+    "tier": 0,
+    "remixed": false,
+    "treatment": "incubating",
+    "model": "gpt-image-2",
+    "sourceHash": "2b8d1d4efbd07872be93cb517f182be2cd1deeee354fc9d268d2482f29d015fc",
+    "promptHash": "df2d9e0bfe4a269a114b1076c0aeea573a67764edc9bae9f6d6f9dee4cdea3cc",
+    "createdAt": "2027-01-02T05:31:06.623Z",
+    "missingSources": [],
+    "previous": null,
+    "firstSeenAt": "2027-01-02T05:30:45.822Z",
+    "history": []
   }
 };
