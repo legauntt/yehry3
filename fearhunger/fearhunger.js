@@ -142,11 +142,12 @@ function update(songs) {
     let model = card.querySelector(".voice-model-badge");
     if (!model) {
       model = document.createElement("span");
-      model.className = "voice-model-badge";
       card.querySelector(".duration").before(model);
     }
-    const modelId = (/^v\d+$/i.test(song.voiceModel || "") ? song.voiceModel : "v6").toUpperCase();
-    model.className = `voice-model-badge${/^V[789]$/.test(modelId) ? " " + modelId.toLowerCase() : ""}`;
+    const modelId = (/^(?:v\d+|v9\.1)$/i.test(song.voiceModel || "") ? song.voiceModel : "v6").toUpperCase();
+    model.className = "voice-model-badge";
+    if (/^V[789]$/.test(modelId)) model.classList.add(modelId.toLowerCase());
+    if (modelId === "V9.1") model.classList.add("v9-1");
     model.textContent = modelId;
     card.querySelector(".music-backend-badge")?.remove();
     card.querySelector(".remix-badge")?.remove();

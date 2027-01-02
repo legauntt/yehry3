@@ -208,6 +208,19 @@ h3 {
   color: #ffd68c;
   box-shadow: 0 0 10px rgb(212 154 66 / 20%);
 }
+.voice-model-badge.v9-1 {
+  align-items: center;
+  gap: 3px;
+  background: #701c40;
+  border-color: #ff83a5;
+  color: #fff1f4;
+}
+.voice-model-badge.v9-1::before {
+  content: "";
+  width: 1.7em;
+  height: 1.7em;
+  background: url("/assets/voice-icons/v9.1.svg") center / contain no-repeat;
+}
 .track-description {
   color: var(--muted);
   font-size: 15px;

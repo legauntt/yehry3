@@ -72,6 +72,7 @@ test('queue, original prompts and lyric sheets identify paid music without calli
   await page.locator('.original-prompt').screenshot({ path: 'artifacts/music-provenance/prompt-mobile.png' });
   await page.goto(`/lyrics/?song=${paid.id}`);
   await expect(badge(page.locator('.lyrics-sheet'))).toHaveText('EMP');
+  await page.getByRole('button', { name: 'More song options' }).click();
   await expect(page.getByRole('link', { name: 'Original prompt', exact: false })).toHaveAttribute('href', `/original-prompt/?song=${paid.id}`);
   await page.route(`**/yehry3/songs/${paid.id}`, route => route.abort());
   await page.reload();
@@ -79,8 +80,9 @@ test('queue, original prompts and lyric sheets identify paid music without calli
 });
 
 test('Fear and Hunger and mixtape tracks carry the same saved provider', async ({ page }) => {
-  await fixtures(page, [paid]);
+  await fixtures(page, [paid, { ...local, voiceModel: 'v9.1' }]);
   await page.goto('/fearhunger/');
+  await expect(page.locator('[data-song-id="local-fixture"] .voice-model-badge.v9-1')).toHaveText('V9.1');
   const card = page.locator(`[data-song-id="${paid.id}"]`);
   await expect(badge(card)).toHaveText('EMP');
   await expect(card.locator('.voice-model-badge')).toHaveText('V7');

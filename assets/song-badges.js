@@ -13,7 +13,7 @@ export function voiceModelBadge(item) {
     ? item
     : item?.voiceModel ?? item?.originalPrompt?.voiceModel ?? item?.details?.voiceModel;
   const version = /^(?:v\d+|v9\.1|vdb)$/i.test(value || "") ? value.toLowerCase() : "v6";
-  const variant = version === "v9.1" ? " v9" : /^(?:v[789]|vdb)$/.test(version) ? " " + version : "";
+  const variant = version === "v9.1" ? " v9-1" : /^(?:v[789]|vdb)$/.test(version) ? " " + version : "";
   const epoch = item?.voiceEpoch ?? item?.originalPrompt?.voiceEpoch ?? item?.details?.voiceEpoch;
   const range = item?.voiceEpochRange ?? item?.originalPrompt?.voiceEpochRange ?? item?.details?.voiceEpochRange;
   const displayEpoch = Number.isInteger(epoch) && epoch >= 10 && epoch <= 300 && epoch % 10 === 0 ? epoch : null;
@@ -24,7 +24,7 @@ export function voiceModelBadge(item) {
     ? (range.start + range.end) / 2
     : version === 'v9' ? displayEpoch : null;
   const colorStep = colorEpoch === null ? '' : ` v9-epoch-${Math.min(300, Math.max(50, Math.round(colorEpoch / 50) * 50))}`;
-  const icon = /^(?:v6|v7|v8|vdb)$/.test(version)
+  const icon = /^(?:v6|v7|v8|v9\.1|vdb)$/.test(version)
     ? `<img class="voice-model-icon" src="/assets/voice-icons/${version}.svg" alt="" aria-hidden="true">`
     : '';
   const iconTooltip = icon

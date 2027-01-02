@@ -2793,6 +2793,13 @@ button.lyric-line:hover {
 
 .voice-model-badge.v8 { background: #e0ddff; color: #45377a; }
 .voice-model-badge.vdb { background: #ecdcf5; border-color: #a76bbc; color: #542568; font-weight: 700; }
+.voice-model-badge.v9-1 {
+  background: #ffe0e8;
+  border-color: #ce436b;
+  color: #80153d;
+  font-weight: 700;
+  box-shadow: 0 0 8px rgb(230 62 117 / 28%);
+}
 /* Saved V9 checkpoints move from teal through blue to violet. */
 .voice-model-badge.v9 {
   --v9-hue: 170;

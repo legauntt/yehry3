@@ -9,7 +9,9 @@ test('V9.1 keeps its voice identity without V9 checkpoint text', () => {
   for (const item of ['v9.1', { voiceModel: 'v9.1', voiceEpoch: 300 },
     { details: { voiceModel: 'v9.1' } }, { originalPrompt: { voiceModel: 'v9.1' } }]) {
     const html = voiceModelBadge(item);
-    assert.match(html, />V9\.1<\/span>/);
+    assert.match(html, /class="voice-model-badge v9-1"/);
+    assert.match(html, /aria-label="Tony’s voice: V9\.1"/);
+    assert.match(html, /voice-icons\/v9\.1\.svg" alt="" aria-hidden="true">V9\.1</);
     assert.doesNotMatch(html, /epoch|V6/);
   }
 });

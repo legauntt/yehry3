@@ -59,32 +59,35 @@ const mark = (page) => page.evaluate(() => { window.__stays = "still here"; wind
 const stayed = (page) => page.evaluate(() => window.__stays === "still here" && window.__audio === window.yehry3Player.audio);
 const playing = (page) => page.evaluate(() => { const audio = window.yehry3Player.audio; return !audio.paused && !audio.ended && audio.currentTime > 0.2; });
 
-test("V9 checkpoint colors progress from teal to violet", async ({ page }) => {
+test("V9.1 stands apart from the teal to violet V9 checkpoints in both themes", async ({ page }) => {
   await studio(page);
   await page.goto("/?sort=catalog");
   const badges = [50, 200, 300].map(voiceEpoch => voiceModelBadge({ voiceModel: "v9", voiceEpoch }));
+  badges.push(voiceModelBadge("v9.1"));
   const colors = await page.evaluate(html => {
     const row = document.createElement("div");
     row.innerHTML = html.join(" ");
     document.body.append(row);
     const hues = [...row.children].map(node => getComputedStyle(node).getPropertyValue("--v9-hue").trim());
     const borders = () => [...row.children].map(node => getComputedStyle(node).borderTopColor);
-    const light = borders();
     document.documentElement.setAttribute("data-shared-theme", "");
+    document.documentElement.dataset.theme = "light";
+    const light = borders();
     document.documentElement.dataset.theme = "dark";
     const dark = borders();
     row.remove();
     return { hues, light, dark };
   }, badges);
-  expect(colors.hues).toEqual(["170", "230", "270"]);
-  expect(new Set(colors.light).size).toBe(3);
-  expect(new Set(colors.dark).size).toBe(3);
+  expect(colors.hues).toEqual(["170", "230", "270", ""]);
+  expect(new Set(colors.light).size).toBe(4);
+  expect(new Set(colors.dark).size).toBe(4);
+  expect(colors.dark.at(-1)).not.toEqual(colors.light.at(-1));
 });
 
 test("voice model icons open larger tooltips without growing badges", async ({ page }) => {
   await studio(page);
   await page.goto("/?sort=catalog");
-  const badges = ["v6", "v7", "v8", "vdb"].map(voiceModelBadge);
+  const badges = ["v6", "v7", "v8", "v9.1", "vdb"].map(voiceModelBadge);
   const icons = await page.evaluate(async html => {
     const row = document.createElement("div");
     row.id = "voice-icon-preview";
@@ -93,13 +96,14 @@ test("voice model icons open larger tooltips without growing badges", async ({ p
     document.body.append(row);
     const images = [...row.querySelectorAll(".voice-model-icon")];
     await Promise.all(images.map(image => image.decode()));
+    document.documentElement.dataset.theme = "light";
     const light = images.map(image => ({ width: image.getBoundingClientRect().width, naturalWidth: image.naturalWidth }));
     document.documentElement.setAttribute("data-shared-theme", "");
     document.documentElement.dataset.theme = "dark";
     const dark = images.map(image => image.getBoundingClientRect().width);
     return { light, dark };
   }, badges);
-  expect(icons.light).toHaveLength(4);
+  expect(icons.light).toHaveLength(badges.length);
   expect(icons.light.every(({ width, naturalWidth }) => width >= 12 && naturalWidth === 24)).toBe(true);
   expect(icons.dark.every(width => width >= 12)).toBe(true);
   await page.locator("#voice-icon-preview").screenshot({ path: "artifacts/voice-model-icons.png" });

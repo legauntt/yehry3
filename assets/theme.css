@@ -45,6 +45,11 @@ html[data-shared-theme][data-theme="dark"] .badge { background: #324332; color: 
 html[data-shared-theme][data-theme="dark"] :is(.badge.processing, .badge.needs_review) { background: #493c21; color: #f5cf7e; }
 html[data-shared-theme][data-theme="dark"] :is(.badge.failed, .badge.cancel_requested) { background: #4c3027; color: #ffc3a9; }
 html[data-shared-theme][data-theme="dark"] :is(.voice-model-badge, .music-backend-badge, .pitch-badge, .model-info-badge) { background: var(--light); color: var(--ink); }
+html[data-shared-theme][data-theme="dark"] .voice-model-badge.v9-1 {
+  background: #701c40;
+  border-color: #ff83a5;
+  color: #fff1f4;
+}
 html[data-shared-theme][data-theme="dark"] .voice-model-badge.v9 {
   border-color: hsl(var(--v9-hue) 78% 66%);
   background: linear-gradient(105deg, hsl(var(--v9-hue) 58% 25%) 0%, hsl(var(--v9-hue) 58% 25%) 38%, hsl(var(--v9-hue) 64% 41%) 50%, hsl(var(--v9-hue) 58% 25%) 62%, hsl(var(--v9-hue) 58% 25%) 100%) 100% 0 / 260% 100%;
