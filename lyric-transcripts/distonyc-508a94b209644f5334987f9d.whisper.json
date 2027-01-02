@@ -1,0 +1,367 @@
+{
+  "version": 1,
+  "songId": "distonyc-508a94b209644f5334987f9d",
+  "audioUrl": "https://github.com/legauntt/yehry3/releases/download/distonyc-v1/distonyc-508a94b209644f5334987f9d-84751346edd1.mp3",
+  "audioSha256": "84751346edd10ca83fca9e56dec2a439c9c5aa56123881a2a8e84fdf2e8ad63d",
+  "inputSha256": "6f519f749454a4adc1642e690e8b63e2f59ef3d59db1597739198fa6e24b8215",
+  "input": "converted-tony-vocals",
+  "model": "faster-whisper large-v3-turbo",
+  "review": "machine",
+  "duration": 440.0065625,
+  "segments": [
+    {
+      "start": 10.28,
+      "end": 11.8,
+      "text": "Vielen Dank.",
+      "uncertain": true
+    },
+    {
+      "start": 30.02,
+      "end": 34.8,
+      "text": "September 11th, the bar had a sign saying two drinks minimum, one minute of silence.",
+      "uncertain": true
+    },
+    {
+      "start": 34.82,
+      "end": 37.12,
+      "text": "I asked if the silence was included in the price.",
+      "uncertain": false
+    },
+    {
+      "start": 37.24,
+      "end": 39.54,
+      "text": "Kyle said, for you, Tony, I'd pay for it twice.",
+      "uncertain": true
+    },
+    {
+      "start": 39.56,
+      "end": 42.18,
+      "text": "I had four jokes folded in my shirt pocket.",
+      "uncertain": false
+    },
+    {
+      "start": 42.4,
+      "end": 44.76,
+      "text": "The first one was about the office email.",
+      "uncertain": false
+    },
+    {
+      "start": 44.76,
+      "end": 47.16,
+      "text": "It said we would always remember together.",
+      "uncertain": false
+    },
+    {
+      "start": 47.62,
+      "end": 49.42,
+      "text": "Then asked us to stop hitting reply.",
+      "uncertain": false
+    },
+    {
+      "start": 49.68,
+      "end": 52.3,
+      "text": "Oh, the woman at the end of the bar got it first.",
+      "uncertain": false
+    },
+    {
+      "start": 52.38,
+      "end": 54.84,
+      "text": "I heard her ice hit the bottom of the glass.",
+      "uncertain": false
+    },
+    {
+      "start": 55.0,
+      "end": 59.88,
+      "text": "I took a breath to get on with my set and laughed at the ice, forgot what came next.",
+      "uncertain": false
+    },
+    {
+      "start": 87.14,
+      "end": 89.56,
+      "text": "Das war's für heute.",
+      "uncertain": true
+    },
+    {
+      "start": 118.48,
+      "end": 119.88,
+      "text": "Untertitelung des ZDF für funk, 2017",
+      "uncertain": true
+    },
+    {
+      "start": 146.94,
+      "end": 147.02,
+      "text": "Untertitelung des ZDF, 2020",
+      "uncertain": false
+    },
+    {
+      "start": 150.0,
+      "end": 152.2,
+      "text": "Das war's.",
+      "uncertain": true
+    },
+    {
+      "start": 180.0,
+      "end": 184.42,
+      "text": "A woman said she used to answer phones in an office where the windows face downtown.",
+      "uncertain": true
+    },
+    {
+      "start": 185.0,
+      "end": 190.04,
+      "text": "She kept a message that her sister left her, that her sister left her,",
+      "uncertain": false
+    },
+    {
+      "start": 191.52,
+      "end": 194.82,
+      "text": "saying pick up milk if you're still coming around.",
+      "uncertain": false
+    },
+    {
+      "start": 196.14,
+      "end": 199.62,
+      "text": "She said for years that was how she'd hear her voice,",
+      "uncertain": false
+    },
+    {
+      "start": 199.62,
+      "end": 202.68,
+      "text": "then her son recorded over it when he was four.",
+      "uncertain": false
+    },
+    {
+      "start": 204.24,
+      "end": 207.02,
+      "text": "Now there's 20 seconds of him saying but,",
+      "uncertain": true
+    },
+    {
+      "start": 207.02,
+      "end": 209.74,
+      "text": "And her sister saying milk right before",
+      "uncertain": true
+    },
+    {
+      "start": 211.8,
+      "end": 214.48,
+      "text": "She said it straight and watched me come apart",
+      "uncertain": true
+    },
+    {
+      "start": 216.68,
+      "end": 220.04,
+      "text": "Then she stood up laughing and pushed in her chair",
+      "uncertain": false
+    },
+    {
+      "start": 221.48,
+      "end": 224.56,
+      "text": "She said I've told that story to a hundred people",
+      "uncertain": false
+    },
+    {
+      "start": 226.66,
+      "end": 230.04,
+      "text": "You're the first one who ever laughed right there",
+      "uncertain": false
+    },
+    {
+      "start": 241.5,
+      "end": 252.1,
+      "text": "So I asked her what her sister's name was, she said Ellen, she took her coffee black, she",
+      "uncertain": true
+    },
+    {
+      "start": 252.1,
+      "end": 261.76,
+      "text": "steal the crossword from the Sunday paper and fill in what she knew, and put it back, I",
+      "uncertain": true
+    },
+    {
+      "start": 261.76,
+      "end": 264.58,
+      "text": "I said my mother used to do that too",
+      "uncertain": true
+    },
+    {
+      "start": 264.58,
+      "end": 267.0,
+      "text": "She'd do it all in pen and get it wrong",
+      "uncertain": false
+    },
+    {
+      "start": 269.0,
+      "end": 272.3,
+      "text": "I meant to ask her something else about Ellen",
+      "uncertain": false
+    },
+    {
+      "start": 272.3,
+      "end": 275.08,
+      "text": "She said Tony you can finish your song",
+      "uncertain": false
+    },
+    {
+      "start": 283.56,
+      "end": 286.9,
+      "text": "I reached for the last card and read the back",
+      "uncertain": false
+    },
+    {
+      "start": 286.9,
+      "end": 290.08,
+      "text": "I put my grocery list there by mistake",
+      "uncertain": false
+    },
+    {
+      "start": 296.9,
+      "end": 299.7,
+      "text": "Das war's.",
+      "uncertain": true
+    },
+    {
+      "start": 321.06,
+      "end": 324.94,
+      "text": "You said, save that one for a room that can breathe",
+      "uncertain": true
+    },
+    {
+      "start": 326.36,
+      "end": 330.0,
+      "text": "She said, I'll be here next year if you are",
+      "uncertain": true
+    },
+    {
+      "start": 330.96,
+      "end": 334.92,
+      "text": "I said, if he puts me on after the doll",
+      "uncertain": true
+    },
+    {
+      "start": 346.18,
+      "end": 347.9,
+      "text": "Give me a second",
+      "uncertain": false
+    },
+    {
+      "start": 347.9,
+      "end": 350.44,
+      "text": "I got one more",
+      "uncertain": true
+    },
+    {
+      "start": 350.44,
+      "end": 355.1,
+      "text": "Cal's out laughing by the kitchen door",
+      "uncertain": false
+    },
+    {
+      "start": 356.24,
+      "end": 358.24,
+      "text": "I get my breath back",
+      "uncertain": false
+    },
+    {
+      "start": 358.24,
+      "end": 360.42,
+      "text": "I lift up my head",
+      "uncertain": false
+    },
+    {
+      "start": 360.42,
+      "end": 364.94,
+      "text": "She laughs before I get the first word said",
+      "uncertain": false
+    },
+    {
+      "start": 365.84,
+      "end": 367.86,
+      "text": "Give me a second",
+      "uncertain": false
+    },
+    {
+      "start": 367.86,
+      "end": 370.42,
+      "text": "I got one more",
+      "uncertain": false
+    },
+    {
+      "start": 370.42,
+      "end": 374.86,
+      "text": "Leave the red clock right where it was before",
+      "uncertain": false
+    },
+    {
+      "start": 375.94,
+      "end": 379.66,
+      "text": "I fold up my cards and I set him down",
+      "uncertain": true
+    },
+    {
+      "start": 379.66,
+      "end": 382.72,
+      "text": "She takes the mic and tells it to the room",
+      "uncertain": true
+    },
+    {
+      "start": 385.96,
+      "end": 390.26,
+      "text": "She does her sister first, that ordinary voice",
+      "uncertain": false
+    },
+    {
+      "start": 391.08,
+      "end": 394.9,
+      "text": "Like she's calling from the checkout line",
+      "uncertain": false
+    },
+    {
+      "start": 396.6,
+      "end": 399.56,
+      "text": "Then she does her kid and waits a beat",
+      "uncertain": false
+    },
+    {
+      "start": 400.58,
+      "end": 404.74,
+      "text": "This time everybody gets the timing right",
+      "uncertain": true
+    },
+    {
+      "start": 405.98,
+      "end": 409.78,
+      "text": "Cal turns the lights up after closing time",
+      "uncertain": true
+    },
+    {
+      "start": 410.96,
+      "end": 414.98,
+      "text": "I hold the door while she puts on her coat",
+      "uncertain": false
+    },
+    {
+      "start": 415.86,
+      "end": 419.68,
+      "text": "She says if you're stopping at the store right now",
+      "uncertain": false
+    },
+    {
+      "start": 419.68,
+      "end": 422.38,
+      "text": "You know what Ellen would have told you to get",
+      "uncertain": false
+    },
+    {
+      "start": 423.46,
+      "end": 427.64,
+      "text": "I bought the milk and laughed all the way home",
+      "uncertain": false
+    },
+    {
+      "start": 427.64,
+      "end": 430.94,
+      "text": "Bis zum nächsten Mal.",
+      "uncertain": true
+    }
+  ]
+}
