@@ -1,0 +1,133 @@
+{
+  "version": 1,
+  "songId": "distonyc-dfcf37f6236900f9202f52f9",
+  "audioUrl": "https://github.com/legauntt/yehry3/releases/download/distonyc-v1/distonyc-dfcf37f6236900f9202f52f9-64bb0d97e12f.mp3",
+  "audioSha256": "64bb0d97e12f2358bd895db98a86ee260c06602d548dc8ecda82a4e40f034859",
+  "inputSha256": "ad0ed4098617bf89f4ba6caaf707ee3cbbba1b9e064c1e8702bf613ea7852bb5",
+  "input": "converted-tony-vocals",
+  "model": "faster-whisper large-v3-turbo",
+  "review": "machine",
+  "duration": 240.0391875,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 13.08,
+      "text": "Thank you.",
+      "uncertain": true
+    },
+    {
+      "start": 38.22,
+      "end": 38.8,
+      "text": "We'll be right back.",
+      "uncertain": true
+    },
+    {
+      "start": 60.48,
+      "end": 62.78,
+      "text": "This is what you're talking about.",
+      "uncertain": true
+    },
+    {
+      "start": 63.04,
+      "end": 64.52,
+      "text": "This is what I'm talking about.",
+      "uncertain": true
+    },
+    {
+      "start": 65.32,
+      "end": 68.54,
+      "text": "This is what I'm talking about.",
+      "uncertain": true
+    },
+    {
+      "start": 71.7,
+      "end": 78.28,
+      "text": "This is what I'm talking about.",
+      "uncertain": true
+    },
+    {
+      "start": 78.48,
+      "end": 80.06,
+      "text": "This is what I'm talking about.",
+      "uncertain": true
+    },
+    {
+      "start": 82.72,
+      "end": 84.56,
+      "text": "This is what I'm talking about.",
+      "uncertain": false
+    },
+    {
+      "start": 84.58,
+      "end": 86.5,
+      "text": "This is what I'm talking about.",
+      "uncertain": false
+    },
+    {
+      "start": 87.94,
+      "end": 88.34,
+      "text": "This is what I'm talking about.",
+      "uncertain": false
+    },
+    {
+      "start": 88.64,
+      "end": 89.08,
+      "text": "This is what I'm talking about.",
+      "uncertain": false
+    },
+    {
+      "start": 89.08,
+      "end": 89.14,
+      "text": "This is what I'm talking about.",
+      "uncertain": false
+    },
+    {
+      "start": 89.14,
+      "end": 89.18,
+      "text": "This is what I'm talking about.",
+      "uncertain": false
+    },
+    {
+      "start": 89.28,
+      "end": 89.52,
+      "text": "This is what I'm talking about.",
+      "uncertain": false
+    },
+    {
+      "start": 89.52,
+      "end": 98.12,
+      "text": "Thank you.",
+      "uncertain": true
+    },
+    {
+      "start": 123.3,
+      "end": 124.56,
+      "text": "Thank you.",
+      "uncertain": true
+    },
+    {
+      "start": 152.12,
+      "end": 179.5,
+      "text": "It's, it's, it's, it's, it's, it's, it's, it's, it's, it's.",
+      "uncertain": false
+    },
+    {
+      "start": 179.52,
+      "end": 184.66,
+      "text": "Thank you.",
+      "uncertain": true
+    },
+    {
+      "start": 213.3,
+      "end": 214.28,
+      "text": "Thank you.",
+      "uncertain": true
+    },
+    {
+      "start": 239.52,
+      "end": 239.78,
+      "text": "You",
+      "uncertain": true
+    }
+  ]
+}
