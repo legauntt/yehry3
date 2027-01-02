@@ -1,0 +1,235 @@
+{
+  "version": 1,
+  "songId": "distonyc-6f368ba8b2716af7aa7e87fa",
+  "audioUrl": "https://github.com/legauntt/yehry3/releases/download/distonyc-v1/distonyc-6f368ba8b2716af7aa7e87fa-cf0d0ea2821a.mp3",
+  "audioSha256": "cf0d0ea2821a31402b5a9f3b679f80fa01534b1f51c9c39970a8105369242cea",
+  "inputSha256": "e6813233c3f292d8395791f7ef9533cea4d5778980a1ff24d8a4133fb231cab2",
+  "input": "converted-tony-vocals",
+  "model": "faster-whisper large-v3-turbo",
+  "review": "machine",
+  "duration": 220.029375,
+  "segments": [
+    {
+      "start": 9.18,
+      "end": 12.44,
+      "text": "I'm Tony Seaborn at Beth Israel",
+      "uncertain": false
+    },
+    {
+      "start": 14.06,
+      "end": 17.96,
+      "text": "I know which diner keeps the good hot sauce",
+      "uncertain": false
+    },
+    {
+      "start": 19.1,
+      "end": 22.96,
+      "text": "I know which train to take when the F goes local",
+      "uncertain": false
+    },
+    {
+      "start": 22.96,
+      "end": 27.8,
+      "text": "And what it costs to get a couch across",
+      "uncertain": false
+    },
+    {
+      "start": 29.06,
+      "end": 32.42,
+      "text": "My cousin says 9-11 at a christening",
+      "uncertain": true
+    },
+    {
+      "start": 33.88,
+      "end": 37.9,
+      "text": "I get one good hand on the folding chair",
+      "uncertain": true
+    },
+    {
+      "start": 38.92,
+      "end": 42.96,
+      "text": "Then I cum so hard the basement fills with jizz",
+      "uncertain": false
+    },
+    {
+      "start": 42.96,
+      "end": 47.7,
+      "text": "Then the priest goes, Tony, I had a coat down there",
+      "uncertain": true
+    },
+    {
+      "start": 54.46,
+      "end": 56.96,
+      "text": "Tony plug the floor drain",
+      "uncertain": true
+    },
+    {
+      "start": 56.96,
+      "end": 59.02,
+      "text": "It's burping up the jizz",
+      "uncertain": false
+    },
+    {
+      "start": 59.02,
+      "end": 61.9,
+      "text": "There's a band-aid doing laps now",
+      "uncertain": true
+    },
+    {
+      "start": 61.9,
+      "end": 64.04,
+      "text": "Where the baby's grandma sits",
+      "uncertain": false
+    },
+    {
+      "start": 64.04,
+      "end": 67.18,
+      "text": "It's got a skin like pudding",
+      "uncertain": false
+    },
+    {
+      "start": 67.18,
+      "end": 69.12,
+      "text": "Nipples and strings like cheese",
+      "uncertain": false
+    },
+    {
+      "start": 69.12,
+      "end": 71.64,
+      "text": "The priest goes, that's my coat",
+      "uncertain": false
+    },
+    {
+      "start": 71.64,
+      "end": 75.4,
+      "text": "And listen, it drains out through the sleeves",
+      "uncertain": true
+    },
+    {
+      "start": 88.76,
+      "end": 92.94,
+      "text": "I remember how the corner sounded that morning",
+      "uncertain": false
+    },
+    {
+      "start": 93.94,
+      "end": 97.92,
+      "text": "The bus door hissed and nobody got on",
+      "uncertain": false
+    },
+    {
+      "start": 97.92,
+      "end": 102.84,
+      "text": "Mark kept dialing my uncle from the kitchen",
+      "uncertain": false
+    },
+    {
+      "start": 103.68,
+      "end": 107.82,
+      "text": "Till I took the phone and she kept dialing air",
+      "uncertain": true
+    },
+    {
+      "start": 108.96,
+      "end": 112.74,
+      "text": "When he finally called he asked what was for dinner",
+      "uncertain": false
+    },
+    {
+      "start": 112.74,
+      "end": 117.98,
+      "text": "She said the hell you think whatever you want",
+      "uncertain": false
+    },
+    {
+      "start": 118.96,
+      "end": 122.8,
+      "text": "I remember that much clear as a bell",
+      "uncertain": false
+    },
+    {
+      "start": 122.8,
+      "end": 127.9,
+      "text": "Now I tell it with a towel across my lap",
+      "uncertain": false
+    },
+    {
+      "start": 129.64,
+      "end": 137.44,
+      "text": "tony plug the floor drain it's bourbon up the jizz there's a band-aid doing laps now where the",
+      "uncertain": false
+    },
+    {
+      "start": 137.44,
+      "end": 144.18,
+      "text": "baby's grandma says it's got a skin like pudding it pulls in strings like cheese",
+      "uncertain": false
+    },
+    {
+      "start": 144.18,
+      "end": 150.5,
+      "text": "the priest goes that's my coat and lets it it drains out through the sleeves",
+      "uncertain": false
+    },
+    {
+      "start": 166.3,
+      "end": 170.74,
+      "text": "And my sister brings a firmus to the seawall",
+      "uncertain": true
+    },
+    {
+      "start": 170.74,
+      "end": 175.38,
+      "text": "Two paper cups and a pair of rubber boots",
+      "uncertain": false
+    },
+    {
+      "start": 175.38,
+      "end": 180.2,
+      "text": "She says tell me what you remember about Ma",
+      "uncertain": false
+    },
+    {
+      "start": 180.2,
+      "end": 182.66,
+      "text": "I say you sure",
+      "uncertain": false
+    },
+    {
+      "start": 182.66,
+      "end": 185.48,
+      "text": "She says I wore the boots",
+      "uncertain": true
+    },
+    {
+      "start": 185.48,
+      "end": 190.52,
+      "text": "So I tell her how Ma burned the onions",
+      "uncertain": false
+    },
+    {
+      "start": 190.52,
+      "end": 195.28,
+      "text": "How he ate them standing up beside the sink",
+      "uncertain": false
+    },
+    {
+      "start": 196.4,
+      "end": 200.92,
+      "text": "My sister lets her coffee when the wave hits",
+      "uncertain": false
+    },
+    {
+      "start": 200.92,
+      "end": 205.3,
+      "text": "Keeps both feet down and takes another drink",
+      "uncertain": false
+    },
+    {
+      "start": 216.7,
+      "end": 217.48,
+      "text": "You",
+      "uncertain": true
+    }
+  ]
+}
