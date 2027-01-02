@@ -3610,5 +3610,21 @@ export default {
         "createdAt": "2026-12-27T05:55:05.486Z"
       }
     ]
+  },
+  "distonyc-508a94b209644f5334987f9d": {
+    "src": "/assets/artwork/distonyc-508a94b209644f5334987f9d-incubating-ef3e51ac03b3-b816db088198012c-q86.webp",
+    "alt": "Cover artwork for September Eleventh at the Open Mic.",
+    "theme": "generated",
+    "tier": 0,
+    "remixed": false,
+    "treatment": "incubating",
+    "model": "gpt-image-2",
+    "sourceHash": "1c60e1633432116fd937c33e0d058ced1479aa46b9654b6b3051ff90e30b72fc",
+    "promptHash": "a96f9b86c4bc776049a08c0d9f28f98b8b4d101b3fcb752fd86238b3634b11b0",
+    "createdAt": "2027-01-02T05:22:06.179Z",
+    "missingSources": [],
+    "previous": null,
+    "firstSeenAt": "2027-01-02T05:21:46.552Z",
+    "history": []
   }
 };
