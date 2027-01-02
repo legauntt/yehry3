@@ -187,6 +187,12 @@ export default {
     "sha256": "a535bf009880e5fc8caafd0329ef295ecd248775a851b097141f3eedca6b8fe1",
     "url": "https://github.com/legauntt/yehry3/releases/download/distonyc-v1/distonyc-4d876e67c987dcdfb0ec6495-a535bf009880.mp3"
   },
+  "distonyc-508a94b209644f5334987f9d": {
+    "bytes": 10560200,
+    "duration": 440.0065,
+    "sha256": "c1a11ac2abcb1a3f43892117ede18c7c367f2b3aa86125b3a6dabab550fb18d2",
+    "url": "https://github.com/legauntt/yehry3/releases/download/distonyc-v1/distonyc-508a94b209644f5334987f9d-c1a11ac2abcb.mp3"
+  },
   "distonyc-579f45bec707a9e0d28bc02d": {
     "bytes": 6239965,
     "duration": 259.996708,
