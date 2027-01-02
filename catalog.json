@@ -2,6 +2,293 @@
   "version": 1,
   "songs": [
     {
+      "id": "distonyc-6f368ba8b2716af7aa7e87fa",
+      "title": "Both Feet Down",
+      "url": "https://github.com/legauntt/yehry3/releases/download/distonyc-v1/distonyc-6f368ba8b2716af7aa7e87fa-cf0d0ea2821a.mp3",
+      "duration": 220.02938775510205,
+      "collection": "distonyc",
+      "voiceModel": "v9",
+      "publishedAt": "2027-01-02T07:28:35.620Z",
+      "authoredBy": "Scythe",
+      "songPlan": {
+        "version": 1,
+        "title": "Both Feet Down",
+        "recipe": "new",
+        "style": "rock",
+        "keyscale": "D major",
+        "arrangement": "Piano-led bar-band rock in 4/4 at 96 BPM. Give the electric bass a mobile pocket against a firm snare and clipped electric guitar chords. Use one clear, steadily pitched lead throughout, with natural conversational pickups and longer notes at the ends of phrases. Apply the pinned Tony C v9 voice profile to the lead.\n\nOpen with four bars of piano and bass. Bring in the lead around 0:10 for the first verse, letting the longer lines start just ahead of the beat. At 0:50, broaden the melody on “Tony, plug the floor drain” and let the piano answer in the gaps between sung lines. Keep the delivery dry and give the priest's coat line room to land. At 1:30, pull the guitar back and move to rim clicks and spare piano under the kitchen memory. Keep the melody low and let “Whatever you want” take its own breath. Restore the full pocket for the second chorus at 2:10.\n\nAt 2:50, pare the bridge down to piano and bass, leaving space around the exchange at the seawall. Begin the sung outro at 3:10 with open piano voicings and a soft guitar pulse. Let the final two lines open into longer notes as the sister steadies her cup. Carry the vowel in “drink” and release the final consonant around 3:30, ten seconds before the end. Resolve to one D major chord at the vocal release and let it decay naturally to 3:40.",
+        "lyrics": "[Verse 1]\nI'm Tony C, born at Beth Israel\nI know which diner keeps the good hot sauce\nI know which train to take when the F goes local\nAnd what it costs to get a couch across\nMy cousin says “nine eleven” at a christening\nI get one good hand on the folding chair\nThen I come so hard the basement fills with jizz\nAnd the priest goes, “Tony, I had a coat down there”\n\n[Chorus]\nTony, plug the floor drain\nIt's burping up the jizz\nThere's a Band-Aid doing laps now\nWhere the baby's grandma sits\nIt's got a skin like pudding\nIt pulls in strings like cheese\nThe priest goes, “That's my coat,” and lifts it\nIt drains out through the sleeves\n\n[Verse 2]\nI remember how the corner sounded that morning\nThe bus door hissed and nobody got on\nMa kept dialing my uncle from the kitchen\nTill I took the phone and she kept dialing air\nWhen he finally called, he asked what was for dinner\nShe said, “The hell you think? Whatever you want”\nI remember that much clear as a bell\nNow I tell it with a towel across my lap\n\n[Chorus]\nTony, plug the floor drain\nIt's burping up the jizz\nThere's a Band-Aid doing laps now\nWhere the baby's grandma sits\nIt's got a skin like pudding\nIt pulls in strings like cheese\nThe priest goes, “That's my coat,” and lifts it\nIt drains out through the sleeves\n\n[Bridge]\nMy sister brings a thermos to the seawall\nTwo paper cups and a pair of rubber boots\nShe says, “Tell me what you remember about Ma”\nI say, “You sure?” She says, “I wore the boots”\n\n[Outro]\nSo I tell her how Ma burned the onions\nHow we ate them standing up beside the sink\nMy sister lifts her coffee when the wave hits\nKeeps both feet down and takes another drink\n[End]",
+        "duration": 220,
+        "bpm": 96,
+        "musicalSettings": {
+          "genre": "Piano-led bar-band rock",
+          "meter": "4/4",
+          "structure": "Four-bar intro, verse, chorus, verse, chorus, bridge, sung outro, final chord.",
+          "performance": "Natural solo lead with conversational verse phrasing, a wider chorus melody and a sustained final line.",
+          "energy": "Loose bass pocket, full-band choruses, a quieter kitchen recollection and a gentle finish at the seawall.",
+          "lyricWorkflow": "Verbatim setting of the supplied lyric sheet in its original order.",
+          "instruments": [
+            "Piano",
+            "Electric guitar",
+            "Electric bass",
+            "Drum kit"
+          ]
+        }
+      },
+      "lyrics": {
+        "text": "[Verse 1]\nI'm Tony C, born at Beth Israel\nI know which diner keeps the good hot sauce\nI know which train to take when the F goes local\nAnd what it costs to get a couch across\nMy cousin says “nine eleven” at a christening\nI get one good hand on the folding chair\nThen I come so hard the basement fills with jizz\nAnd the priest goes, “Tony, I had a coat down there”\n\n[Chorus]\nTony, plug the floor drain\nIt's burping up the jizz\nThere's a Band-Aid doing laps now\nWhere the baby's grandma sits\nIt's got a skin like pudding\nIt pulls in strings like cheese\nThe priest goes, “That's my coat,” and lifts it\nIt drains out through the sleeves\n\n[Verse 2]\nI remember how the corner sounded that morning\nThe bus door hissed and nobody got on\nMa kept dialing my uncle from the kitchen\nTill I took the phone and she kept dialing air\nWhen he finally called, he asked what was for dinner\nShe said, “The hell you think? Whatever you want”\nI remember that much clear as a bell\nNow I tell it with a towel across my lap\n\n[Chorus]\nTony, plug the floor drain\nIt's burping up the jizz\nThere's a Band-Aid doing laps now\nWhere the baby's grandma sits\nIt's got a skin like pudding\nIt pulls in strings like cheese\nThe priest goes, “That's my coat,” and lifts it\nIt drains out through the sleeves\n\n[Bridge]\nMy sister brings a thermos to the seawall\nTwo paper cups and a pair of rubber boots\nShe says, “Tell me what you remember about Ma”\nI say, “You sure?” She says, “I wore the boots”\n\n[Outro]\nSo I tell her how Ma burned the onions\nHow we ate them standing up beside the sink\nMy sister lifts her coffee when the wave hits\nKeeps both feet down and takes another drink",
+        "kind": "written",
+        "cues": [
+          {
+            "line": 1,
+            "start": 9.22,
+            "end": 12.28
+          },
+          {
+            "line": 2,
+            "start": 12.28,
+            "end": 17.64
+          },
+          {
+            "line": 3,
+            "start": 19.12,
+            "end": 22.9
+          },
+          {
+            "line": 4,
+            "start": 22.9,
+            "end": 27.5
+          },
+          {
+            "line": 5,
+            "start": 27.5,
+            "end": 32.38
+          },
+          {
+            "line": 6,
+            "start": 34.2,
+            "end": 37.66
+          },
+          {
+            "line": 7,
+            "start": 37.66,
+            "end": 42.34
+          },
+          {
+            "line": 8,
+            "start": 42.34,
+            "end": 47.4
+          },
+          {
+            "line": 11,
+            "start": 54.68,
+            "end": 56.74
+          },
+          {
+            "line": 12,
+            "start": 57.22,
+            "end": 59.02
+          },
+          {
+            "line": 13,
+            "start": 59.36,
+            "end": 61.74
+          },
+          {
+            "line": 14,
+            "start": 61.74,
+            "end": 63.92
+          },
+          {
+            "line": 15,
+            "start": 65.28,
+            "end": 67.04
+          },
+          {
+            "line": 16,
+            "start": 67.04,
+            "end": 68.9
+          },
+          {
+            "line": 17,
+            "start": 68.9,
+            "end": 72.42
+          },
+          {
+            "line": 18,
+            "start": 73.22,
+            "end": 75.36
+          },
+          {
+            "line": 21,
+            "start": 88.6,
+            "end": 92.86
+          },
+          {
+            "line": 22,
+            "start": 94.52,
+            "end": 97.62
+          },
+          {
+            "line": 23,
+            "start": 98.9,
+            "end": 102.66
+          },
+          {
+            "line": 24,
+            "start": 103.66,
+            "end": 107.8
+          },
+          {
+            "line": 25,
+            "start": 108.94,
+            "end": 112.58
+          },
+          {
+            "line": 26,
+            "start": 113.48,
+            "end": 117.76
+          },
+          {
+            "line": 27,
+            "start": 118.94,
+            "end": 122.56
+          },
+          {
+            "line": 28,
+            "start": 122.56,
+            "end": 127.4
+          },
+          {
+            "line": 31,
+            "start": 129.74,
+            "end": 131.72
+          },
+          {
+            "line": 32,
+            "start": 132.24,
+            "end": 133.76
+          },
+          {
+            "line": 33,
+            "start": 134.42,
+            "end": 136.7
+          },
+          {
+            "line": 34,
+            "start": 136.7,
+            "end": 138.94
+          },
+          {
+            "line": 35,
+            "start": 140.3,
+            "end": 142.02
+          },
+          {
+            "line": 36,
+            "start": 142.02,
+            "end": 143.88
+          },
+          {
+            "line": 37,
+            "start": 144.84,
+            "end": 147.46
+          },
+          {
+            "line": 38,
+            "start": 148.3,
+            "end": 150.02
+          },
+          {
+            "line": 41,
+            "start": 167.08,
+            "end": 170.48
+          },
+          {
+            "line": 42,
+            "start": 171.28,
+            "end": 175.14
+          },
+          {
+            "line": 43,
+            "start": 176.24,
+            "end": 180.08
+          },
+          {
+            "line": 44,
+            "start": 181.6,
+            "end": 185.1
+          },
+          {
+            "line": 47,
+            "start": 186.08,
+            "end": 190.08
+          },
+          {
+            "line": 48,
+            "start": 191.26,
+            "end": 195.1
+          },
+          {
+            "line": 49,
+            "start": 196.8,
+            "end": 200.9
+          },
+          {
+            "line": 50,
+            "start": 201.44,
+            "end": 205.06
+          }
+        ]
+      },
+      "collections": [
+        "distonyc"
+      ],
+      "qualityIssues": [
+        {
+          "code": "long_instrumental_break",
+          "seconds": 15.92
+        },
+        {
+          "code": "long_instrumental_outro",
+          "seconds": 14.67
+        }
+      ],
+      "generationProfile": "v8",
+      "musicBackend": "eleven_music",
+      "pitchRepair": "wild",
+      "voiceEpoch": 300,
+      "guide": {
+        "sha256": "cabc7f7414dab374827e859656a081e90541bc094cf24fa02ee230f7fe5cc227",
+        "bytes": 5280749,
+        "duration": 220.029375,
+        "url": "https://github.com/legauntt/yehry3/releases/download/distonyc-v1/distonyc-6f368ba8b2716af7aa7e87fa-cabc7f7414da.mp3"
+      },
+      "originalPrompt": {
+        "idea": "Tony C has an embarrassing problem. Every time 9/11 is mentioned, he has a massive orgasm and floods the room with his ejaculate. As a native New Yorker, he recalls 9/11 and his struggles.",
+        "direction": "Use the prompt as written.",
+        "keep": "Surprise me.",
+        "basisSongs": [],
+        "voiceModel": "v9",
+        "voiceEpoch": 300,
+        "musicBackend": "eleven_music",
+        "generation": {
+          "version": 1,
+          "candidates": 1,
+          "lyricWorkflow": "auto",
+          "performance": "natural",
+          "energy": "auto",
+          "variation": "balanced",
+          "reviewLyrics": false,
+          "vocalGainDb": 0,
+          "backingGainDb": 0,
+          "pitchRepair": "wild",
+          "duration": 220
+        },
+        "generationProfile": "v8"
+      }
+    },
+    {
       "id": "distonyc-dfcf37f6236900f9202f52f9",
       "title": "Yeah in the Pocket",
       "url": "https://github.com/legauntt/yehry3/releases/download/distonyc-v1/distonyc-dfcf37f6236900f9202f52f9-64bb0d97e12f.mp3",
