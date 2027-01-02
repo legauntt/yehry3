@@ -3642,5 +3642,21 @@ export default {
     "previous": null,
     "firstSeenAt": "2027-01-02T05:30:45.822Z",
     "history": []
+  },
+  "distonyc-dfcf37f6236900f9202f52f9": {
+    "src": "/assets/artwork/distonyc-dfcf37f6236900f9202f52f9-incubating-37c607552413-204d8a9b62b454fe-q86.webp",
+    "alt": "Cover artwork for Yeah in the Pocket.",
+    "theme": "generated",
+    "tier": 0,
+    "remixed": false,
+    "treatment": "incubating",
+    "model": "gpt-image-2",
+    "sourceHash": "53e3cb4f358a1b12381a312bef5aa3168d084f78aa0294c3de576f6fe2323990",
+    "promptHash": "c08dbb0f9967145eac161c31c32f763c10cc854f514e58feafc0f51c16824a32",
+    "createdAt": "2027-01-02T05:40:01.241Z",
+    "missingSources": [],
+    "previous": null,
+    "firstSeenAt": "2027-01-02T05:39:44.522Z",
+    "history": []
   }
 };
