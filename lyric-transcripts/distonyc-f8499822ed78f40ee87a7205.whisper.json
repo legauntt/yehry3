@@ -1,0 +1,385 @@
+{
+  "version": 1,
+  "songId": "distonyc-f8499822ed78f40ee87a7205",
+  "audioUrl": "https://github.com/legauntt/yehry3/releases/download/distonyc-v1/distonyc-f8499822ed78f40ee87a7205-619ddc98ef55.mp3",
+  "audioSha256": "619ddc98ef5561420c87de8026188f0beb91c795dd244e319a2ebfb6b809fd1e",
+  "inputSha256": "7bb6b426535994187459d4504c4e7e34785a20c5d74963e5a851587ca8209937",
+  "input": "converted-tony-vocals",
+  "model": "faster-whisper large-v3-turbo",
+  "review": "machine",
+  "duration": 330.031,
+  "segments": [
+    {
+      "start": 4.5,
+      "end": 8.2,
+      "text": "Tuesday at the back of the bowling alley",
+      "uncertain": true
+    },
+    {
+      "start": 9.1,
+      "end": 12.88,
+      "text": "The ball was doing comedy for free",
+      "uncertain": true
+    },
+    {
+      "start": 13.96,
+      "end": 18.06,
+      "text": "I had a glass of water in a basket of fries",
+      "uncertain": false
+    },
+    {
+      "start": 18.06,
+      "end": 22.76,
+      "text": "And the comic kept looking straight at me",
+      "uncertain": false
+    },
+    {
+      "start": 22.76,
+      "end": 27.9,
+      "text": "He said, here's what about September 11th",
+      "uncertain": false
+    },
+    {
+      "start": 27.9,
+      "end": 32.52,
+      "text": "Three people studied the specials on the wall",
+      "uncertain": false
+    },
+    {
+      "start": 32.52,
+      "end": 37.26,
+      "text": "I held a fry halfway up to my mouth",
+      "uncertain": true
+    },
+    {
+      "start": 37.26,
+      "end": 42.02,
+      "text": "He got to the punchline, I dropped it in all",
+      "uncertain": false
+    },
+    {
+      "start": 43.38,
+      "end": 47.92,
+      "text": "I took one sip and put the blast down slow",
+      "uncertain": false
+    },
+    {
+      "start": 47.92,
+      "end": 51.98,
+      "text": "I thought I had a handle on my face",
+      "uncertain": false
+    },
+    {
+      "start": 53.02,
+      "end": 57.0,
+      "text": "Then he said, sir, that was the setter",
+      "uncertain": false
+    },
+    {
+      "start": 57.0,
+      "end": 61.64,
+      "text": "I lost it all over the place",
+      "uncertain": false
+    },
+    {
+      "start": 66.3,
+      "end": 68.56,
+      "text": "The water didn't help",
+      "uncertain": true
+    },
+    {
+      "start": 68.56,
+      "end": 70.94,
+      "text": "The water didn't help",
+      "uncertain": false
+    },
+    {
+      "start": 70.94,
+      "end": 74.5,
+      "text": "I could feel it coming halfway through a sip",
+      "uncertain": false
+    },
+    {
+      "start": 76.36,
+      "end": 79.6,
+      "text": "I pressed both feet flat on the carpet",
+      "uncertain": false
+    },
+    {
+      "start": 79.6,
+      "end": 84.12,
+      "text": "Tried to keep a straight line with my lips",
+      "uncertain": false
+    },
+    {
+      "start": 84.12,
+      "end": 88.06,
+      "text": "Every time I thought the life was over",
+      "uncertain": false
+    },
+    {
+      "start": 88.06,
+      "end": 91.94,
+      "text": "I'd hear the setup in my head again",
+      "uncertain": false
+    },
+    {
+      "start": 93.96,
+      "end": 97.68,
+      "text": "I'd get as far as breathing like a person",
+      "uncertain": false
+    },
+    {
+      "start": 97.68,
+      "end": 100.92,
+      "text": "Then somebody would ask me how I'd been",
+      "uncertain": false
+    },
+    {
+      "start": 102.8,
+      "end": 106.58,
+      "text": "He said his uncle saw one great picture",
+      "uncertain": true
+    },
+    {
+      "start": 106.58,
+      "end": 110.4,
+      "text": "And earned a doctorate by half past three",
+      "uncertain": false
+    },
+    {
+      "start": 111.76,
+      "end": 115.94,
+      "text": "His thesis was a 40-minute video",
+      "uncertain": true
+    },
+    {
+      "start": 115.94,
+      "end": 119.96,
+      "text": "With the comments off and a link for a feed",
+      "uncertain": true
+    },
+    {
+      "start": 121.44,
+      "end": 124.52,
+      "text": "The woman at my table said",
+      "uncertain": false
+    },
+    {
+      "start": 124.52,
+      "end": 127.66,
+      "text": "Look at me, Tony, think of something boring",
+      "uncertain": false
+    },
+    {
+      "start": 127.66,
+      "end": 129.62,
+      "text": "Try the floor",
+      "uncertain": false
+    },
+    {
+      "start": 129.62,
+      "end": 134.36,
+      "text": "I counted seven little silver staples",
+      "uncertain": false
+    },
+    {
+      "start": 134.36,
+      "end": 137.98,
+      "text": "And heard him say my uncle's got one more",
+      "uncertain": false
+    },
+    {
+      "start": 137.98,
+      "end": 140.56,
+      "text": "But the water didn't help",
+      "uncertain": true
+    },
+    {
+      "start": 140.56,
+      "end": 142.92,
+      "text": "The water didn't help",
+      "uncertain": true
+    },
+    {
+      "start": 142.92,
+      "end": 146.52,
+      "text": "I could feel it coming halfway through a sip",
+      "uncertain": true
+    },
+    {
+      "start": 148.36,
+      "end": 151.6,
+      "text": "I pressed both feet flat on the carpet",
+      "uncertain": false
+    },
+    {
+      "start": 151.6,
+      "end": 156.12,
+      "text": "Tried to keep a straight line with my lips",
+      "uncertain": false
+    },
+    {
+      "start": 159.12,
+      "end": 162.4,
+      "text": "Every time I thought the life was over",
+      "uncertain": false
+    },
+    {
+      "start": 162.4,
+      "end": 166.42,
+      "text": "I'd hear the setup in my head again",
+      "uncertain": false
+    },
+    {
+      "start": 167.6,
+      "end": 172.1,
+      "text": "I tried to ask the bartender for a napkin",
+      "uncertain": false
+    },
+    {
+      "start": 172.1,
+      "end": 176.5,
+      "text": "She slid me six before I got to the end",
+      "uncertain": true
+    },
+    {
+      "start": 178.42,
+      "end": 182.56,
+      "text": "He said, I do have other material",
+      "uncertain": false
+    },
+    {
+      "start": 182.56,
+      "end": 187.82,
+      "text": "I said, please, for the love of God, try it",
+      "uncertain": false
+    },
+    {
+      "start": 188.58,
+      "end": 192.68,
+      "text": "He flipped three pages on his little clipboard",
+      "uncertain": false
+    },
+    {
+      "start": 192.68,
+      "end": 197.24,
+      "text": "From the back I could see what he'd highlighted",
+      "uncertain": true
+    },
+    {
+      "start": 197.24,
+      "end": 202.18,
+      "text": "Same date in yellow at the top of every page",
+      "uncertain": false
+    },
+    {
+      "start": 202.18,
+      "end": 206.42,
+      "text": "I heard the little squeak my chair made",
+      "uncertain": false
+    },
+    {
+      "start": 206.42,
+      "end": 212.0,
+      "text": "He leaned into the mic and said in my defense",
+      "uncertain": false
+    },
+    {
+      "start": 212.0,
+      "end": 215.52,
+      "text": "I bought the highlighter yesterday",
+      "uncertain": false
+    },
+    {
+      "start": 216.74,
+      "end": 221.28,
+      "text": "I took my glass out by the vending machines",
+      "uncertain": false
+    },
+    {
+      "start": 221.28,
+      "end": 230.82,
+      "text": "the ice had melted down to nothing by then i could hear somebody stacking up the chairs",
+      "uncertain": true
+    },
+    {
+      "start": 230.82,
+      "end": 240.4,
+      "text": "i thought i was safe till he came out again he said i always worry when a room goes quiet",
+      "uncertain": false
+    },
+    {
+      "start": 240.4,
+      "end": 250.0,
+      "text": "i said i probably made that hard to tell he held the door while i went back for my jacket",
+      "uncertain": false
+    },
+    {
+      "start": 250.0,
+      "end": 254.46,
+      "text": "I made him promise not to wish me well",
+      "uncertain": false
+    },
+    {
+      "start": 260.64,
+      "end": 263.0,
+      "text": "The water didn't help",
+      "uncertain": true
+    },
+    {
+      "start": 263.0,
+      "end": 265.36,
+      "text": "The water didn't help",
+      "uncertain": false
+    },
+    {
+      "start": 265.36,
+      "end": 269.9,
+      "text": "I could feel it coming with the room half clear",
+      "uncertain": false
+    },
+    {
+      "start": 269.9,
+      "end": 274.56,
+      "text": "I finally got my jacket off the chair back",
+      "uncertain": false
+    },
+    {
+      "start": 274.56,
+      "end": 279.58,
+      "text": "The bartender said, see you back here next year",
+      "uncertain": false
+    },
+    {
+      "start": 279.58,
+      "end": 288.02,
+      "text": "i got one arm into my jacket sleeve she said tony it's a weekly show",
+      "uncertain": true
+    },
+    {
+      "start": 288.02,
+      "end": 298.76,
+      "text": "i had to sit down just to get the other arm in she waited while i got myself up to go",
+      "uncertain": false
+    },
+    {
+      "start": 299.6,
+      "end": 309.18,
+      "text": "i left my glass beside the tip jar she said here take a paper cup instead i said",
+      "uncertain": false
+    },
+    {
+      "start": 309.18,
+      "end": 313.56,
+      "text": "Save the seat by the door for Tuesday",
+      "uncertain": false
+    },
+    {
+      "start": 313.56,
+      "end": 318.08,
+      "text": "And don't tell me what he said",
+      "uncertain": false
+    }
+  ]
+}
