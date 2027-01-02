@@ -2,6 +2,494 @@
   "version": 1,
   "songs": [
     {
+      "id": "distonyc-508a94b209644f5334987f9d",
+      "title": "September Eleventh at the Open Mic",
+      "url": "https://github.com/legauntt/yehry3/releases/download/distonyc-v1/distonyc-508a94b209644f5334987f9d-84751346edd1.mp3",
+      "duration": 440.0065306122449,
+      "collection": "distonyc",
+      "voiceModel": "v9",
+      "publishedAt": "2027-01-02T05:20:02.861Z",
+      "authoredBy": "Pancakeo",
+      "songPlan": {
+        "version": 1,
+        "title": "September Eleventh at the Open Mic",
+        "recipe": "new",
+        "style": "rock",
+        "keyscale": "G minor",
+        "arrangement": "Original piano-led jump blues rock in G minor, 4/4 at 96 BPM, exactly 440 seconds. Electric bass walks through the turnarounds and settles into a springy two-beat figure under the hook. Drum kit sets up the punch lines with stop-time hits. Barroom piano comps in the gaps and tenor sax answers with short fills. Bring in one clear, steadily pitched lead after four bars. Sing the verses with conversational pickups, varied line lengths and melodic landings. Open the melody out on “Give me a second” and sustain the last vowel of each chorus. Keep one 4.5-second instrumental answer immediately after “The woman slid a stack of napkins my way” in Verse 2. Make the rest of the comedy come through phrase breaks and quick pickups. Pull the band back to piano and electric bass for the bridge, then bring back drums and sax for Verse 4 and the final chorus. Use these pacing targets for the 176-bar form: 4-bar intro, then 20, 12, 20, 12, 20, 20, 20, 16 and 32 bars for the lyric sections in order. In the closing section, ease into half-time and give the woman's retelling and the walk home their own melodic space. Sustain “home” so the final sung syllable ends around 7:10, then land one G-minor chord and let it decay through 7:20. Retain the Eleven Music backing and use the selected pinned Tony C v9 voice for the final lead.",
+        "lyrics": "[Verse 1]\nSeptember eleventh, the bar had a sign\nSaying two drinks minimum, one minute of silence.\nI asked if the silence was included in the price.\nCal said, for you, Tony, I'd pay for it twice.\nI had four jokes folded in my shirt pocket.\nThe first one was about the office email.\nIt said we would always remember together,\nThen asked us to stop hitting Reply All.\nThe woman at the end of the bar got it first.\nI heard her ice hit the bottom of the glass.\nI took a breath to get on with my set\nAnd laughed at the ice and forgot what came next.\n\n[Chorus]\nGive me a second, I got one more.\nSomebody's laughing by the kitchen door.\nI get my breath back, I lift up my head.\nI lose it again at the thing I just said.\n\n[Verse 2]\nCal kept a little red clock by the till.\nHe pointed at it like a man with a bill.\nI said the city sent a survey that morning.\nHow was your moment of silence? Rate it from one to five.\nI put down four. My neighbor's dog gave it two.\nCal went to turn his back and wipe down a tap.\nI swear I could see both his shoulders move.\nI said, see, Cal? You ought to put that on the sign.\nThen I tried to drink water and started again.\nHalf of it went down the front of my shirt.\nThe woman slid a stack of napkins my way.\nI said, keep a few dry. There's a third.\n\n[Chorus]\nGive me a second, I got one more.\nSomebody's laughing by the kitchen door.\nI get my breath back, I lift up my head.\nI lose it again at the thing I just said.\n\n[Verse 3]\nThe woman said she used to answer phones\nIn an office where the windows faced downtown.\nShe'd kept a message that her sister left her\nSaying pick up milk if you're still coming round.\nShe said for years that was how she'd hear her voice.\nThen her son recorded over it when he was four.\nNow there's twenty seconds of him saying butt\nAnd her sister saying milk right before.\nShe said it straight and watched me come apart.\nThen she stood up laughing and pushed in her chair.\nShe said, I've told that story to a hundred people.\nYou're the first one who ever laughed right there.\n\n[Bridge]\nSo I asked her what her sister's name was.\nShe said Ellen. She took her coffee black.\nShe'd steal the crossword from the Sunday paper\nAnd fill in what she knew and put it back.\nI said my mother used to do that too.\nShe'd do it all in pen and get it wrong.\nI meant to ask her something else about Ellen.\nShe said, Tony, you can finish your song.\n\n[Verse 4]\nI reached for the last card and read the back.\nI'd put my grocery list there by mistake.\nBread, dish soap, a six-pack if it's on sale.\nShe called out milk before I turned the page.\nI sat right down on the edge of the stage.\nCal brought a towel and hung it on the stand.\nI tried three times to tell the last joke.\nThe fourth time I just put the card in his hand.\nHe gave it one look and he gave it back.\nHe said, save that one for a room that can breathe.\nShe said, I'll be here next year if you are.\nI said, if he puts me on after the dog.\n\n[Chorus]\nGive me a second, I got one more.\nCal's out laughing by the kitchen door.\nI get my breath back, I lift up my head.\nShe laughs before I get the first word said.\nGive me a second, I got one more.\nLeave the red clock right where it was before.\nI fold up my cards and I set them down.\nShe takes the mic and tells it to the room.\n\n[Outro]\nShe does her sister first, that ordinary voice,\nLike she's calling from the checkout line.\nThen she does her kid and waits a beat.\nThis time everybody gets the timing right.\nCal turns the lights up after closing time.\nI hold the door while she puts on her coat.\nShe says, if you're stopping at the store right now,\nYou know what Ellen would've told you to get.\nI bought the milk and laughed all the way home.\n[End]",
+        "duration": 440,
+        "bpm": 96,
+        "musicalSettings": {
+          "genre": "Jump blues rock",
+          "meter": "4/4",
+          "structure": "Intro, verse, chorus, verse, chorus, third verse, bridge, fourth verse, final chorus, sung closing scene",
+          "performance": "Natural melodic lead with conversational pickups, comic pauses and sustained chorus notes",
+          "energy": "Springy barroom groove, a quieter bridge, a full-band return and a warm half-time finish",
+          "lyricWorkflow": "Original story song about Tony cracking up at his own 9/11 jokes, with a late callback to a voicemail and a carton of milk",
+          "instruments": [
+            "Piano",
+            "Electric bass",
+            "Drum kit",
+            "Tenor saxophone"
+          ]
+        }
+      },
+      "lyrics": {
+        "text": "[Verse 1]\nSeptember eleventh, the bar had a sign\nSaying two drinks minimum, one minute of silence.\nI asked if the silence was included in the price.\nCal said, for you, Tony, I'd pay for it twice.\nI had four jokes folded in my shirt pocket.\nThe first one was about the office email.\nIt said we would always remember together,\nThen asked us to stop hitting Reply All.\nThe woman at the end of the bar got it first.\nI heard her ice hit the bottom of the glass.\nI took a breath to get on with my set\nAnd laughed at the ice and forgot what came next.\n\n[Chorus]\nGive me a second, I got one more.\nSomebody's laughing by the kitchen door.\nI get my breath back, I lift up my head.\nI lose it again at the thing I just said.\n\n[Verse 2]\nCal kept a little red clock by the till.\nHe pointed at it like a man with a bill.\nI said the city sent a survey that morning.\nHow was your moment of silence? Rate it from one to five.\nI put down four. My neighbor's dog gave it two.\nCal went to turn his back and wipe down a tap.\nI swear I could see both his shoulders move.\nI said, see, Cal? You ought to put that on the sign.\nThen I tried to drink water and started again.\nHalf of it went down the front of my shirt.\nThe woman slid a stack of napkins my way.\nI said, keep a few dry. There's a third.\n\n[Chorus]\nGive me a second, I got one more.\nSomebody's laughing by the kitchen door.\nI get my breath back, I lift up my head.\nI lose it again at the thing I just said.\n\n[Verse 3]\nThe woman said she used to answer phones\nIn an office where the windows faced downtown.\nShe'd kept a message that her sister left her\nSaying pick up milk if you're still coming round.\nShe said for years that was how she'd hear her voice.\nThen her son recorded over it when he was four.\nNow there's twenty seconds of him saying butt\nAnd her sister saying milk right before.\nShe said it straight and watched me come apart.\nThen she stood up laughing and pushed in her chair.\nShe said, I've told that story to a hundred people.\nYou're the first one who ever laughed right there.\n\n[Bridge]\nSo I asked her what her sister's name was.\nShe said Ellen. She took her coffee black.\nShe'd steal the crossword from the Sunday paper\nAnd fill in what she knew and put it back.\nI said my mother used to do that too.\nShe'd do it all in pen and get it wrong.\nI meant to ask her something else about Ellen.\nShe said, Tony, you can finish your song.\n\n[Verse 4]\nI reached for the last card and read the back.\nI'd put my grocery list there by mistake.\nBread, dish soap, a six-pack if it's on sale.\nShe called out milk before I turned the page.\nI sat right down on the edge of the stage.\nCal brought a towel and hung it on the stand.\nI tried three times to tell the last joke.\nThe fourth time I just put the card in his hand.\nHe gave it one look and he gave it back.\nHe said, save that one for a room that can breathe.\nShe said, I'll be here next year if you are.\nI said, if he puts me on after the dog.\n\n[Chorus]\nGive me a second, I got one more.\nCal's out laughing by the kitchen door.\nI get my breath back, I lift up my head.\nShe laughs before I get the first word said.\nGive me a second, I got one more.\nLeave the red clock right where it was before.\nI fold up my cards and I set them down.\nShe takes the mic and tells it to the room.\n\n[Outro]\nShe does her sister first, that ordinary voice,\nLike she's calling from the checkout line.\nThen she does her kid and waits a beat.\nThis time everybody gets the timing right.\nCal turns the lights up after closing time.\nI hold the door while she puts on her coat.\nShe says, if you're stopping at the store right now,\nYou know what Ellen would've told you to get.\nI bought the milk and laughed all the way home.",
+        "kind": "written",
+        "cues": [
+          {
+            "line": 1,
+            "start": 30,
+            "end": 31.98
+          },
+          {
+            "line": 2,
+            "start": 31.98,
+            "end": 34.5
+          },
+          {
+            "line": 3,
+            "start": 34.56,
+            "end": 37.04
+          },
+          {
+            "line": 4,
+            "start": 37.04,
+            "end": 39.44
+          },
+          {
+            "line": 5,
+            "start": 39.8,
+            "end": 42.04
+          },
+          {
+            "line": 6,
+            "start": 42.64,
+            "end": 44.6
+          },
+          {
+            "line": 7,
+            "start": 44.92,
+            "end": 46.92
+          },
+          {
+            "line": 8,
+            "start": 47.66,
+            "end": 49.76
+          },
+          {
+            "line": 9,
+            "start": 49.76,
+            "end": 52.1
+          },
+          {
+            "line": 10,
+            "start": 52.66,
+            "end": 54.6
+          },
+          {
+            "line": 11,
+            "start": 54.6,
+            "end": 57.06
+          },
+          {
+            "line": 12,
+            "start": 57.06,
+            "end": 59.6
+          },
+          {
+            "line": 15,
+            "start": 69.56,
+            "end": 72.14
+          },
+          {
+            "line": 16,
+            "start": 72.14,
+            "end": 74.52
+          },
+          {
+            "line": 17,
+            "start": 74.52,
+            "end": 77.2
+          },
+          {
+            "line": 18,
+            "start": 77.32,
+            "end": 79.78
+          },
+          {
+            "line": 21,
+            "start": 99.74,
+            "end": 102.72
+          },
+          {
+            "line": 22,
+            "start": 102.72,
+            "end": 104.52
+          },
+          {
+            "line": 23,
+            "start": 104.52,
+            "end": 107.22
+          },
+          {
+            "line": 24,
+            "start": 107.22,
+            "end": 114.58
+          },
+          {
+            "line": 25,
+            "start": 114.58,
+            "end": 119.08
+          },
+          {
+            "line": 26,
+            "start": 121.86,
+            "end": 124.56
+          },
+          {
+            "line": 27,
+            "start": 124.72,
+            "end": 126.82
+          },
+          {
+            "line": 28,
+            "start": 127.12,
+            "end": 129.66
+          },
+          {
+            "line": 29,
+            "start": 131.9,
+            "end": 134.52
+          },
+          {
+            "line": 30,
+            "start": 135.08,
+            "end": 137.1
+          },
+          {
+            "line": 31,
+            "start": 137.42,
+            "end": 139.4
+          },
+          {
+            "line": 32,
+            "start": 139.62,
+            "end": 144.64
+          },
+          {
+            "line": 35,
+            "start": 145.36,
+            "end": 162.12
+          },
+          {
+            "line": 36,
+            "start": 162.12,
+            "end": 164.54
+          },
+          {
+            "line": 37,
+            "start": 164.54,
+            "end": 167.18
+          },
+          {
+            "line": 38,
+            "start": 167.18,
+            "end": 169.78
+          },
+          {
+            "line": 41,
+            "start": 170.96,
+            "end": 182
+          },
+          {
+            "line": 42,
+            "start": 182,
+            "end": 185.24
+          },
+          {
+            "line": 43,
+            "start": 185.24,
+            "end": 189.84
+          },
+          {
+            "line": 44,
+            "start": 190.44,
+            "end": 194.62
+          },
+          {
+            "line": 45,
+            "start": 195.98,
+            "end": 199.5
+          },
+          {
+            "line": 46,
+            "start": 199.5,
+            "end": 202.56
+          },
+          {
+            "line": 47,
+            "start": 204.44,
+            "end": 206.9
+          },
+          {
+            "line": 48,
+            "start": 206.9,
+            "end": 209.62
+          },
+          {
+            "line": 49,
+            "start": 212.06,
+            "end": 214.44
+          },
+          {
+            "line": 50,
+            "start": 216.94,
+            "end": 219.84
+          },
+          {
+            "line": 51,
+            "start": 221.36,
+            "end": 224.56
+          },
+          {
+            "line": 52,
+            "start": 225.12,
+            "end": 230.08
+          },
+          {
+            "line": 55,
+            "start": 241.5,
+            "end": 244.92
+          },
+          {
+            "line": 56,
+            "start": 244.92,
+            "end": 249.42
+          },
+          {
+            "line": 57,
+            "start": 251.7,
+            "end": 254.58
+          },
+          {
+            "line": 58,
+            "start": 254.58,
+            "end": 259.46
+          },
+          {
+            "line": 59,
+            "start": 261.3,
+            "end": 264.5
+          },
+          {
+            "line": 60,
+            "start": 264.72,
+            "end": 266.96
+          },
+          {
+            "line": 61,
+            "start": 268.98,
+            "end": 271.16
+          },
+          {
+            "line": 62,
+            "start": 272.1,
+            "end": 275.02
+          },
+          {
+            "line": 65,
+            "start": 283.52,
+            "end": 286.86
+          },
+          {
+            "line": 66,
+            "start": 287.36,
+            "end": 292.32
+          },
+          {
+            "line": 67,
+            "start": 292.32,
+            "end": 295.22
+          },
+          {
+            "line": 68,
+            "start": 296.74,
+            "end": 300.2
+          },
+          {
+            "line": 69,
+            "start": 301.74,
+            "end": 305.06
+          },
+          {
+            "line": 70,
+            "start": 306.78,
+            "end": 309.74
+          },
+          {
+            "line": 71,
+            "start": 311.34,
+            "end": 313.96
+          },
+          {
+            "line": 72,
+            "start": 314.72,
+            "end": 317.12
+          },
+          {
+            "line": 73,
+            "start": 317.2,
+            "end": 319.92
+          },
+          {
+            "line": 74,
+            "start": 321.36,
+            "end": 324.8
+          },
+          {
+            "line": 75,
+            "start": 326.68,
+            "end": 329.78
+          },
+          {
+            "line": 76,
+            "start": 329.78,
+            "end": 335.18
+          },
+          {
+            "line": 79,
+            "start": 345.16,
+            "end": 350.3
+          },
+          {
+            "line": 80,
+            "start": 351.3,
+            "end": 354.9
+          },
+          {
+            "line": 81,
+            "start": 354.9,
+            "end": 360.28
+          },
+          {
+            "line": 82,
+            "start": 361.36,
+            "end": 364.86
+          },
+          {
+            "line": 83,
+            "start": 365.92,
+            "end": 370.2
+          },
+          {
+            "line": 84,
+            "start": 371.8,
+            "end": 374.74
+          },
+          {
+            "line": 85,
+            "start": 376.26,
+            "end": 379.86
+          },
+          {
+            "line": 86,
+            "start": 379.86,
+            "end": 382.56
+          },
+          {
+            "line": 89,
+            "start": 386.28,
+            "end": 390
+          },
+          {
+            "line": 90,
+            "start": 391.2,
+            "end": 394.76
+          },
+          {
+            "line": 91,
+            "start": 396.96,
+            "end": 399.4
+          },
+          {
+            "line": 92,
+            "start": 401.06,
+            "end": 404.2
+          },
+          {
+            "line": 93,
+            "start": 404.2,
+            "end": 409.74
+          },
+          {
+            "line": 94,
+            "start": 410.94,
+            "end": 414.82
+          },
+          {
+            "line": 95,
+            "start": 415.84,
+            "end": 419.54
+          },
+          {
+            "line": 96,
+            "start": 419.54,
+            "end": 422.36
+          },
+          {
+            "line": 97,
+            "start": 423.46,
+            "end": 427.54
+          }
+        ]
+      },
+      "collections": [
+        "distonyc"
+      ],
+      "qualityIssues": [
+        {
+          "code": "long_instrumental_break",
+          "seconds": 29.8
+        }
+      ],
+      "generationProfile": "v8",
+      "musicBackend": "eleven_music",
+      "pitchRepair": "clean",
+      "voiceEpoch": 300,
+      "guide": {
+        "sha256": "c1a11ac2abcb1a3f43892117ede18c7c367f2b3aa86125b3a6dabab550fb18d2",
+        "bytes": 10560200,
+        "duration": 440.0065,
+        "url": "https://github.com/legauntt/yehry3/releases/download/distonyc-v1/distonyc-508a94b209644f5334987f9d-c1a11ac2abcb.mp3"
+      },
+      "originalPrompt": {
+        "idea": "Tony can't stop laughing at jokes about 9/11",
+        "direction": "Use the prompt as written.",
+        "keep": "Laughter",
+        "basisSongs": [],
+        "voiceModel": "v9",
+        "voiceEpoch": 300,
+        "musicBackend": "eleven_music",
+        "generation": {
+          "version": 1,
+          "candidates": 1,
+          "lyricWorkflow": "auto",
+          "performance": "natural",
+          "energy": "auto",
+          "variation": "balanced",
+          "reviewLyrics": false,
+          "vocalGainDb": 0,
+          "backingGainDb": 0,
+          "pitchRepair": "clean",
+          "duration": 440
+        },
+        "generationProfile": "v8"
+      }
+    },
+    {
       "id": "distonyc-7917cb70e5cbd2b7ae97c129",
       "title": "The Pigeon Took My Bow",
       "url": "https://github.com/legauntt/yehry3/releases/download/distonyc-v1/distonyc-7917cb70e5cbd2b7ae97c129-0f41106bf9a0.mp3",
