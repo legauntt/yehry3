@@ -3658,5 +3658,22 @@ export default {
     "previous": null,
     "firstSeenAt": "2027-01-02T05:39:44.522Z",
     "history": []
+  },
+  "distonyc-6f368ba8b2716af7aa7e87fa": {
+    "src": "/assets/artwork/distonyc-6f368ba8b2716af7aa7e87fa-incubating-281f0dd5265f-c657291da29d40f1-q86.webp",
+    "alt": "Cover artwork for Both Feet Down.",
+    "theme": "generated",
+    "tier": 0,
+    "remixed": false,
+    "treatment": "incubating",
+    "model": "gpt-image-2",
+    "sourceHash": "30f3cb1146a3d751138a885814cce52689bcb1aafb56c144a252b1554eb96ad4",
+    "promptHash": "9aed7afa8fa6ac55ceb8ba5260bb6c2f8adcd81542e3f611a97e8d187a540043",
+    "createdAt": "2027-01-02T07:31:11.473Z",
+    "missingSources": [],
+    "previous": null,
+    "firstSeenAt": "2027-01-02T07:30:48.607Z",
+    "interpretation": "automatic-safe-interpretation",
+    "history": []
   }
 };
