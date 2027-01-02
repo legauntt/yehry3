@@ -2972,6 +2972,23 @@ button.lyric-line:hover {
 
 /* Now Playing: share the current song. */
 .player #share-song { white-space: nowrap; }
+@media (min-width: 701px) {
+  /* Reserve room for both labels without resizing the audio controls. */
+  .player #share-song { width: 7em; padding-inline: 0; }
+}
+.player #share-song.is-copied {
+  background: #8fdca9;
+  border-color: #8fdca9;
+  color: #202b23;
+  font-weight: 700;
+  transition: none;
+}
+@keyframes share-copied {
+  35% { transform: scale(1.08); box-shadow: 0 0 0 5px rgb(143 220 169 / 30%); }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .player #share-song.is-copied { animation: share-copied 420ms ease-out; }
+}
 @media (max-width: 650px) {
   .player #share-song { order: 1; padding: 4px 10px; min-height: 33px; font-size: 0.7rem; }
 }

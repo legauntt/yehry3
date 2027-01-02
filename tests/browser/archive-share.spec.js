@@ -99,15 +99,25 @@ test("Now Playing shares a link that lands on the home page with that song selec
   const errors = [];
   page.on("pageerror", (error) => errors.push(error.message));
   await page.goto("/?page=2");
-  await expect(page.locator("#share-song")).toBeHidden();
+  const share = page.getByRole("button", { name: "Share this song" });
+  await expect(share).toBeHidden();
   const first = page.locator(".track [data-play]").first();
   const id = await first.getAttribute("data-play");
   await first.click();
-  await expect(page.locator("#share-song")).toBeVisible();
-  await page.locator("#share-song").click();
+  await expect(share).toHaveText("Share ↗");
+  const width = await share.evaluate(button => button.offsetWidth);
+  await share.click();
+  await expect(share).toHaveText("✓ Copied");
+  await expect(share).toHaveCSS("animation-name", "share-copied");
+  expect(await share.evaluate(button => button.offsetWidth)).toBe(width);
   await expect(page.locator("#message")).toContainText("copied");
   const link = await page.evaluate(() => navigator.clipboard.readText());
   expect(link).toBe(`http://127.0.0.1:8080/song/${id}/`);
+  await expect(share).toHaveText("Share ↗");
+  await page.emulateMedia({ reducedMotion: "reduce" });
+  await share.press("Enter");
+  await expect(share).toHaveText("✓ Copied");
+  await expect(share).toHaveCSS("animation-name", "none");
   const guest = await context.newPage();
   await guest.goto(link);
   await guest.waitForURL(new RegExp(`#${id}$|page=2`));
@@ -117,7 +127,7 @@ test("Now Playing shares a link that lands on the home page with that song selec
   expect(await guest.locator("#audio").evaluate((audio) => audio.paused)).toBe(true);
   // The mobile player keeps the button on its transport row without overflowing.
   await page.setViewportSize({ width: 390, height: 844 });
-  await expect(page.locator("#share-song")).toBeVisible();
+  await expect(share).toBeVisible();
   expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
   await mkdir("artifacts", { recursive: true });
   await page.screenshot({ path: "artifacts/share-player-mobile.png" });

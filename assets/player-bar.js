@@ -50,9 +50,19 @@ function sync() {
   bar.querySelector(".player-status").textContent = on ? "Now playing" : "Paused";
 }
 
+let copyTimer;
+function setCopied(copied) {
+  clearTimeout(copyTimer);
+  const button = bar.querySelector("#share-song");
+  button.classList.toggle("is-copied", copied);
+  button.textContent = copied ? "✓ Copied" : "Share ↗";
+  if (copied) copyTimer = setTimeout(() => setCopied(false), 2000);
+}
+
 async function share() {
   const song = player.current;
   if (!song) return;
+  setCopied(false);
   // The link is the song's own page, whose OpenGraph metadata gives chat previews a title and
   // description; it forwards to the home page and the same reveal a completion alert uses.
   const url = new URL(`/song/${encodeURIComponent(song.id)}/`, location.origin);
@@ -67,10 +77,12 @@ async function share() {
   }
   try {
     await navigator.clipboard.writeText(url.href);
-    showMessage(`Link to “${song.title}” copied.`);
   } catch {
     window.prompt("Copy this link to share the song", url.href);
+    return;
   }
+  showMessage(`Link to “${song.title}” copied.`);
+  if (player.current?.id === song.id) setCopied(true);
 }
 
 export function mountPlayerBar() {
@@ -94,6 +106,7 @@ export function mountPlayerBar() {
   bar.querySelector("#share-song").onclick = share;
   let shown = null;
   player.on("change", ({ song, reason }) => {
+    if (shown?.id !== song?.id) setCopied(false);
     if (song && (reason === "play" || shown?.id !== song.id)) sides.show(song);
     shown = song;
     paint();
