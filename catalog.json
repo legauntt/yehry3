@@ -2,6 +2,401 @@
   "version": 1,
   "songs": [
     {
+      "id": "distonyc-f8499822ed78f40ee87a7205",
+      "title": "The Water Didn't Help",
+      "url": "https://github.com/legauntt/yehry3/releases/download/distonyc-v1/distonyc-f8499822ed78f40ee87a7205-619ddc98ef55.mp3",
+      "duration": 330.0310204081633,
+      "collection": "distonyc",
+      "voiceModel": "v9.1",
+      "publishedAt": "2027-01-02T05:28:56.890Z",
+      "authoredBy": "Pancakeo",
+      "songPlan": {
+        "version": 1,
+        "title": "The Water Didn't Help",
+        "recipe": "new",
+        "style": "rock",
+        "keyscale": "E minor",
+        "arrangement": "Plan an original 330-second funk-rock song in E minor at 100 BPM in 4/4. Open with a nimble electric bass pickup and dry closed hi-hat. Build a live pocket with kick, snare and clipped electric guitar, then bring in Wurlitzer chords and guitar answers between the lead lines. Keep one clear, steadily pitched guide lead throughout. Sing the verses with loose, conversational timing and a definite melodic contour. Stretch the vowels in the chorus hook and give each return a slightly different answer from the band. Use the pinned Tony C v9.1 voice for the final lead.\n\nBring the first verse in around 0:08. Lift into the pre-chorus around 0:48, open the first chorus around 1:04, and bring the second verse in around 1:35. Return to the chorus around 2:17 with a more active bass line. Start the bridge around 2:49, strip down to bass and rim clicks, and leave a 4.5-second instrumental answer immediately after 'I bought the highlighter yesterday.' Bring the full pocket back for verse three around 3:32. Open the final chorus around 4:13 and taper into the sung outro around 4:46. Give the four closing lines space, with a held vowel and a clean release on 'said' at 5:20. Resolve to one E minor chord and let it decay through 5:30.",
+        "lyrics": "[Verse 1]\nTuesday at the back of the bowling alley,\nThe bar was doing comedy for free.\nI had a glass of water and a basket of fries,\nAnd the comic kept looking straight at me.\nHe said, Here's one about September eleventh.\nThree people studied the specials on the wall.\nI held a fry halfway up to my mouth.\nHe got to the punch line. I dropped it and all.\n\n[Pre-Chorus]\nI took one sip and put the glass down slow.\nI thought I had a handle on my face.\nThen he said, Sir, that was the setup.\nI lost it all over the place.\n\n[Chorus]\nThe water didn't help, the water didn't help.\nI could feel it coming halfway through a sip.\nI pressed both feet flat on the carpet,\nTried to keep a straight line with my lips.\nEvery time I thought the laugh was over,\nI'd hear the setup in my head again.\nI'd get as far as breathing like a person,\nThen somebody would ask me how I'd been.\n\n[Verse 2]\nHe said his uncle saw one grainy picture\nAnd earned a doctorate by half past three.\nHis thesis was a forty-minute video\nWith the comments off and a link for a fee.\nThe woman at my table said, Look at me, Tony.\nThink of something boring. Try the floor.\nI counted seven little silver staples\nAnd heard him say, My uncle's got one more.\n\n[Chorus]\nThe water didn't help, the water didn't help.\nI could feel it coming halfway through a sip.\nI pressed both feet flat on the carpet,\nTried to keep a straight line with my lips.\nEvery time I thought the laugh was over,\nI'd hear the setup in my head again.\nI tried to ask the bartender for a napkin.\nShe slid me six before I got to the end.\n\n[Bridge]\nHe said, I do have other material.\nI said, Please, for the love of God, try it.\nHe flipped three pages on his little clipboard.\nFrom the back I could see what he'd highlighted.\nSame date in yellow at the top of every page.\nI heard the little squeak my chair made.\nHe leaned into the mic and said, In my defense,\nI bought the highlighter yesterday.\n\n[Verse 3]\nI took my glass out by the vending machines.\nThe ice had melted down to nothing by then.\nI could hear somebody stacking up the chairs.\nI thought I was safe till he came out again.\nHe said, I always worry when a room goes quiet.\nI said, I probably made that hard to tell.\nHe held the door while I went back for my jacket.\nI made him promise not to wish me well.\n\n[Chorus]\nThe water didn't help, the water didn't help.\nI could feel it coming with the room half cleared.\nI finally got my jacket off the chair back.\nThe bartender said, See you back here next year.\nI got one arm into my jacket sleeve.\nShe said, Tony, it's a weekly show.\nI had to sit down just to get the other arm in.\nShe waited while I got myself up to go.\n\n[Outro]\nI left my glass beside the tip jar.\nShe said, Here, take a paper cup instead.\nI said, Save the seat by the door for Tuesday.\nAnd don't tell me what he said.\n[End]",
+        "duration": 330,
+        "bpm": 100,
+        "musicalSettings": {
+          "genre": "Funk rock",
+          "meter": "4/4",
+          "structure": "Instrumental intro, verse, pre-chorus, chorus, verse, chorus, bridge, verse, final chorus, sung outro",
+          "performance": "Natural melodic lead with conversational pickups, sustained chorus vowels and well-placed pauses for the punch lines.",
+          "energy": "A dry bass-led opening grows into a full-band pocket, drops to a sparse bridge, then returns for the final chorus and a quieter sung close.",
+          "lyricWorkflow": "Original first-person comedy lyrics follow Tony through one open-mic set, with a recurring water-glass hook and a closing callback.",
+          "instruments": [
+            "Electric bass",
+            "Drum kit",
+            "Electric guitar",
+            "Wurlitzer electric piano"
+          ]
+        }
+      },
+      "lyrics": {
+        "text": "[Verse 1]\nTuesday at the back of the bowling alley,\nThe bar was doing comedy for free.\nI had a glass of water and a basket of fries,\nAnd the comic kept looking straight at me.\nHe said, Here's one about September eleventh.\nThree people studied the specials on the wall.\nI held a fry halfway up to my mouth.\nHe got to the punch line. I dropped it and all.\n\n[Pre-Chorus]\nI took one sip and put the glass down slow.\nI thought I had a handle on my face.\nThen he said, Sir, that was the setup.\nI lost it all over the place.\n\n[Chorus]\nThe water didn't help, the water didn't help.\nI could feel it coming halfway through a sip.\nI pressed both feet flat on the carpet,\nTried to keep a straight line with my lips.\nEvery time I thought the laugh was over,\nI'd hear the setup in my head again.\nI'd get as far as breathing like a person,\nThen somebody would ask me how I'd been.\n\n[Verse 2]\nHe said his uncle saw one grainy picture\nAnd earned a doctorate by half past three.\nHis thesis was a forty-minute video\nWith the comments off and a link for a fee.\nThe woman at my table said, Look at me, Tony.\nThink of something boring. Try the floor.\nI counted seven little silver staples\nAnd heard him say, My uncle's got one more.\n\n[Chorus]\nThe water didn't help, the water didn't help.\nI could feel it coming halfway through a sip.\nI pressed both feet flat on the carpet,\nTried to keep a straight line with my lips.\nEvery time I thought the laugh was over,\nI'd hear the setup in my head again.\nI tried to ask the bartender for a napkin.\nShe slid me six before I got to the end.\n\n[Bridge]\nHe said, I do have other material.\nI said, Please, for the love of God, try it.\nHe flipped three pages on his little clipboard.\nFrom the back I could see what he'd highlighted.\nSame date in yellow at the top of every page.\nI heard the little squeak my chair made.\nHe leaned into the mic and said, In my defense,\nI bought the highlighter yesterday.\n\n[Verse 3]\nI took my glass out by the vending machines.\nThe ice had melted down to nothing by then.\nI could hear somebody stacking up the chairs.\nI thought I was safe till he came out again.\nHe said, I always worry when a room goes quiet.\nI said, I probably made that hard to tell.\nHe held the door while I went back for my jacket.\nI made him promise not to wish me well.\n\n[Chorus]\nThe water didn't help, the water didn't help.\nI could feel it coming with the room half cleared.\nI finally got my jacket off the chair back.\nThe bartender said, See you back here next year.\nI got one arm into my jacket sleeve.\nShe said, Tony, it's a weekly show.\nI had to sit down just to get the other arm in.\nShe waited while I got myself up to go.\n\n[Outro]\nI left my glass beside the tip jar.\nShe said, Here, take a paper cup instead.\nI said, Save the seat by the door for Tuesday.\nAnd don't tell me what he said.",
+        "kind": "written",
+        "cues": [
+          {
+            "line": 1,
+            "start": 4.44,
+            "end": 8.1
+          },
+          {
+            "line": 2,
+            "start": 8.48,
+            "end": 12.86
+          },
+          {
+            "line": 3,
+            "start": 14.42,
+            "end": 17.94
+          },
+          {
+            "line": 4,
+            "start": 17.94,
+            "end": 22.62
+          },
+          {
+            "line": 5,
+            "start": 22.62,
+            "end": 27.48
+          },
+          {
+            "line": 6,
+            "start": 28.84,
+            "end": 32.4
+          },
+          {
+            "line": 7,
+            "start": 33.7,
+            "end": 37.3
+          },
+          {
+            "line": 8,
+            "start": 37.98,
+            "end": 41.92
+          },
+          {
+            "line": 11,
+            "start": 43.42,
+            "end": 47.8
+          },
+          {
+            "line": 12,
+            "start": 48.58,
+            "end": 51.66
+          },
+          {
+            "line": 13,
+            "start": 53.1,
+            "end": 56.64
+          },
+          {
+            "line": 14,
+            "start": 56.64,
+            "end": 61.22
+          },
+          {
+            "line": 17,
+            "start": 66.62,
+            "end": 70.88
+          },
+          {
+            "line": 18,
+            "start": 71.36,
+            "end": 74.38
+          },
+          {
+            "line": 19,
+            "start": 76.88,
+            "end": 79.54
+          },
+          {
+            "line": 20,
+            "start": 79.54,
+            "end": 83.94
+          },
+          {
+            "line": 21,
+            "start": 84.9,
+            "end": 87.96
+          },
+          {
+            "line": 22,
+            "start": 88.72,
+            "end": 91.82
+          },
+          {
+            "line": 23,
+            "start": 94.36,
+            "end": 97.54
+          },
+          {
+            "line": 24,
+            "start": 97.54,
+            "end": 100.84
+          },
+          {
+            "line": 27,
+            "start": 102.9,
+            "end": 106.48
+          },
+          {
+            "line": 28,
+            "start": 106.48,
+            "end": 110.34
+          },
+          {
+            "line": 29,
+            "start": 111.7,
+            "end": 115.68
+          },
+          {
+            "line": 30,
+            "start": 115.68,
+            "end": 119.92
+          },
+          {
+            "line": 31,
+            "start": 121.4,
+            "end": 125.56
+          },
+          {
+            "line": 32,
+            "start": 125.56,
+            "end": 129.52
+          },
+          {
+            "line": 33,
+            "start": 129.52,
+            "end": 134.02
+          },
+          {
+            "line": 34,
+            "start": 134.02,
+            "end": 137.9
+          },
+          {
+            "line": 37,
+            "start": 138.74,
+            "end": 142.88
+          },
+          {
+            "line": 38,
+            "start": 143.44,
+            "end": 146.4
+          },
+          {
+            "line": 39,
+            "start": 148.92,
+            "end": 151.56
+          },
+          {
+            "line": 40,
+            "start": 152.34,
+            "end": 155.9
+          },
+          {
+            "line": 41,
+            "start": 159.06,
+            "end": 162.38
+          },
+          {
+            "line": 42,
+            "start": 162.96,
+            "end": 166.22
+          },
+          {
+            "line": 43,
+            "start": 168.02,
+            "end": 172.06
+          },
+          {
+            "line": 44,
+            "start": 172.8,
+            "end": 176.36
+          },
+          {
+            "line": 47,
+            "start": 178.36,
+            "end": 182.22
+          },
+          {
+            "line": 48,
+            "start": 183.54,
+            "end": 187.42
+          },
+          {
+            "line": 49,
+            "start": 188.68,
+            "end": 192.28
+          },
+          {
+            "line": 50,
+            "start": 193.52,
+            "end": 197
+          },
+          {
+            "line": 51,
+            "start": 198.3,
+            "end": 201.84
+          },
+          {
+            "line": 52,
+            "start": 201.84,
+            "end": 206.32
+          },
+          {
+            "line": 53,
+            "start": 206.84,
+            "end": 211.8
+          },
+          {
+            "line": 54,
+            "start": 211.8,
+            "end": 215.6
+          },
+          {
+            "line": 57,
+            "start": 216.72,
+            "end": 221.12
+          },
+          {
+            "line": 58,
+            "start": 221.84,
+            "end": 225.64
+          },
+          {
+            "line": 59,
+            "start": 226.62,
+            "end": 230.62
+          },
+          {
+            "line": 60,
+            "start": 230.62,
+            "end": 235.06
+          },
+          {
+            "line": 61,
+            "start": 236.4,
+            "end": 240.26
+          },
+          {
+            "line": 62,
+            "start": 241.3,
+            "end": 244.78
+          },
+          {
+            "line": 63,
+            "start": 245.96,
+            "end": 249.84
+          },
+          {
+            "line": 64,
+            "start": 250.96,
+            "end": 254.42
+          },
+          {
+            "line": 67,
+            "start": 260.68,
+            "end": 265.3
+          },
+          {
+            "line": 68,
+            "start": 265.3,
+            "end": 269.88
+          },
+          {
+            "line": 69,
+            "start": 270.54,
+            "end": 274.42
+          },
+          {
+            "line": 70,
+            "start": 274.42,
+            "end": 279.5
+          },
+          {
+            "line": 71,
+            "start": 279.5,
+            "end": 282.98
+          },
+          {
+            "line": 72,
+            "start": 283.9,
+            "end": 287.78
+          },
+          {
+            "line": 73,
+            "start": 288.78,
+            "end": 293.66
+          },
+          {
+            "line": 74,
+            "start": 293.66,
+            "end": 298.66
+          },
+          {
+            "line": 77,
+            "start": 299.58,
+            "end": 302.92
+          },
+          {
+            "line": 78,
+            "start": 302.92,
+            "end": 307.74
+          },
+          {
+            "line": 79,
+            "start": 307.74,
+            "end": 313.62
+          },
+          {
+            "line": 80,
+            "start": 313.62,
+            "end": 317.9
+          }
+        ]
+      },
+      "collections": [
+        "distonyc"
+      ],
+      "generationProfile": "v8",
+      "musicBackend": "eleven_music",
+      "pitchRepair": "clean",
+      "guide": {
+        "sha256": "f7d1ce2c652e40f9788626a406aab9e91a6724b2cab80118cabc7525b7773ced",
+        "bytes": 7920788,
+        "duration": 330.031,
+        "url": "https://github.com/legauntt/yehry3/releases/download/distonyc-v1/distonyc-f8499822ed78f40ee87a7205-f7d1ce2c652e.mp3"
+      },
+      "originalPrompt": {
+        "idea": "Tony can't stop laughing at jokes about 9/11",
+        "direction": "Use the prompt as written.",
+        "keep": "Laughter",
+        "basisSongs": [],
+        "voiceModel": "v9.1",
+        "musicBackend": "eleven_music",
+        "generation": {
+          "version": 1,
+          "candidates": 1,
+          "lyricWorkflow": "auto",
+          "performance": "natural",
+          "energy": "auto",
+          "variation": "balanced",
+          "reviewLyrics": false,
+          "vocalGainDb": 0,
+          "backingGainDb": 0,
+          "pitchRepair": "clean",
+          "duration": 330
+        },
+        "generationProfile": "v8"
+      }
+    },
+    {
       "id": "distonyc-508a94b209644f5334987f9d",
       "title": "September Eleventh at the Open Mic",
       "url": "https://github.com/legauntt/yehry3/releases/download/distonyc-v1/distonyc-508a94b209644f5334987f9d-84751346edd1.mp3",
