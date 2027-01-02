@@ -2,6 +2,99 @@
   "version": 1,
   "songs": [
     {
+      "id": "distonyc-dfcf37f6236900f9202f52f9",
+      "title": "Yeah in the Pocket",
+      "url": "https://github.com/legauntt/yehry3/releases/download/distonyc-v1/distonyc-dfcf37f6236900f9202f52f9-64bb0d97e12f.mp3",
+      "duration": 240.03918367346938,
+      "collection": "distonyc",
+      "voiceModel": "v9.1",
+      "publishedAt": "2027-01-02T05:38:07.609Z",
+      "authoredBy": "Pancakeo",
+      "songPlan": {
+        "version": 1,
+        "title": "Yeah in the Pocket",
+        "recipe": "new",
+        "style": "rock",
+        "keyscale": "F minor",
+        "arrangement": "Compose a 240-second neo-soul groove in 4/4 at 96 BPM. Use warm electric piano voicings, a melodic electric bass, muted electric guitar on the offbeats and a soft drum kit with rim clicks. Open with four bars of electric piano and drums, then bring in the bass and one clear, steadily pitched lead at 0:10. Keep the phrasing natural and slightly behind the beat. Each written line occupies roughly two bars. Alternate clipped pickups with longer sung vowels, leaving space for bass answers. Give the chorus a memorable rising pair of notes that resolves into a held third note, then vary the second verse with lower, more syncopated entries. Thin the bridge to bass, rim clicks and sparse electric piano. After the fourth bridge line, leave a 4.5-second instrumental answer ending at 2:30, then resume the lead. Bring the guitar and full pocket back for the final chorus. At 3:30, begin the four-line sung outro, stepping the melody downward and sustaining the last 'yeah' so its final syllable releases at 3:50. Resolve on one F minor chord and let it decay through 4:00.",
+        "lyrics": "[Verse 1]\nYeah.\nYeah, yeah.\nYeah.\nYeah, yeah, yeah.\nYeah, yeah.\nYeah.\nYeah, yeah.\nYeah.\n\n[Chorus]\nYeah, yeah.\nYeah.\nYeah, yeah, yeah.\nYeah.\nYeah, yeah.\nYeah.\nYeah, yeah, yeah.\nYeah.\n\n[Verse 2]\nYeah.\nYeah, yeah, yeah.\nYeah, yeah.\nYeah.\nYeah, yeah.\nYeah, yeah, yeah.\nYeah.\nYeah, yeah.\n\n[Bridge]\nYeah.\nYeah.\nYeah, yeah.\nYeah.\nYeah, yeah.\nYeah, yeah, yeah.\nYeah.\nYeah, yeah.\n\n[Chorus]\nYeah, yeah.\nYeah.\nYeah, yeah, yeah.\nYeah.\nYeah, yeah.\nYeah.\nYeah, yeah, yeah.\nYeah.\n\n[Outro]\nYeah, yeah.\nYeah.\nYeah, yeah.\nYeah.\n[End]",
+        "duration": 240,
+        "bpm": 96,
+        "musicalSettings": {
+          "genre": "Neo-soul",
+          "meter": "4/4",
+          "structure": "Four-bar intro, verse, chorus, second verse, bridge, final chorus, sung outro",
+          "performance": "Single melodic lead with relaxed behind-the-beat phrasing, syncopated pickups and sustained vowels",
+          "energy": "Easy opening pocket, brighter choruses, a stripped-down bridge and a soft landing",
+          "lyricWorkflow": "Use only the word 'yeah,' varying the grouping, pitch and duration across sections",
+          "instruments": [
+            "Electric piano",
+            "Electric bass",
+            "Muted electric guitar",
+            "Drum kit"
+          ]
+        }
+      },
+      "lyrics": {
+        "text": "[Verse 1]\nYeah.\nYeah, yeah.\nYeah.\nYeah, yeah, yeah.\nYeah, yeah.\nYeah.\nYeah, yeah.\nYeah.\n\n[Chorus]\nYeah, yeah.\nYeah.\nYeah, yeah, yeah.\nYeah.\nYeah, yeah.\nYeah.\nYeah, yeah, yeah.\nYeah.\n\n[Verse 2]\nYeah.\nYeah, yeah, yeah.\nYeah, yeah.\nYeah.\nYeah, yeah.\nYeah, yeah, yeah.\nYeah.\nYeah, yeah.\n\n[Bridge]\nYeah.\nYeah.\nYeah, yeah.\nYeah.\nYeah, yeah.\nYeah, yeah, yeah.\nYeah.\nYeah, yeah.\n\n[Chorus]\nYeah, yeah.\nYeah.\nYeah, yeah, yeah.\nYeah.\nYeah, yeah.\nYeah.\nYeah, yeah, yeah.\nYeah.\n\n[Outro]\nYeah, yeah.\nYeah.\nYeah, yeah.\nYeah.",
+        "kind": "written"
+      },
+      "collections": [
+        "distonyc"
+      ],
+      "qualityIssues": [
+        {
+          "code": "vocal_activity_check",
+          "fraction": 0.1932177970338277,
+          "requiredFraction": 0.5,
+          "minimumFraction": 0.05
+        },
+        {
+          "code": "voice_pitch_check",
+          "phrase": "phrase-012",
+          "sourceFrames": 8,
+          "convertedFrames": 6,
+          "analyzedFrames": 981,
+          "minimumMutualFrames": 11
+        }
+      ],
+      "validationFailures": [
+        "voice_validation"
+      ],
+      "reviewState": "needs_review",
+      "generationProfile": "v8",
+      "musicBackend": "eleven_music",
+      "pitchRepair": "clean",
+      "guide": {
+        "sha256": "e5d8ef9c5f62d10c2b5493c5b04df87395912aa490bc0b054fab867f3714edcf",
+        "bytes": 5760984,
+        "duration": 240.039167,
+        "url": "https://github.com/legauntt/yehry3/releases/download/distonyc-v1/distonyc-dfcf37f6236900f9202f52f9-e5d8ef9c5f62.mp3"
+      },
+      "originalPrompt": {
+        "idea": "Tony repeats the word \"yeah\" over a smooth beat\nHe can laugh too",
+        "direction": "Use the prompt as written.",
+        "keep": "Surprise me.",
+        "basisSongs": [],
+        "voiceModel": "v9.1",
+        "musicBackend": "eleven_music",
+        "generation": {
+          "version": 1,
+          "candidates": 1,
+          "lyricWorkflow": "auto",
+          "performance": "natural",
+          "energy": "auto",
+          "variation": "balanced",
+          "reviewLyrics": false,
+          "vocalGainDb": 0,
+          "backingGainDb": 0,
+          "pitchRepair": "clean",
+          "duration": 240
+        },
+        "generationProfile": "v8"
+      }
+    },
+    {
       "id": "distonyc-f8499822ed78f40ee87a7205",
       "title": "The Water Didn't Help",
       "url": "https://github.com/legauntt/yehry3/releases/download/distonyc-v1/distonyc-f8499822ed78f40ee87a7205-619ddc98ef55.mp3",
